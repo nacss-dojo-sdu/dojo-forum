@@ -1,0 +1,36 @@
+# Kamal 2 template — adapt to forem/config/deploy.yml in clone, verify against upstream before use.
+service: nacss-forem
+image: nacss-dojo-sdu/forum
+servers:
+  web:
+    - REPLACE_VPS_IP
+  job:
+    hosts:
+      - REPLACE_VPS_IP
+    cmd: bundle exec sidekiq
+proxy:
+  ssl: true
+  host: forum.example.org
+registry:
+  server: ghcr.io
+  username: REPLACE
+  password:
+    - KAMAL_REGISTRY_PASSWORD
+env:
+  clear:
+    APP_DOMAIN: forum.example.org
+  secret:
+    - SECRET_KEY_BASE
+    - DATABASE_URL
+    - REDIS_URL
+accessories:
+  db:
+    image: pgvector/pgvector:pg16
+    host: REPLACE_VPS_IP
+    directories:
+      - data:/var/lib/postgresql/data
+  redis:
+    image: redis:7
+    host: REPLACE_VPS_IP
+    directories:
+      - data:/data

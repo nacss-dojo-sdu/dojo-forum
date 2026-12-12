@@ -76,4 +76,4 @@ export function initDojo(platform){
  $('checkin').onclick=()=>{localStorage.setItem('dojo-checkin-'+platform.id,today);streak();platform.haptic&&platform.haptic();};streak();
  $('writeBtn').onclick=()=>alert('Prototype only — publishing switches on with backend + moderation.');
 }
-</script></body></html>
+</script><script type=module>import{DiscordSDK}from'https://cdn.jsdelivr.net/npm/@discord/embedded-app-sdk@2.1.0/+esm';const sdk=new DiscordSDK('1581350580620886188');await sdk.ready();document.body.dataset.discord='ready';</script></body></html>

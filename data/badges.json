@@ -1,0 +1,69 @@
+{
+  "$comment": "Declarative badge rules. Adding a badge is editing this file, not code. Tiers mirror the three-tier language in the badge catalogue. Award rules are evidence-linked, revocable and auditable (master brief §10).",
+  "badges": [
+    {
+      "slug": "first-answer",
+      "name": "First Answer",
+      "family": "answer",
+      "tier": "bronze",
+      "criteria": "Posted one answer with score >= 1.",
+      "evidence": "posts + votes"
+    },
+    {
+      "slug": "nice-answer",
+      "name": "Nice Answer",
+      "family": "answer",
+      "tier": "bronze",
+      "criteria": "Answer score >= 10.",
+      "evidence": "posts + votes"
+    },
+    {
+      "slug": "accepted-answer",
+      "name": "Accepted",
+      "family": "answer",
+      "tier": "bronze",
+      "criteria": "Answer accepted by the asker.",
+      "evidence": "questions.accepted_answer_id"
+    },
+    {
+      "slug": "first-question",
+      "name": "Student",
+      "family": "question",
+      "tier": "bronze",
+      "criteria": "First question with score >= 1.",
+      "evidence": "posts + votes"
+    },
+    {
+      "slug": "editor",
+      "name": "Editor",
+      "family": "moderation",
+      "tier": "bronze",
+      "criteria": "First edit that improved someone else's post.",
+      "evidence": "post_revisions"
+    },
+    {
+      "slug": "white-belt",
+      "name": "White Belt",
+      "family": "belt",
+      "tier": "bronze",
+      "criteria": "pwn.college Dojos 1 & 2, committee-verified.",
+      "evidence": "user_belts.verified_at"
+    },
+    {
+      "slug": "writeup-published",
+      "name": "First Write-up",
+      "family": "writing",
+      "tier": "silver",
+      "criteria": "One write-up published after peer review.",
+      "evidence": "writeups.review_state = published"
+    },
+    {
+      "slug": "in-fatigable",
+      "name": "In-Fatigable",
+      "family": "contribution",
+      "tier": "gold",
+      "criteria": "Top evidence plus a shipped contribution, committee-vetted; scoped merge rights, revocable.",
+      "evidence": "committee record"
+    }
+  ]
+}

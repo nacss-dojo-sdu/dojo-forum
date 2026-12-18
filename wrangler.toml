@@ -1,0 +1,17 @@
+# NACSS Dojo Forum — Worker configuration.
+# Stage 0: no account_id and no database_id. A D1 database is created only after
+# the Cloudflare account is NACSS-org-owned with two admins (docs/ADMIN.md).
+
+name = "nacss-dojo-forum"
+main = "src/index.js"
+compatibility_date = "2026-12-17"
+
+# Public assets served by the Worker. No secrets, no build output.
+[assets]
+directory = "./public"
+
+# Declared but not provisioned. Uncomment only when the account gate is satisfied.
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "nacss-forum"
+# database_id = "REPLACE_WITH_D1_ID"

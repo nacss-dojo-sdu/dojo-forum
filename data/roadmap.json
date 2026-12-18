@@ -1,0 +1,23 @@
+{
+  "$comment": "Shugyō roadmap. Content is data: editing this file changes the page with no code diff. Source: nacss/content/ROADMAP.md (Roadmap v0.1.0).",
+  "version": "0.1.0",
+  "nodes": [
+    { "id": "mandate-mindset", "level": "100L", "phase": "Gate", "order": 1, "title": "The mindset shift", "body": "From passing exams to building legacy. The syllabus is the floor, not the ceiling.", "requires": [] },
+    { "id": "mandate-accounts", "level": "100L", "phase": "Gate", "order": 2, "title": "Tier A accounts", "body": "GitHub (with the NACSS badge on your profile README), Hacker News, TryHackMe and pwn.college, linked to the SDU Hacker Index.", "requires": ["mandate-mindset"] },
+    { "id": "mandate-os", "level": "100L", "phase": "Gate", "order": 3, "title": "The OS mandate", "body": "Ubuntu Linux installed as your primary OS. Learn the terminal.", "requires": ["mandate-accounts"] },
+    { "id": "mandate-typing", "level": "100L", "phase": "Gate", "order": 4, "title": "The Typing Gauntlet", "body": "60 WPM at 95% accuracy on real exploit code, on Monkeytype or typing.io.", "requires": ["mandate-os"] },
+    { "id": "mandate-foundation", "level": "100L", "phase": "Gate", "order": 5, "title": "The technical foundation", "body": "TryHackMe Pre-Security; pwn.college Linux Luminarium (Dojos 1 & 2); OverTheWire Bandit 0–15; picoCTF at least 5 beginner challenges.", "requires": ["mandate-typing"] },
+    { "id": "mandate-feynman", "level": "100L", "phase": "Gate", "order": 6, "title": "The Feynman Rule", "body": "100 core cybersecurity terminologies, each explained as if teaching a ten-year-old. The list is released in the Okite.", "requires": ["mandate-foundation"] },
+    { "id": "mandate-walkthrough", "level": "100L", "phase": "Gate", "order": 7, "title": "TryHackMe walkthrough presented", "body": "Your walkthrough presented on the forum.", "requires": ["mandate-feynman"] },
+    { "id": "step-1-computing", "level": "100L", "phase": "Foundation", "order": 10, "title": "Step 1 — Computing Fundamentals", "body": "Netacad and pwn.college, CS50, Nand2Tetris, MIT 6.004, Git and GitHub.", "requires": ["mandate-walkthrough"] },
+    { "id": "step-2-os", "level": "100L", "phase": "Foundation", "order": 20, "title": "Step 2 — Operating Systems", "body": "Linux, deeply: LFS101x, Linux Luminarium, Linux From Scratch, Arch installed by hand.", "requires": ["step-1-computing"] },
+    { "id": "step-3-networks", "level": "100L", "phase": "Foundation", "order": 30, "title": "Step 3 — Networks", "body": "Netacad networking, subnetting, Professor Messer, the RFCs themselves. Home lab with captured traffic.", "requires": ["step-2-os"] },
+    { "id": "step-4-web", "level": "100L", "phase": "Foundation", "order": 40, "title": "Step 4 — The Web", "body": "PortSwigger Apprentice labs, MDN, web.dev. Deploy OWASP Juice Shop and exploit it with Burp Suite.", "requires": ["step-3-networks"] },
+    { "id": "step-5-security-basics", "level": "300L", "phase": "Specialisation", "order": 50, "title": "Step 5 — Security Basics", "body": "OWASP and CERT/CC as the reference shelf. PortSwigger Practitioner labs, HTB Easy machines, a full audit written as a report.", "requires": ["step-4-web"] },
+    { "id": "belt-white", "level": "100L", "phase": "Belts", "order": 5, "title": "White Belt", "body": "pwn.college Dojos 1 & 2 — Linux command line, file systems, basic networking. Mandatory for every 100L.", "requires": [] },
+    { "id": "belt-orange", "level": "200L", "phase": "Belts", "order": 15, "title": "Orange Belt", "body": "Next rung on the pwn.college ladder.", "requires": ["belt-white"] },
+    { "id": "belt-yellow", "level": "200L", "phase": "Belts", "order": 25, "title": "Yellow Belt", "body": "pwn.college Dojos 3 & 4 — memory, assembly, how programs execute.", "requires": ["belt-orange"] },
+    { "id": "belt-green", "level": "300L", "phase": "Belts", "order": 35, "title": "Green Belt", "body": "pwn.college Dojos 5 & 6 — binary exploitation, buffer overflows, reverse engineering.", "requires": ["belt-yellow"] },
+    { "id": "belt-blue", "level": "400L", "phase": "Belts", "order": 45, "title": "Blue Belt", "body": "The highest belt earnable on the platform today.", "requires": ["belt-green"] }
+  ]
+}

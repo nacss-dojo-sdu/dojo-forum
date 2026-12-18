@@ -1,0 +1,50 @@
+{
+  "$comment": "Protected lexicon. visibility=internal terms must never appear in public-facing files; test/terms.test.js enforces it and exempts this file only.",
+  "terms": [
+    {
+      "term": "Shugyō",
+      "visibility": "public",
+      "definition": "The training path itself: the disciplined road every deshi walks, from the silicon to the web."
+    },
+    {
+      "term": "Okite",
+      "visibility": "public",
+      "definition": "The constitution of the association: prerequisites, the 100 Feynman terminologies, the OS mandate, members' rights."
+    },
+    {
+      "term": "Tetsu",
+      "visibility": "internal",
+      "definition": "The executives' internal book: roles, grandmaster criteria and the reward matrix. Internal only, never published."
+    },
+    {
+      "term": "Hackesport",
+      "visibility": "public",
+      "definition": "The association's Cybersecurity Day: the grand proving ground of the dojo, staged mid-administration."
+    },
+    {
+      "term": "Sanbō",
+      "visibility": "public",
+      "definition": "Muse: the strategist department. Named 2026-12-16."
+    },
+    {
+      "term": "Daiku",
+      "visibility": "public",
+      "definition": "Delta: the master builder department. Named 2026-12-16."
+    },
+    {
+      "term": "Hayabusa",
+      "visibility": "public",
+      "definition": "Hermes: the mobile department. Named 2026-12-16."
+    },
+    {
+      "term": "deshi",
+      "visibility": "public",
+      "definition": "A member of the dojo: a student of the association walking the Shugyō."
+    },
+    {
+      "term": "Tsunagari",
+      "visibility": "public",
+      "definition": "Connections: the association's linked platforms and channels."
+    }
+  ]
+}

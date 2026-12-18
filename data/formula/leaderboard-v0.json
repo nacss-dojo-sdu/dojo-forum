@@ -1,0 +1,17 @@
+{
+  "$comment": "SHI credibility formula v0. The weights below are the Turn 205 proposal and are NOT ratified (ruling 10, 2026-12-17). Until Miracle rules, this file must keep proposed=true and the leaderboard must label every board as provisional. The formula is published, versioned and never hidden.",
+  "version": "v0",
+  "proposed": true,
+  "effective_from": null,
+  "weights": {
+    "hacking": 40,
+    "writing": 20,
+    "building": 15,
+    "reading": 10,
+    "contribution": 10,
+    "streak": 5
+  },
+  "normalisation": "Each category is normalised 0-100 per season before weighting; platform standings are divided, not remeasured from scratch.",
+  "separate_ledgers": ["forum_reputation", "belts_badges", "shi_credibility"],
+  "never_summed": true
+}

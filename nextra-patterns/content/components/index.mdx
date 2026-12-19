@@ -1,0 +1,46 @@
+---
+title: 'Components'
+---
+
+# Components for Hakkā ハッカ
+
+Shared component patterns across Fumadocs and Nextra surfaces.
+
+## Badge Component
+
+\`\`\`tsx title="Badge.tsx"
+interface BadgeProps {
+  label: string
+  variant: 'belt' | 'achievement' | 'role'
+  color?: string
+}
+
+export function Badge({ label, variant, color }: BadgeProps) {
+  return (
+    <span className={\`badge badge-\${variant}\`} style={{ borderColor: color }}>
+      {label}
+    </span>
+  )
+}
+\`\`\`
+
+## Card Component
+
+\`\`\`tsx title="Card.tsx"
+interface CardProps {
+  title: string
+  description: string
+  href?: string
+}
+
+export function Card({ title, description, href }: CardProps) {
+  return (
+    <article className="card">
+      <h3>{title}</h3>
+      <p>{description}</p>
+      {href && <a href={href}>Read more →</a>}
+    </article>
+  )
+}
+\`\`\`
+

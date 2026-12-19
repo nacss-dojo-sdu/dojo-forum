@@ -1,0 +1,245 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="NACSS — Cybersecurity at SDU">
+  <!-- Hero Section -->
+  <section class="section" style="padding-top: var(--space-3xl); padding-bottom: var(--space-2xl);">
+    <div class="container">
+      <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+        <span class="caption poster" style="display: inline-block; margin-bottom: var(--space-md); text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent);">
+          NACSS · SDU Ozoro
+        </span>
+        <h1 class="display-1" style="margin-bottom: var(--space-lg); color: var(--fg);">
+          Cybersecurity Institution
+        </h1>
+        <p class="body-lg" style="color: var(--fg-muted); max-width: 600px; margin: 0 auto var(--space-xl);">
+          Where 300 students learn by doing, prove skill via immutable evidence, and graduate with defensible portfolios employers can verify.
+        </p>
+        <div style="display: flex; gap: var(--space-md); justify-content: center; flex-wrap: wrap; margin-top: var(--space-xl);">
+          <a href="/roadmap" class="btn btn-primary">View Roadmap</a>
+          <a href="/resources" class="btn btn-secondary">Free Resources</a>
+          <a href="https://discord.gg/nacss" class="btn btn-ghost" target="_blank" rel="noopener">Join Discord</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Train / Meet / Grow -->
+  <section class="section" aria-labelledby="tmg-heading">
+    <div class="container">
+      <header style="text-align: center; margin-bottom: var(--space-2xl);">
+        <h2 id="tmg-heading" class="display-2">Train / Meet / Grow</h2>
+        <p class="body-lg" style="color: var(--fg-muted); max-width: 600px; margin: 0 auto;">The three pillars of NACSS — structured learning, community moments, and visible progression.</p>
+      </header>
+      <div class="grid grid-3">
+        <article class="glass" style="padding: var(--space-xl);">
+          <span class="caption" style="text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent);">Train</span>
+          <h3 class="heading-1" style="margin: var(--space-md) 0;">Structured Roadmap 100L–400L</h3>
+          <p class="body" style="color: var(--fg-muted);">Numbered steps from Danylo's roadmap, pwn.college belts, TryHackMe paths, and gold-standard free resources. Each step has proof outputs.</p>
+          <a href="/roadmap" class="btn btn-ghost" style="margin-top: var(--space-md);">Explore Roadmap →</a>
+        </article>
+        <article class="glass" style="padding: var(--space-xl);">
+          <span class="caption" style="text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent);">Meet</span>
+          <h3 class="heading-1" style="margin: var(--space-md) 0;">Movie Saturdays & Study Rooms</h3>
+          <p class="body" style="color: var(--fg-muted);">24-month tradition on Discord Stage. Discussion archive (not pirated files). Voice rooms, hackathon teams, readers club sync.</p>
+          <a href="https://discord.gg/nacss" class="btn btn-ghost" style="margin-top: var(--space-md);" target="_blank" rel="noopener">Join Discord →</a>
+        </article>
+        <article class="glass" style="padding: var(--space-xl);">
+          <span class="caption" style="text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent);">Grow</span>
+          <h3 class="heading-1" style="margin: var(--space-md) 0;">Belts, Badges & CV</h3>
+          <p class="body" style="color: var(--fg-muted);">Shugyō progression = pwn.college belts. Evidence-linked badges, committee-verified. CV generator where every claim links proof. Weekly/December Wrap.</p>
+          <a href="/standards" class="btn btn-ghost" style="margin-top: var(--space-md);">View Standards →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Roadmap Preview -->
+  <section class="section" style="background: var(--bg-elevated);" aria-labelledby="roadmap-preview-heading">
+    <div class="container">
+      <header style="text-align: center; margin-bottom: var(--space-2xl);">
+        <h2 id="roadmap-preview-heading" class="display-2">Roadmap Preview</h2>
+        <p class="body-lg" style="color: var(--fg-muted); max-width: 600px; margin: 0 auto;">23 organisations worth of curriculum, distilled into four years.</p>
+      </header>
+      <div class="grid grid-4">
+        <article class="glass" style="padding: var(--space-lg);">
+          <span class="caption poster" style="color: var(--accent);">100L</span>
+          <h3 class="heading-2" style="margin: var(--space-sm) 0;">Foundation</h3>
+          <ul style="list-style: none; padding: 0; color: var(--fg-muted); font-size: var(--text-sm); line-height: 2;">
+            <li>Linux & CLI mastery</li>
+            <li>Networking fundamentals</li>
+            <li>Python for security</li>
+            <li>pwn.college white belt</li>
+          </ul>
+        </article>
+        <article class="glass" style="padding: var(--space-lg);">
+          <span class="caption poster" style="color: var(--accent);">200L</span>
+          <h3 class="heading-2" style="margin: var(--space-sm) 0;">Core Skills</h3>
+          <ul style="list-style: none; padding: 0; color: var(--fg-muted); font-size: var(--text-sm); line-height: 2;">
+            <li>Web app security</li>
+            <li>Binary exploitation intro</li>
+            <li>Cryptography basics</li>
+            <li>pwn.college yellow belt</li>
+          </ul>
+        </article>
+        <article class="glass" style="padding: var(--space-lg);">
+          <span class="caption poster" style="color: var(--accent);">300L</span>
+          <h3 class="heading-2" style="margin: var(--space-sm) 0;">Specialisation</h3>
+          <ul style="list-style: none; padding: 0; color: var(--fg-muted); font-size: var(--text-sm); line-height: 2;">
+            <li>Advanced exploitation</li>
+            <li>Cloud & container security</li>
+            <li>Malware analysis</li>
+            <li>pwn.college orange belt</li>
+          </ul>
+        </article>
+        <article class="glass" style="padding: var(--space-lg);">
+          <span class="caption poster" style="color: var(--accent);">400L</span>
+          <h3 class="heading-2" style="margin: var(--space-sm) 0;">Mastery</h3>
+          <ul style="list-style: none; padding: 0; color: var(--fg-muted); font-size: var(--text-sm); line-height: 2;">
+            <li>Original research</li>
+            <li>CTF team leadership</li>
+            <li>Mentoring 100L/200L</li>
+            <li>pwn.college green+ belt</li>
+          </ul>
+        </article>
+      </div>
+      <div style="text-align: center; margin-top: var(--space-xl);">
+        <a href="/roadmap" class="btn btn-primary">Full Roadmap →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Activities / League Energy -->
+  <section class="section" aria-labelledby="activities-heading">
+    <div class="container">
+      <header style="text-align: center; margin-bottom: var(--space-2xl);">
+        <h2 id="activities-heading" class="display-2">Activities & League Energy</h2>
+        <p class="body-lg" style="color: var(--fg-muted); max-width: 600px; margin: 0 auto;">Fixtures, league tables, and seasonal energy — not passive events.</p>
+      </header>
+      <div class="grid grid-3">
+        <article class="glass" style="padding: var(--space-xl);">
+          <h3 class="heading-1" style="margin-bottom: var(--space-md);">Hackesport Finale</h3>
+          <p class="body" style="color: var(--fg-muted);">Seasonal CTF tournament. Belts = divisions. Prize pool from sponsors. Live on Discord Stage.</p>
+        </article>
+        <article class="glass" style="padding: var(--space-xl);">
+          <h3 class="heading-1" style="margin-bottom: var(--space-md);">Movie Saturdays</h3>
+          <p class="body" style="color: var(--fg-muted);">24-month tradition. Cybersecurity films & documentaries. Discord Stage, discussion archive. Cap 50 on free tier.</p>
+        </article>
+        <article class="glass" style="padding: var(--space-xl);">
+          <h3 class="heading-1" style="margin-bottom: var(--space-md);">Readers Club</h3>
+          <p class="body" style="color: var(--fg-muted);">Darknet Diaries required → quiz/reflection logged in registry. Then Lex Fridman, Modern Wisdom, Diary of a CEO, Shawn Ryan.</p>
+        </article>
+      </div>
+      <div class="grid grid-3" style="margin-top: var(--space-lg);">
+        <article class="glass" style="padding: var(--space-xl);">
+          <h3 class="heading-1" style="margin-bottom: var(--space-md);">Write-ups First-Class</h3>
+          <p class="body" style="color: var(--fg-muted);">Draft → review → published. GitHub Pages + forum. Evidence-linked. No AI-only submissions.</p>
+        </article>
+        <article class="glass" style="padding: var(--space-xl);">
+          <h3 class="heading-1" style="margin-bottom: var(--space-md);">Sponsor Workshops</h3>
+          <p class="body" style="color: var(--fg-muted);">Paid advanced sessions. Core curriculum stays free. Transparent disclosure. Companies pay for talent access.</p>
+        </article>
+        <article class="glass" style="padding: var(--space-xl);">
+          <h3 class="heading-1" style="margin-bottom: var(--space-md);">Seasonal Leaderboards</h3>
+          <p class="body" style="color: var(--fg-muted);">SHI (Student Hacking Index) — formula versioned, last-synced visible. External standings with consent only.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Standards & Evidence -->
+  <section class="section" style="background: var(--bg-elevated);" aria-labelledby="standards-heading">
+    <div class="container">
+      <header style="text-align: center; margin-bottom: var(--space-2xl);">
+        <h2 id="standards-heading" class="display-2">Standards & Evidence</h2>
+        <p class="body-lg" style="color: var(--fg-muted); max-width: 600px; margin: 0 auto;">Proof system — evidence over labels, immutable ledgers, committee verification.</p>
+      </header>
+      <div class="grid grid-3">
+        <article class="glass" style="padding: var(--space-xl);">
+          <h3 class="heading-1" style="margin-bottom: var(--space-md);">Belts & Badges</h3>
+          <p class="body" style="color: var(--fg-muted);">Declarative rules, evidence-linked, committee-verified, revocable/appealable. No double award. Shugyō = pwn.college progression.</p>
+        </article>
+        <article class="glass" style="padding: var(--space-xl);">
+          <h3 class="heading-1" style="margin-bottom: var(--space-md);">Reputation Ledger</h3>
+          <p class="body" style="color: var(--fg-muted);">Immutable, append-only. Votes, accepts, edits, bounties = events, not mutable counters. Auditable.</p>
+        </article>
+        <article class="glass" style="padding: var(--space-xl);">
+          <h3 class="heading-1" style="margin-bottom: var(--space-md);">CV Generator & Wrap</h3>
+          <p class="body" style="color: var(--fg-muted);">Every claim links evidence. Download anytime. Weekly/Monthly/December Wrap — private by default, public/anonymous with approval.</p>
+        </article>
+      </div>
+      <div style="text-align: center; margin-top: var(--space-xl);">
+        <a href="/standards" class="btn btn-primary">Read Standards →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Events & Announcements -->
+  <section class="section" aria-labelledby="events-heading">
+    <div class="container">
+      <header style="text-align: center; margin-bottom: var(--space-2xl);">
+        <h2 id="events-heading" class="display-2">Events & Announcements</h2>
+        <p class="body-lg" style="color: var(--fg-muted); max-width: 600px; margin: 0 auto;">Typed Markdown collections — People, Events, News. Searchable, low-bandwidth.</p>
+      </header>
+      <div class="grid grid-2">
+        <article class="glass" style="padding: var(--space-xl);">
+          <h3 class="heading-1" style="margin-bottom: var(--space-md);">Upcoming</h3>
+          <ul style="list-style: none; padding: 0; color: var(--fg-muted); line-height: 2.5;">
+            <li>Sentry Hackathon — Dec 27/28</li>
+            <li>Presage Round Two — Dec 28</li>
+            <li>Hackesport Season 1 Finale — TBD</li>
+            <li>Movie Saturday — Weekly</li>
+          </ul>
+        </article>
+        <article class="glass" style="padding: var(--space-xl);">
+          <h3 class="heading-1" style="margin-bottom: var(--space-md);">Recent Announcements</h3>
+          <ul style="list-style: none; padding: 0; color: var(--fg-muted); line-height: 2.5;">
+            <li>NACCS institution launch</li>
+            <li>Roadmap v1 published</li>
+            <li>Discord Stage movie nights live</li>
+            <li>Forum Hakkā ハッカ alpha</li>
+          </ul>
+        </article>
+      </div>
+      <div style="text-align: center; margin-top: var(--space-xl);">
+        <a href="/announcements" class="btn btn-secondary">All Announcements →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sponsors Placeholder -->
+  <section class="section" style="background: var(--bg-elevated);" aria-labelledby="sponsors-heading">
+    <div class="container">
+      <header style="text-align: center; margin-bottom: var(--space-xl);">
+        <h2 id="sponsors-heading" class="display-3">Sponsors & Partners</h2>
+        <p class="body" style="color: var(--fg-muted);">Clean routes only. Sponsors disclosed. Workshops free core. Never student data.</p>
+      </header>
+      <div style="display: flex; gap: var(--space-xl); justify-content: center; align-items: center; flex-wrap: wrap; opacity: 0.5;">
+        <span class="caption" style="text-transform: uppercase; letter-spacing: 0.1em;">[ Sponsor logo placeholder ]</span>
+        <span class="caption" style="text-transform: uppercase; letter-spacing: 0.1em;">[ Sponsor logo placeholder ]</span>
+        <span class="caption" style="text-transform: uppercase; letter-spacing: 0.1em;">[ Sponsor logo placeholder ]</span>
+        <span class="caption" style="text-transform: uppercase; letter-spacing: 0.1em;">[ Sponsor logo placeholder ]</span>
+      </div>
+      <p class="caption" style="text-align: center; margin-top: var(--space-lg);">Contact: miracle@nacss.dojo.college (unverified domain)</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer style="padding: var(--space-2xl) 0; border-top: 1px solid var(--border);">
+    <div class="container">
+      <div style="display: flex; gap: var(--space-xl); justify-content: space-between; align-items: center; flex-wrap: wrap;">
+        <div>
+          <p class="body-sm" style="color: var(--fg-muted);">NACSS — Cybersecurity at Southern Delta University, Ozoro</p>
+          <p class="caption" style="color: var(--fg-muted); margin-top: var(--space-xs);">Not a club. Not a website. An institution.</p>
+        </div>
+        <div style="display: flex; gap: var(--space-lg);">
+          <a href="https://github.com/nacss" class="caption" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://discord.gg/nacss" class="caption" target="_blank" rel="noopener">Discord</a>
+          <a href="/roadmap" class="caption">Roadmap</a>
+          <a href="/standards" class="caption">Standards</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</Layout>

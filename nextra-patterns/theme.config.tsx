@@ -11,4 +11,8 @@ export default {
     { title: 'Patterns', href: '/patterns' },
     { title: 'Components', href: '/components' },
   ],
+  navbar: null,
+  footer: null,
+  sidebar: false,
+  toc: false,
 }

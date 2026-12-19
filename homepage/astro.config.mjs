@@ -2,8 +2,11 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
+const SITE_URL = 'https://nacss.dojo.college';
+
 // https://astro.build/config
 export default defineConfig({
+  site: SITE_URL,
   integrations: [
     starlight({
       title: 'NACSS',

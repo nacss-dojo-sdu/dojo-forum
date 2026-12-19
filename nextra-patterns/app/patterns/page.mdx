@@ -1,0 +1,104 @@
+---
+title: 'Patterns'
+---
+
+# MDX Pattern Library
+
+This page demonstrates the MDX patterns available for Hakkā ハッカ content.
+
+## Callouts (GitHub Alert Syntax)
+
+> [!note]
+> This is a note callout — use for helpful information.
+
+> [!tip]
+> This is a tip callout — use for best practices.
+
+> [!important]
+> This is an important callout — use for critical information.
+
+> [!warning]
+> This is a warning callout — use for cautions.
+
+> [!caution]
+> This is a caution callout — use for dangerous actions.
+
+## Code Blocks
+
+```typescript
+// TypeScript example
+interface User {
+  name: string;
+  belt: 'white' | 'blue' | 'purple' | 'brown' | 'black';
+}
+
+function greet(user: User) {
+  console.log(`Welcome, ${user.name} (${user.belt} belt)`);
+}
+```
+
+```bash
+# Bash example
+npm run build
+npm run dev
+```
+
+## Tables
+
+| Belt | Level | Requirement |
+|------|-------|-------------|
+| White | 100L | Join NACSS |
+| Blue | 200L | Complete 3 CTFs |
+| Purple | 300L | Publish 2 writeups |
+| Brown | 400L | Mentor 1 student |
+| Black | 500L | Lead a division |
+
+## Collapsible Details
+
+<details>
+<summary>Click to expand</summary>
+
+Hidden content revealed on click.
+
+</details>
+
+## Links and Anchors
+
+[Internal link to Components](/components)
+
+[External link to Nextra](https://nextra.site)
+
+## Blockquotes
+
+> Standard blockquote for quotes and citations.
+> — Source
+
+## Lists
+
+### Ordered
+
+1. First step
+2. Second step
+3. Third step
+
+### Unordered
+
+- Item one
+- Item two
+  - Nested item
+  - Another nested item
+- Item three
+
+## Horizontal Rule
+
+---
+
+## Headings
+
+### H3
+
+#### H4
+
+##### H5
+
+###### H6

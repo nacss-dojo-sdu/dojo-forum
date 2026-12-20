@@ -1,0 +1,14 @@
+# NACSS Dojo — code owners
+#
+# The directorate owns the standard. Changes to rules, scoring, or the
+# leaderboard need a directorate reviewer, not just a subject expert.
+
+/src/content/docs/handbook/                  @nacss-dojo-sdu/directorate
+/src/content/docs/briefs/                    @nacss-dojo-sdu/directorate
+/src/content/docs/roadmap/                   @nacss-dojo-sdu/directorate
+/src/content/docs/roster/                    @nacss-dojo-sdu/directorate
+/src/content/docs/onboarding/                @nacss-dojo-sdu/directorate
+/src/components/ShiLeaderboard.astro         @nacss-dojo-sdu/directorate
+/src/components/ShowcaseGrid.astro           @nacss-dojo-sdu/directorate
+/src/data/shi-leaderboard.json               @nacss-dojo-sdu/directorate
+/.github/                                   @nacss-dojo-sdu/directorate

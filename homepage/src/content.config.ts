@@ -6,6 +6,12 @@ const docs = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
+    draft: z.boolean().optional(),
+    template: z.string().optional(),
+    tableOfContents: z.any().optional(),
+    lastUpdated: z.any().optional(),
+    editUrl: z.any().optional(),
+    head: z.any().optional().default([]),
   }),
 });
 

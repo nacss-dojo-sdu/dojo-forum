@@ -10,6 +10,7 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'NACSS',
+      head: [],
       social: [
         { icon: 'github', label: 'GitHub', href: 'https://github.com/nacss' },
       ],
@@ -17,15 +18,21 @@ export default defineConfig({
         {
           label: 'Learn',
           items: [
-            { label: 'Roadmap', link: '/roadmap/' },
-            { label: 'Resources', link: '/resources/' },
-            { label: 'Standards', link: '/standards/' },
+            { slug: 'roadmap' },
+            { slug: 'resources' },
+            { slug: 'standards' },
           ],
         },
         {
           label: 'Announcements',
           items: [
-            { label: 'All Announcements', link: '/announcements/' },
+            { slug: 'announcements' },
+          ],
+        },
+        {
+          label: 'Welcome',
+          items: [
+            { slug: 'welcome' },
           ],
         },
       ],

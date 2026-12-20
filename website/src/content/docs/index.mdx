@@ -1,40 +1,96 @@
 ---
-title: Welcome to Starlight
-description: Get started building your docs site with Starlight.
-template: splash # Remove or comment out this line to display the site sidebar on this page.
+title: Home
+description: 'NACSS Dojo — SDU Cyber Command. From the silicon, to the web: sending capacity over sitting capacity.'
+template: splash
 hero:
-  tagline: Congrats on setting up a new Starlight project!
-  image:
-    file: ../../assets/houston.webp
+  title: From the silicon, to the web
+  tagline: NACSS Dojo — SDU Cyber Command. Sending capacity over sitting capacity.
   actions:
-    - text: Example Guide
-      link: /guides/example/
+    - text: Start Onboarding
+      link: /dojo-forum/onboarding/01-welcome/
       icon: right-arrow
-    - text: Read the Starlight docs
-      link: https://starlight.astro.build
-      icon: external
+    - text: Explore Roadmap v0.1.0
+      link: /dojo-forum/roadmap/overview/
+      icon: open-book
       variant: minimal
 ---
 
-import { Card, CardGrid } from '@astrojs/starlight/components';
+import { Card, CardGrid, LinkCard, Aside } from '@astrojs/starlight/components';
+import CoffeeFund from '../../components/CoffeeFund.astro';
 
-## Next steps
+This is the public face of a department standard: a four-year, compressed cybersecurity roadmap for 600 students at Southern Delta University, a scoreboard that can be audited, and a rulebook that survives the director who wrote it.
+
+## What the dojo actually is
+
+NACSS Dojo — SDU Cyber Command is the research and innovation directorate of the NACSS chapter at Southern Delta University, Ozoro. It runs one standard, not a collection of events.
+
+- **One standard, versioned like software.** The roadmap is a controlled document: v0.1.0 now, changelog on every release.
+- **Evidence over assertion.** A claim of skill needs an artifact: a belt, a lab completion, a write-up, a certificate, a repository, or a recording.
+- **Access is earned and bounded.** No server, Kali instance, or dataset without a role, a signed policy, and an audit trail.
+- **Nigeria-first constraints.** Power, bandwidth, and cash are design inputs, not afterthoughts. The plan assumes under five personal hours a week at the start.
+
+## Four years, compressed
+
+The roadmap runs in eight stages: four class levels, each with a working rank, then the top tier.
+
+| Year | Class | Rank | Focus |
+|---|---|---|---|
+| 1 | Freshman | Cadet | Computing fundamentals, operating systems, networks |
+| 2 | Sophomore | Agent | The web, security basics, first live tooling |
+| 3 | Junior | Sentinel | Specialisms: binary, web, forensics, AI security |
+| 4 | Senior | Warden | Research, defending the vault, mentoring down |
+| — | Vanguard | Vanguard | Top 1%: merge rights, system ownership, guardianship |
+
+Every stage is gated on evidence, not attendance. Promotion to squad, officer, or mentor role additionally requires a Feynman check: explain a tiered list of cybersecurity terms in plain language to a peer, recorded.
+
+## The SDU Hacker Index
+
+Activity is scored, not narrated. The SHI is a 0–100 index from six weighted signals: **Hacking 40%, Writing 20%, Building 15%, Reading 10%, Contribution 10%, Consistency 5%**.
+
+Weights are public so the scoreboard can be argued with. Records are evidence-only, self-verification is blocked by constraint, duplicate credit decays, and the top 10 are manually audited every month.
+
+<Aside type="note">
+The live leaderboard is a filtered view of verified records, not a popularity list. See [Accountability & Roster](/dojo-forum/roster/leaderboard/).
+</Aside>
+
+## Coffee Fund
+
+The 10% Coffee scheme turns bug-bounty payouts into shared infrastructure: contributors give 10% of a payout to a transparent treasury that pays for electricity, data, and event costs. "You drink the coffee, but the guild buys the machine."
+
+<CoffeeFund />
+
+## Latest from the Director
+
+<LinkCard
+  title="Director's Brief #001"
+  href="/dojo-forum/briefs/001-director-brief/"
+  description="The standing intelligence brief: announcements, decisions, and what changed this month."
+  icon="newspaper"
+/>
+
+## Start here
 
 <CardGrid stagger>
-	<Card title="Update content" icon="pencil">
-		Edit `src/content/docs/index.mdx` to see this page change.
+	<Card title="Onboarding" icon="rocket">
+		The join gate: one account per matric number, GitHub, Hacker News, and the intake form. Then your Ubuntu setup.
 	</Card>
-	<Card title="Change page layout" icon="document">
-		Delete `template: splash` in `src/content/docs/index.mdx` to display a
-		sidebar on this page.
+	<Card title="Roadmap v0.1.0" icon="map">
+		The four-year compressed path, stage by stage, with what each stage expects of you.
 	</Card>
-	<Card title="Add new content" icon="add-document">
-		Add Markdown or MDX files to `src/content/docs` to create new pages.
+	<Card title="Living Handbook" icon="book">
+		The constitution, medal criteria, and the writing rubric — the rules in plain language.
 	</Card>
-	<Card title="Configure your site" icon="setting">
-		Edit your `sidebar` and other config in `astro.config.mjs`.
-	</Card>
-	<Card title="Read the docs" icon="open-book">
-		Learn more in [the Starlight Docs](https://starlight.astro.build/).
+	<Card title="Roster & Compliance" icon="shield">
+		The SHI leaderboard, verified student work, and how the unmanaged review model is enforced.
 	</Card>
 </CardGrid>
+
+## The non-negotiables
+
+- One account per matric number, verified against the department list.
+- No personal data in Discord or WhatsApp.
+- No score without evidence, and no evidence verified by its owner.
+- No publication of individual grades.
+- No partner access without a signed agreement and an expiry date.
+
+Questions that are not covered here belong in the complaints category, with a 72-hour acknowledgement and a 14-day decision.

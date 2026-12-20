@@ -1,0 +1,14 @@
+{
+  "status": "pending",
+  "currency": "NGN",
+  "raised_ngn": null,
+  "target_ngn": null,
+  "updated": "2026-12-20",
+  "note": "No figure is published until the Director confirms the ledger. The 10% Coffee scheme: contributors give 10% of a bug-bounty payout to the shared infrastructure fund.",
+  "disbursement_purposes": [
+    "Server and VPS electricity",
+    "Member data and connectivity support",
+    "CTF and event costs",
+    "Belt and typing rewards"
+  ]
+}

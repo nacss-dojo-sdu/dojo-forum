@@ -13,11 +13,26 @@ export default defineConfig({
         { icon: 'discord', label: 'Discord', href: '#' },
       ],
       sidebar: [
-        { label: 'Start Here', autogenerate: { directory: 'onboarding' } },
-        { label: 'Roadmap', autogenerate: { directory: 'roadmap' } },
-        { label: 'Living Handbook', autogenerate: { directory: 'handbook' } },
-        { label: 'Accountability & Roster', autogenerate: { directory: 'roster' } },
-        { label: "The Director's Brief", autogenerate: { directory: 'briefs' } },
+        {
+          label: 'Start Here',
+          items: [{ autogenerate: { directory: 'onboarding' } }],
+        },
+        {
+          label: 'Roadmap',
+          items: [{ autogenerate: { directory: 'roadmap' } }],
+        },
+        {
+          label: 'Living Handbook',
+          items: [{ autogenerate: { directory: 'handbook' } }],
+        },
+        {
+          label: 'Accountability & Roster',
+          items: [{ autogenerate: { directory: 'roster' } }],
+        },
+        {
+          label: "The Director's Brief",
+          items: [{ autogenerate: { directory: 'briefs' } }],
+        },
       ],
     }),
   ],

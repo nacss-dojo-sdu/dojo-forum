@@ -5,6 +5,8 @@ description: The writing and speaking course — 100 core cybersecurity terms, e
 
 **ALL LEVELS · WRITING · THE FEYNMAN RULE**
 
+**Jump to:** [What it is](#what-it-is) · [What you'll learn](#what-you-will-be-able-to-do) · [Syllabus](#syllabus) · [Evidence](#the-evidence-that-earns-it)
+
 > If you cannot explain it to a ten-year-old, you do not understand it yet.
 
 ## What it is
@@ -22,6 +24,15 @@ The Feynman Rule is the dojo's composition course: **100 core cybersecurity term
 - **The spoken check:** record yourself explaining a term from the list. It is graded against the writing rubric — a pass is **3.5 out of 5 or better**.
 - **The written note:** publish a short note on the same term. If nobody can read your work, you have not finished it.
 - A stance, not a recital: "I think X because Y", not a balanced summary.
+
+## Syllabus
+
+| Step | Drill | What it trains |
+|---|---|---|
+| 1 | Pick one term from the list | Precision instead of jargon |
+| 2 | Explain it to a ten-year-old | Plain speech, mechanism first |
+| 3 | Record the talk | The spoken check — pass ≥ 3.5/5 |
+| 4 | Write the note | The written artifact, published |
 
 ## Where it sits in the roadmap
 

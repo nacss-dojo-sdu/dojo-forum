@@ -5,6 +5,8 @@ description: 100L monthly course — maths for technology and maths for security
 
 **100L · MONTHLY · MATHS FOR TECHNOLOGY AND MATHS FOR SECURITY**
 
+**Jump to:** [What it is](#what-it-is) · [What you'll learn](#what-you-will-be-able-to-do) · [Syllabus](#syllabus) · [Evidence](#the-evidence-that-earns-it)
+
 > **We do not do unnecessary maths.** Every problem is one you will meet in code, in a protocol, or in a proof.
 
 ## What it is
@@ -22,6 +24,16 @@ Math Wars is a monthly competition night: Project Euler-style programming proble
 
 - One problem set a month — Project Euler and crypto challenges.
 - A short write-up of how your solution works, posted to the forum.
+
+## Syllabus
+
+| Step | Drill | What it trains |
+|---|---|---|
+| 1 | Your first Project Euler set | Discrete maths as code |
+| 2 | Modular arithmetic | Remainders, primes, inverses |
+| 3 | A cipher you can break | Caesar, Vigenère, XOR — by hand, then by script |
+| 4 | RSA step by step | Why factoring is the hard part |
+| 5 | Math Wars night | Timed solves, on the record |
 
 ## Where it sits in the roadmap
 

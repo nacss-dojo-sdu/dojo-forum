@@ -5,6 +5,8 @@ description: The 100L foundation course — type 60 words per minute at 95% accu
 
 **100L · FOUNDATION · THE TYPING GAUNTLET**
 
+**Jump to:** [What it is](#what-it-is) · [What you'll learn](#what-you-will-be-able-to-do) · [Syllabus](#syllabus) · [Ranks](#how-it-is-measured--the-three-ranks) · [Evidence](#the-evidence-that-earns-it)
+
 > *Your hands must move as fast as your mind. The terminal does not wait for you to look at the keyboard.*
 
 ## What it is
@@ -32,6 +34,16 @@ You take it on [Monkeytype](https://monkeytype.com/) or [typing.io](https://typi
 | Initiate | 30 WPM | 90% |
 | Operator | 60 WPM | 95% |
 | Phantom | 80+ WPM | 98%+ |
+
+## Syllabus
+
+| Step | Drill | What it trains |
+|---|---|---|
+| 1 | Baseline run | Where you actually are, in writing |
+| 2 | Daily code drills | Accuracy before speed |
+| 3 | Symbols and flags | Brackets, pipes, semicolons, slashes — the exploit-code alphabet |
+| 4 | Terminal grounding | The command line in the fingers |
+| 5 | The gauntlet attempt | 60 WPM at 95% on real code, recorded |
 
 ## Where it sits in the roadmap
 

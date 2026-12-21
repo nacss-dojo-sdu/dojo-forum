@@ -17,6 +17,8 @@ Two things happen at once: you specialise, and you start giving back. Sentinels 
 - The Feynman check passed for any squad or officer role you hold.
 - A lab environment you can rebuild from scratch.
 
+**Path gate:** Intermediate 100% + Advanced 50%.
+
 ## The specialism tracks
 
 Pick one primary track and one secondary. Depth in one beats a tour of four.

@@ -47,6 +47,7 @@ A write-up that shows a working result without method or limits scores well on e
 ## How scoring is used
 
 - Scores feed the SHI writing signal only after verification, and never as a public individual grade.
+- **Public writing is a gate.** Every rank progression needs at least one public artifact: a CTF or lab write-up, a Feynman explanation of a security concept, or a 500-word reflection on what was learned and what broke.
 - A rejected evidence rate above a threshold triggers full re-review of that member's records.
 - Top-10 records are manually audited monthly by operations, not by the director.
 - Disputes run on a short clock with an appeal to the sponsor, and every decision is logged.

@@ -32,6 +32,8 @@ The motto is the thesis: **from the silicon, to the web — sending capacity ove
 
 This is the first assembly of an eight-month tenure, from 21 December 2026 to 21 August 2027. The public reveal is 1 January 2027. The target is **twenty pristine hackers** before the tenure closes.
 
-After that, the model is meant to travel. We are building it as a non-profit franchise for the **Mitnick Security Engineer**: the self-taught hacker with no teacher and no money, who learns by doing and leaves a record behind. The handbook, the roadmap, and the gates will be open for any chapter or self-learner to adopt.
+NACSS Dojo is not a club at one university. It is an open protocol, and Southern Delta University is **Instance #001** — see [The Protocol](/dojo-forum/dojo/protocol/). The roadmap, handbook, review workflow, and gates are forkable by any campus or self-learner group that wants to run the same standard.
+
+After the tenure, the model is meant to travel as a non-profit franchise for the **Mitnick Security Engineer**: the self-taught hacker with no teacher and no money, who learns by doing and leaves a record behind.
 
 The next step is yours: take the [join gate](/dojo-forum/onboarding/02-join-gate/), then start [the plan](/dojo-forum/dojo/plan/).

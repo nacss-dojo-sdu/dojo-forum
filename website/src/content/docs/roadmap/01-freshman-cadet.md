@@ -17,6 +17,8 @@ A hard rule applies for the whole stage: **no live web vulnerability work until 
 - A laptop that can run a browser and a terminal, or access to a lab machine.
 - A backup you have tested. If you are installing Ubuntu, follow the [setup page](/dojo-forum/onboarding/03-ubuntu-setup/) and do not skip the restore test.
 
+**Path gate:** Pre-security 100% + Beginner 50%.
+
 ## Sequence
 
 The stage runs as a linear sequence with one deliberate concurrency: networking and operating systems run alongside each other.

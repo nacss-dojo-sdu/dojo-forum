@@ -54,9 +54,33 @@ Finality is the end of the pipeline, not a ceremony:
 - your handover is complete and your successor is named;
 - your record stays on the leaderboard archive.
 
+## MVP scope — what is enforced now
+
+The first semester enforces four things only:
+
+1. **Onboarding** — GitHub, Hacker News, Ubuntu setup.
+2. **The typing gauntlet.**
+3. **pwn.college Linux Luminarium** — the white belt.
+4. **One Feynman talk.**
+
+Everything else on this site is documented as a future phase, not enforced. The Agent stage opens when 20 to 30 people finish the Cadet line. This is deliberate: a standard that launches all four years at once burns out the cohort and the officers.
+
+## Single source of truth
+
+Rules, ranks, medals, rubrics, and deadlines live on this site and in this repository — not in WhatsApp messages or Discord threads.
+
+- **WhatsApp** — announcements and the funnel only.
+- **Discord** — the live workspace.
+- **GitHub** — the immutable ledger: pull requests, reviews, merges.
+- **This site** — the published rulebook.
+
+If the Director disappears tomorrow, the system runs from the repository and the site.
+
 ## The evidence chain
 
 Every step follows the same chain: **artifact → verifier (not the owner) → audit row → SHI signal**. If any link is missing, the step did not happen.
+
+**Public writing is part of the chain.** Every rank progression needs at least one public artifact: a CTF or lab write-up, a Feynman explanation, or a 500-word reflection on what was learned and what broke. It is linked in the promotion pull request.
 
 ## The tenure calendar
 
@@ -73,3 +97,4 @@ Calendar dates after the reveal are working targets, not promises; they move wit
 ## Changelog
 
 - **0.1.0 — 21 Dec 2026** — first published pipeline, tenure calendar, and evidence chain.
+- **0.1.1 — 21 Dec 2026** — four-path mapping (Pre-security → Beginner → Intermediate → Advanced), MVP scope, public-writing gate, single-source-of-truth rule.

@@ -1,0 +1,27 @@
+name: Announce merged work
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  announce:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Post commit to #proof-of-work
+        env:
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          MESSAGE: ${{ github.event.head_commit.message }}
+          ACTOR: ${{ github.actor }}
+          URL: ${{ github.event.head_commit.url }}
+        run: |
+          if [ -z "$WEBHOOK" ]; then
+            echo "DISCORD_WEBHOOK_URL is not set — skipping announcement."
+            exit 0
+          fi
+          PAYLOAD=$(jq -n --arg a "$ACTOR" --arg m "$MESSAGE" --arg u "$URL" \
+            '{content: ("**Proof of work merged** · " + $a + "\n" + $m + "\n" + $u)}')
+          curl -fsS -H "Content-Type: application/json" -d "$PAYLOAD" "$WEBHOOK"

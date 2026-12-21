@@ -19,13 +19,34 @@ Four class levels, each with a working rank, then the top tier. The class name i
 
 Progression is gated on evidence, not attendance. A stage is complete when its artifacts exist and its gate is passed.
 
+## The four paths, mapped to the four levels
+
+The curriculum runs as four paths. They map onto the four class levels with one rule: **each level requires the path before it at 100%, then the next path at 50%.**
+
+| Path | What it covers | Served level | Requirement |
+|---|---|---|---|
+| Pre-security | The universal start: security vocabulary, how the field works, the first terminal and the first lab | Every new student, any level | 100% before anything else |
+| Beginner | Computing fundamentals, operating systems, networks, first programming | 100L // Cadet | 50% after Pre-security |
+| Intermediate | Web, scripting, lab work, first specialism | 200L // Agent | 100% |
+| Advanced | Specialisation depth, research, capstone | 300L // Sentinel and 400L // Warden | 100% |
+
+How the rule lands on each level:
+
+1. **Every new student starts at Pre-security** — whether 100L or a self-learner — and completes it 100%. No exceptions, no skipping to the tools.
+2. **100L // Cadet** = Pre-security 100% + Beginner 50%.
+3. **200L // Agent** = Beginner 100% + Intermediate 50%.
+4. **300L // Sentinel** = Intermediate 100% + Advanced 50%.
+5. **400L // Warden** = Advanced 100%.
+
+**Public writing is a gate.** Every rank progression requires at least one public artifact: a CTF or lab write-up, a Feynman explanation of a security concept, or a 500-word reflection on what was learned and what broke. The artifact is linked from the promotion pull request.
+
 ## What each stage is for
 
 **Freshman // Cadet.** The foundation sequence: pre-security basics, computing fundamentals from first principles, operating systems, and networks. The order matters — networking and Linux run together, and no student touches a live web vulnerability before the OS underneath it is understood. Typical sources: a pre-security track, a networking fundamentals course, a Linux fundamentals course, a first programming language, and an intro-to-cybersecurity course.
 
 **Sophomore // Agent.** The transition from foundations to practice. Networking first, Linux in parallel, one scripting language, then low-level material saved for later in the year rather than upfront. The point is to move from "uses tools" to "understands the machine the tools act on", and to start working in a lab environment rather than only reading about one.
 
-**Junior // Sentinel.** Specialisation. Binary, web, forensics, and AI security are the named directions; a Sentinel picks a domain and goes deep enough to be useful to a team. Depth is measured by artifacts: a write-up, a solved set, a tool, or a report.
+**Junior // Sentinel.** Specialisation. Binary, web, forensics, and AI security are the named directions; a Sentinel picks a domain and goes deep enough to be useful to a team. Depth is measured by artifacts: a write-up, a solved set, a tool, or a report. A parallel [Governance & Policy track](/dojo-forum/roadmap/05-governance-policy/) runs beside the technical tracks for members who own policy, licensing, documentation, and operations instead of exploitation.
 
 **Senior // Warden.** Research, defending the vault, and mentoring down. A Warden produces work the directorate can keep, and is accountable for the people and systems around them.
 

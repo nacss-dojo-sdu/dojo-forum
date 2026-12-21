@@ -17,6 +17,8 @@ The four jobs: produce research, defend the vault, mentor down, and prepare the 
 - A Feynman check passed at the 200-term tier, and one at the 300+ tier for any command role.
 - A clean integrity record and no unresolved disputes.
 
+**Path gate:** Advanced 100%.
+
 ## The work
 
 ### 1. Research or a capstone

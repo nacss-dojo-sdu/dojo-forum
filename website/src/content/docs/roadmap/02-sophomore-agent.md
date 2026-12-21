@@ -17,6 +17,8 @@ A hard rule carries over from stage one: no live web vulnerability work until th
 - Completion of the Freshman sequence, or a documented exemption by the belt officer.
 - A lab environment: your own machine with a virtual environment, or a lab machine.
 
+**Path gate:** Beginner 100% + Intermediate 50%.
+
 ## Sequence
 
 ### 1. Networking (first and always)

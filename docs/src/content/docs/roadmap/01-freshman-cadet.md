@@ -103,7 +103,7 @@ Write it daily. Five minutes, four lines:
 
 One review entry each week: what I planned, what happened, what I will change. A journal that only records wins is a diary; this one records the failures that produced the learning. Entries are part of the evidence: an officer must be able to read one and understand what you actually did.
 
-A free journalling course is assigned as the standard (see the resource list for the current link).
+The assigned free course: Open University OpenLearn's *Succeed with learning* — the learning journal and reflective-writing sections are free and are the academic standard we follow (https://www.open.edu/openlearn/mod/oucontent/view.php?id=19241&section=1.3). For a gentler six-day introduction to journalling itself, Insight Timer's *Introduction to Journaling* is free (https://insighttimer.com/meditation-courses/introduction-to-journaling).
 
 ### Optional: programming
 

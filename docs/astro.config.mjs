@@ -54,13 +54,13 @@ export default defineConfig({
   var base = '/dojo-forum';
   var items = [
     ['Onboarding', '/onboarding/01-welcome/', '/onboarding/'],
+    ['Events', '/dojo/activities/', '/dojo/activities/'],
     ['Training', '/courses/', '/courses/'],
-    ['Paths', '/roadmap/overview/', '/roadmap/'],
+    ['Briefings', '/briefs/001-director-brief/', '/briefs/'],
     ['Resources', '/dojo/resources/', '/dojo/resources/'],
-    ['Handbook', '/handbook/genesis-constitution/', '/handbook/'],
-    ['Briefs', '/briefs/001-director-brief/', '/briefs/'],
-    ['Learners', '/dojo/for-pilot-learners/', '/dojo/for-pilot-learners/'],
-    ['Dojo', '/dojo/about/', '/dojo/']
+    ['Webinars', '/signal/podcast/', '/signal/podcast/'],
+    ['Sponsors', '/dojo/support/', '/dojo/support/'],
+    ['About', '/dojo/about/', '/dojo/about/']
   ];
   var nav = document.createElement('nav');
   nav.className = 'dojo-nav';

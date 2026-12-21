@@ -13,9 +13,13 @@ When a member earns from a bug bounty, they can give 10% to a transparent treasu
 
 The treasury is public: every credit and debit is visible to every member. To put something in, bring it to the forum.
 
+## Strategic partners
+
+When the dojo has partners, this is where they live: a grid of dark tiles, each partner's mark on it — the way Black Hat runs its Strategic Partners wall. Companies and sponsors signed here appear across the site, the forum and the README. The wall is open to the first partner.
+
 ## Sponsor us
 
-Sponsor logos are displayed on this site, on the forum, and in the standard sponsor wall position. When the first sponsor signs, the wall gets built.
+Sponsor logos are displayed here, on the forum, and on the website, in the standard sponsor wall position. When the first sponsor signs, the wall gets built.
 
 ## Partner with us
 

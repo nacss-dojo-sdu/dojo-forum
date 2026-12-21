@@ -206,3 +206,5 @@ starlight-theme-select select {
 .cat-meta { font-size: 0.8rem; color: var(--sl-color-gray-3); margin-top: 0.5rem; }
 .cat-links { margin-top: auto; padding-top: 0.6rem; }
 .cat-links a { font-size: 0.85rem; font-weight: 600; text-decoration: none; color: var(--sl-color-accent); }
+.dojo-nav { overflow-x: auto; scrollbar-width: none; }
+.dojo-nav::-webkit-scrollbar { display: none; }

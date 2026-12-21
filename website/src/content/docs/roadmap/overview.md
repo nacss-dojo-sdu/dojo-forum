@@ -73,6 +73,6 @@ The weights are public so the scoreboard can be argued with. Anti-gaming control
 
 ## What v0.1.0 does not cover
 
-Stage-by-stage curricula for Junior and Senior are being finalised with the deputies; they will land as v0.1.1 with the changelog. The medal criteria and the resource curation matrix are published in the handbook and roster sections when their specs are confirmed.
+The 3×3 resource curation matrix is still being specified and will be published with the changelog when its axes are confirmed. Medal criteria are published in the handbook as a v0.1.0 criteria set; medal artwork awaits the Director's sign-off.
 
 Use this page to orient. Use the stage pages to plan. Use the handbook to know the rules.

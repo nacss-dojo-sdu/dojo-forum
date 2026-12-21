@@ -81,4 +81,4 @@ The constitution is versioned. Amendments need the sponsor, the student represen
 
 ## 10. Open items
 
-The medal criteria and the resource curation matrix are being specified and will be published as separate handbook pages. Until then, this constitution governs.
+The medal criteria are published as a separate handbook page. The 3×3 resource curation matrix is still being specified and will be published when its axes are confirmed.

@@ -71,6 +71,23 @@ export default defineConfig({
   if (host) header.insertBefore(nav, host); else header.appendChild(nav);
 });`,
         },
+        {
+          tag: 'script',
+          content: `document.addEventListener('DOMContentLoaded', function () {
+  var sc = document.querySelector('.sidebar-content');
+  if (!sc || sc.querySelector('.dojo-side-foot')) return;
+  var foot = document.createElement('div');
+  foot.className = 'dojo-side-foot';
+  foot.innerHTML =
+    '<div class="dojo-side-social">' +
+      '<a href="https://github.com/nacss-dojo-sdu">GitHub</a>' +
+      '<a href="https://news.ycombinator.com">Hacker News</a>' +
+      '<a href="https://discord.com/">Discord</a>' +
+    '</div>' +
+    '<a class="dojo-side-cta" href="/dojo-forum/onboarding/02-join-gate/">Start the join gate →</a>';
+  sc.appendChild(foot);
+});`,
+        },
       ],
       social: [
         { icon: 'github', label: 'GitHub', href: 'https://github.com/nacss-dojo-sdu' },

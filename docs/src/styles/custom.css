@@ -135,3 +135,42 @@ starlight-theme-select select {
 .header .header:has(> nav.dojo-nav) {
 	grid-template-columns: auto auto 1fr auto;
 }
+
+/* ---- Sidebar restyle: astro.build menu structure, our colours ---- */
+@media (max-width: 50em) {
+	.sidebar-pane { background: var(--sl-color-bg); }
+	.sidebar-content { padding: 0.25rem 1.15rem 2.2rem; }
+	ul.top-level > li > details > summary {
+		padding: 1.05rem 0.15rem !important;
+		border-bottom: 1px solid var(--sl-color-hairline);
+		font-size: 1.22rem;
+		font-weight: 600;
+	}
+	ul.top-level > li > details > summary .large { font-size: 1.22rem; }
+	ul.top-level > li > details > summary .caret { opacity: 0.55; }
+	ul.top-level > li > details > ul > li > a {
+		padding: 0.5rem 0.5rem 0.5rem 1rem;
+		font-size: 1rem;
+		border-radius: 0.55rem;
+	}
+	ul.top-level > li > details > ul > li > a[aria-current='page'] {
+		background: linear-gradient(135deg, var(--sl-color-accent), var(--sl-color-accent-high, var(--sl-color-accent)));
+		color: #fff;
+		font-weight: 600;
+	}
+}
+.dojo-side-foot { margin-top: 1.6rem; display: flex; flex-direction: column; gap: 1rem; }
+.dojo-side-social { display: flex; gap: 0.55rem; flex-wrap: wrap; }
+.dojo-side-social a {
+	font-size: 0.82rem; font-weight: 500; color: var(--sl-color-gray-2);
+	border: 1px solid var(--sl-color-hairline); border-radius: 999px;
+	padding: 0.3rem 0.7rem; text-decoration: none;
+}
+.dojo-side-social a:hover { color: var(--sl-color-white); border-color: var(--sl-color-accent); }
+.dojo-side-cta {
+	display: block; text-align: center; text-decoration: none;
+	padding: 0.8rem 1rem; border-radius: 999px; font-weight: 600; color: #fff;
+	background: linear-gradient(135deg, #4b5cff, #7c88ff);
+}
+.dojo-side-cta:hover { filter: brightness(1.08); }
+@media (min-width: 50.001em) { .dojo-side-foot { display: none; } }

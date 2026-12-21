@@ -11,6 +11,7 @@ export default defineConfig({
       logo: { src: './src/assets/shugyo-logo.svg', alt: '修行 · Shugyō' },
       customCss: ['./src/styles/custom.css'],
       lastUpdated: true,
+      pagination: false,
       editLink: {
         baseUrl: 'https://github.com/nacss-dojo-sdu/dojo-forum/edit/main/docs/',
       },

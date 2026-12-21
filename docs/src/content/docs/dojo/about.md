@@ -4,6 +4,13 @@ description: The problem we saw, the solution we have, and what we are doing nex
 ---
 
 Cybersecurity pays for proof. A degree certifies that you sat down; the field asks whether you can do the job. NACSS SDU Dojo exists because we watched graduates arrive at interviews unable to trace a packet — and decided to build the missing layer ourselves.
+## The standard in four numbers
+
+- **4** compressed years — freshman to Vanguard.
+- **6** weighted signals — the SHI scoreboard: Hacking, Writing, Building, Reading, Contribution, Consistency.
+- **4** paths — red, blue, purple, governance.
+- **20** pristine hackers — the tenure target.
+
 ## The problem we saw
 
 Every year, a new set of cybersecurity students graduates from Nigerian universities. Many of them cannot do the job.

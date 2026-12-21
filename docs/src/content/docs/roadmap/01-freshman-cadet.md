@@ -60,6 +60,51 @@ Learn the terminal as a working environment, not a maze: files, permissions, pro
 
 Networking comes first in the job market and first in the dependency chain: you cannot test or defend what you cannot trace.
 
+### 5. Maths for technology and security — Math Wars
+
+The rule is blunt: **we do not do unnecessary maths.** No calculus for its own sake, no pure-maths proof culture. Only the maths the work actually uses.
+
+The working list:
+
+- **Number theory and modular arithmetic** — RSA, Diffie-Hellman, hashes, finite fields.
+- **Discrete probability and counting** — the birthday problem, guess rates, why 32 bits is not enough.
+- **Boolean logic and set theory** — gates, conditions, access control.
+- **Linear algebra** — data, machine learning, and where matrix mistakes become attack surface.
+- **Graphs** — networks, reachability, attack paths.
+- **Basic statistics** — base rates, false positives, how to read a scan result.
+
+Why the rest is left out: a topic earns its place only if it shows up in a lab, an attack, a defence, or a cryptographic argument.
+
+**Math Wars** is the monthly competition that makes it stick: Project Euler problems, CryptoHack challenges, and crypto CTFs. It is scored and kept on the record like everything else.
+
+### 6. Mental models and critical thinking
+
+The thinking layer runs through the whole year, not as a separate subject. The working set:
+
+- First principles — what is actually true here?
+- Inversion — how would this fail?
+- Second-order thinking — and then what?
+- Base rates — what normally happens to people who try this?
+- Chesterton's fence — why is this rule here before you remove it?
+- Map is not the territory — the diagram is not the machine.
+
+Practice: one written model per week applied to something that happened in the lab. Say what you believed, what you observed, and what you will change. "What would have to be true?" is the question you ask before arguing.
+
+Free reading: Farnam Street's *Mental Models* and Gabriel Weinberg's *Mental Models I Find Repeatedly Useful*. These are starting lists, not doctrine.
+
+### 7. The learning journal
+
+Write it daily. Five minutes, four lines:
+
+1. What I did.
+2. What broke.
+3. What I learned.
+4. What I will try next.
+
+One review entry each week: what I planned, what happened, what I will change. A journal that only records wins is a diary; this one records the failures that produced the learning. Entries are part of the evidence: an officer must be able to read one and understand what you actually did.
+
+A free journalling course is assigned as the standard (see the resource list for the current link).
+
 ### Optional: programming
 
 Python is the practical scripting language for the rest of the standard. C and assembly are saved for later in the journey; they make more sense once Python and Linux are comfortable.
@@ -72,6 +117,8 @@ Each block produces at least one artifact:
 - Fundamentals: a project or exercise set you can point to.
 - Operating systems: a lab completion list from pwn.college or an equivalent.
 - Networks: a subnetting or lab record.
+- Math Wars: solved problems and a writeup of at least one.
+- Journal: the log itself, and one weekly review an officer can read.
 
 Nothing here is credited on self-report alone. A record needs a URL, a screenshot, or an officer's sign-off, and someone other than you verifies it.
 

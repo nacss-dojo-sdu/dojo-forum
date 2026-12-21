@@ -42,7 +42,7 @@ How the rule lands on each level:
 
 ## What each stage is for
 
-**Freshman // Cadet.** The foundation sequence: pre-security basics, computing fundamentals from first principles, operating systems, and networks. The order matters — networking and Linux run together, and no student touches a live web vulnerability before the OS underneath it is understood. Typical sources: a pre-security track, a networking fundamentals course, a Linux fundamentals course, a first programming language, and an intro-to-cybersecurity course.
+**Freshman // Cadet.** The foundation sequence: pre-security basics, computing fundamentals from first principles, operating systems, and networks. The order matters — networking and Linux run together, and no student touches a live web vulnerability before the OS underneath it is understood. Three things run alongside all year: **Math Wars** (maths for technology and security only — number theory, probability, logic, graphs; no unnecessary maths), **mental models and critical thinking**, and the **learning journal** (daily four lines, one weekly review). Typical sources: a pre-security track, a networking fundamentals course, a Linux fundamentals course, a first programming language, and an intro-to-cybersecurity course.
 
 **Sophomore // Agent.** The transition from foundations to practice. Networking first, Linux in parallel, one scripting language, then low-level material saved for later in the year rather than upfront. The point is to move from "uses tools" to "understands the machine the tools act on", and to start working in a lab environment rather than only reading about one.
 

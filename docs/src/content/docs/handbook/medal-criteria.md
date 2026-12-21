@@ -3,6 +3,7 @@ title: Medal Criteria
 description: The circular medal system — what each medal is awarded for, who awards it, and where it is recorded.
 ---
 
+A medal is a claim with a name on it: this happened, this person did it, this officer verified it. Every medal on this page has a criterion, an evidence rule, and an owner.
 A medal is a circular emblem issued for a verified milestone. It is not a participation sticker: every medal has a criterion, an evidence rule, and a named officer who can award it.
 
 Medals are distinct from the GitHub rank badge. The badge says which stage you are in; the medal says what you did to get there. One person can hold several medals and only one stage.

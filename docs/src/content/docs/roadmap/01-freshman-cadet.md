@@ -3,6 +3,7 @@ title: Freshman // Cadet
 description: Year one — pre-security, computing fundamentals, operating systems, and networks.
 ---
 
+Year one exists for one reason: to make the machine legible. You will learn how a computer computes, how an operating system holds it together, and how a packet moves — then prove each part with a task you can point to. Everything after Cadet assumes this layer is understood, not memorised.
 Stage 1 of the compressed roadmap. The Cadet stage is mandatory for the 100L cohort and starts with the first typing baseline.
 
 ## What this stage is for

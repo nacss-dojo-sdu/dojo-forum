@@ -7,7 +7,7 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'NACSS SDU Dojo',
-      description: 'Cybersecurity Roadmap, Handbook & Proof-of-Work Ledger',
+      description: 'The NACSS SDU Dojo — a four-year, compressed cybersecurity standard from pre-security to Vanguard: belts, labs, a public Hacker Index, and proof-of-work reviewed by pull request. Instance #001: Southern Delta University.',
       logo: { src: './src/assets/shugyo-logo.svg', alt: '修行 · Shugyō' },
       customCss: ['./src/styles/custom.css'],
       lastUpdated: true,

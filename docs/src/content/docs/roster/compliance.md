@@ -3,6 +3,7 @@ title: Compliance
 description: Who can access what, the twelve policies, and how the dojo enforces them.
 ---
 
+The rules only work if the machine enforces them. Compliance is the permission model behind the standard: deny-by-default, enforced in the software, and logged so every privileged action can be reconstructed.
 Compliance is the permission model behind the standard. It is deny-by-default, it is enforced in the software rather than in a memo, and it is logged so that every privileged action can be reconstructed.
 
 This page is the plain-language summary. The authoritative rules are in the [Genesis Constitution](/dojo-forum/handbook/genesis-constitution/).

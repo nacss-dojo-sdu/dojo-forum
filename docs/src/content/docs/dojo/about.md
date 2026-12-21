@@ -3,6 +3,7 @@ title: About
 description: The problem we saw, the solution we have, and what we are doing next.
 ---
 
+Cybersecurity pays for proof. A degree certifies that you sat down; the field asks whether you can do the job. NACSS SDU Dojo exists because we watched graduates arrive at interviews unable to trace a packet — and decided to build the missing layer ourselves.
 ## The problem we saw
 
 Every year, a new set of cybersecurity students graduates from Nigerian universities. Many of them cannot do the job.

@@ -3,6 +3,7 @@ title: The Law Book — Offices and Duties
 description: What each office requires, what it does, and what a contender must bring.
 ---
 
+An office is a duty with a deadline, not a title. This book states what you must be to contend for each office, what the office owes the dojo, and what disqualifies you.
 The law book is the role book for the association. It states what you must be to contend for an office, what the office owes the dojo, and what disqualifies you.
 
 It is read with the [Genesis Constitution](/dojo-forum/handbook/genesis-constitution/), which holds the rules; this page holds the duties.

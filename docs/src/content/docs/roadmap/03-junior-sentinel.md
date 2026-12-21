@@ -3,6 +3,7 @@ title: Junior // Sentinel
 description: Year three — choose a specialism and go deep enough to be useful to a team.
 ---
 
+Year three is where you leave the shared path. You pick one specialism — binary, web, forensics, AI security, cryptography — and go deep enough to be useful to a team.
 Stage 3 of the compressed roadmap. The Sentinel stage is where the path stops being common and starts being yours: you pick a domain and go deep.
 
 ## What this stage is for

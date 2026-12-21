@@ -3,6 +3,7 @@ title: The Platforms
 description: What lives where — site, GitHub, Discord, newsletter, Tally, WhatsApp — and the ideas we borrow from strong chapters.
 ---
 
+Six platforms run the dojo, and each has exactly one job. This page says what goes where — and what we deliberately do not build.
 The dojo runs on six platforms. Each one has a job. None of them tries to do another's job.
 
 ## What lives where

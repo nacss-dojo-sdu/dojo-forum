@@ -44,15 +44,17 @@ It asks for:
 - Matriculation number.
 - Level: 100L, 200L, 300L, or 400L.
 - Email address you actually check.
-- GitHub username and Hacker News handle.
+- The link to your GitHub profile, and your Hacker News handle.
 - A short answer to "what do you want to be able to do when you finish?" Two or three sentences is plenty.
 - A consent checkbox covering what is collected, why, who sees it, how long it is kept, and how to withdraw it.
+
+Before you submit, look at two things so you know what you are signing: the [association's GitHub organisation](https://github.com/nacss-dojo-sdu) shows the structure you will work in, and the [roadmap overview](/dojo-forum/roadmap/overview/) is the summary of what you are signing up for. Then come back and complete the form.
 
 What happens after you submit:
 
 1. The directorate matches your matric number against the department list. This is the one account per person check.
-2. If you match, your `MEMBER` role is granted and you are told how to reach the forum and the Discord.
-3. If you do not match, you are not refused — you are asked to confirm the matric number or wait for the department list to update. No score is created from an unverified record.
+2. If you match, you are sent to the Discord server — the announcement server is the first channel you will see.
+3. The Telegram bot then asks for your matric number and level. It synchronises the two against your form, and **everyone starts at #100 for now** — nobody in the department has learned anything yet, so the bot adds everybody to the 100 server.
 4. Your consent is recorded with the date and the version of the policy you accepted.
 
 > **Note.** If you are an alumni, you do not go through the join gate. You opt in, and your data is retained only with that opt-in.

@@ -174,3 +174,9 @@ starlight-theme-select select {
 }
 .dojo-side-cta:hover { filter: brightness(1.08); }
 @media (min-width: 50.001em) { .dojo-side-foot { display: none; } }
+
+/* ---- Level badges ---- */
+.badge-row { display: flex; flex-wrap: wrap; gap: 1.2rem; margin: 1.4rem 0 1.8rem; }
+.badge-row figure { margin: 0; text-align: center; }
+.badge-row img { display: block; width: 140px; height: auto; }
+.badge-row figcaption { font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--sl-color-gray-3); margin-top: 0.35rem; }

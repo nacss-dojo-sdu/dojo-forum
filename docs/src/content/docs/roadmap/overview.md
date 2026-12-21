@@ -99,3 +99,33 @@ The weights are public so the scoreboard can be argued with. Anti-gaming control
 The 3×3 resource curation matrix is still being specified and will be published with the changelog when its axes are confirmed. Medal criteria are published in the handbook as a v0.1.0 criteria set; medal artwork awaits the Director's sign-off.
 
 Use this page to orient. Use the stage pages to plan. Use the handbook to know the rules.
+## The Cadet Mandate — Phase 0
+
+Every 100L student begins as a Cadet and passes the Cadet Mandate before the roadmap starts:
+
+- **The mindset shift** — from passing exams to building legacy. The syllabus is the floor, not the ceiling.
+- **The mandatory accounts**, in tiers. Tier A (required before the invite): GitHub with the NACSS badge on your profile README, Hacker News, TryHackMe, pwn.college. Tier B: the forum and X. Tier C (created only): Bugcrowd, Intigriti and HackerOne — live when the Shugyō reaches vulnerability work.
+- **The OS mandate** — Ubuntu Linux installed as your primary OS. Learn the terminal.
+- **The Typing Gauntlet** — 60 WPM at 95% accuracy on real code. Fail it, and you do not pass Cadet training.
+- **The technical foundation** — TryHackMe Pre-Security, pwn.college Linux Luminarium (Dojos 1 & 2), OverTheWire Bandit levels 0–15, and at least 5 beginner picoCTF challenges solved.
+- **The Feynman Rule** — 100 core cybersecurity terms, each explained as if teaching a ten-year-old. The list is in the Okite.
+- **Soft skills and tools** — basic Excel, Canva and CapCut, and your TryHackMe walkthrough presented on the forum.
+
+Pass the Mandate, and a Cadet becomes an **Agent**.
+
+## The belt ladder
+
+| Belt | Level | Earned from |
+|---|---|---|
+| White | 100L | pwn.college Dojos 1 & 2, Linux command line, file systems, basic networking |
+| Orange | 200L | The first 200L belt on the ladder |
+| Yellow | 200L | pwn.college Dojos 3 & 4 — memory, assembly, how programs execute |
+| Green | 300L | pwn.college Dojos 5 & 6 — binary exploitation, buffer overflows, reverse engineering |
+| Blue | 400L | The highest belt earnable on pwn.college today |
+| Purple, Brown, Red, Black | — | To come; Black is the Grandmasters' belt |
+
+The **Typing Gauntlet** climbs on the same ladder: Initiate (30 WPM, 90%), Operator (60 WPM, 95%), Phantom (80+ WPM, 98%+).
+
+## The rewards
+
+The road pays those who walk it. The **In-Fatigable Badge** names the indefatigable best a contributor — an architect of the system itself. The **VC Recommendation** goes to the Overall Balanced Student. **Industry flights** carry the top students to conferences and company headquarters, pitched to partners who get first access to the talent. Belts are worn — physical lanyards and wristbands. And every contributor's access to the server and the AI never expires.

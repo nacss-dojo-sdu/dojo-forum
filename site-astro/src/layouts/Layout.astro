@@ -1,0 +1,73 @@
+---
+import '../styles/site.css';
+
+interface Props {
+	title?: string;
+	description?: string;
+	/** optional small label shown above the h1 on doc pages */
+}
+
+const { title = 'NACSS SDU Dojo', description = 'Cybersecurity roadmap, handbook, and proof-of-work ledger for the NACSS Dojo — SDU Cyber Command.' } = Astro.props;
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+const nav = [
+	{ href: '/onboarding/01-welcome/', label: 'Onboarding' },
+	{ href: '/roadmap/overview/', label: 'Roadmap' },
+	{ href: '/handbook/genesis-constitution/', label: 'Handbook' },
+	{ href: '/roster/leaderboard/', label: 'Roster & SHI' },
+	{ href: '/briefs/001-director-brief/', label: 'Briefs' },
+	{ href: '/dojo/about/', label: 'Dojo' },
+];
+
+const path = Astro.url.pathname.replace(/\/$/, '');
+const isActive = (href: string) => path === `${base}${href.replace(/\/$/, '')}`;
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>{title} · NACSS SDU Dojo</title>
+		<meta name="description" content={description} />
+		<link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
+		<link rel="preload" href={`${base}/fonts/Inter.woff2`} as="font" type="font/woff2" crossorigin="anonymous" />
+		<link rel="preload" href={`${base}/fonts/Obviously.woff2`} as="font" type="font/woff2" crossorigin="anonymous" />
+	</head>
+	<body>
+		<header class="topbar">
+			<div class="topbar-inner">
+				<a class="brand" href={`${base}/`}>
+					<img src={`${base}/logo.svg`} alt="" width="30" height="30" />
+					<span>NACSS SDU Dojo</span>
+					<small>修行</small>
+				</a>
+				<nav class="navlinks" aria-label="Main">
+					{nav.map((item) => (
+						<a href={`${base}${item.href}`} aria-current={isActive(item.href) ? 'page' : undefined}>
+							{item.label}
+						</a>
+					))}
+					<a class="navcta" href={`${base}/onboarding/02-join-gate/`}>Join</a>
+				</nav>
+			</div>
+		</header>
+
+		<main>
+			<slot />
+		</main>
+
+		<footer>
+			<div class="wrap foot">
+				<span class="motto">From the silicon, to the web — sending capacity over sitting capacity.</span>
+				<span>
+					<a href="https://github.com/nacss-dojo-sdu">GitHub</a> ·
+					<a href="https://news.ycombinator.com">Hacker News</a> ·
+					<a href="https://discord.com/">Discord</a> ·
+					<a href={`${base}/dojo/protocol/`}>Protocol</a>
+				</span>
+			</div>
+		</footer>
+	</body>
+</html>

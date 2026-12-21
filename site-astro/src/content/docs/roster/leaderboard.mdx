@@ -1,0 +1,25 @@
+---
+title: SHI Leaderboard
+description: The SDU Hacker Index — a filtered, auditable view of verified records.
+---
+
+import ShiLeaderboard from '../../../components/ShiLeaderboard.astro';
+
+The SDU Hacker Index is a 0–100 score built from six weighted signals: **Hacking 40%, Writing 20%, Building 15%, Reading 10%, Contribution 10%, Consistency 5%**.
+
+Only verified records count. Self-verification is blocked, duplicate credit decays, and the top 10 are manually audited every month. The leaderboard shows scores and ranks — never grades, matric numbers, or personal data.
+
+<ShiLeaderboard />
+
+The index is also rendered as an [interactive isometric gauge](/dojo-forum/dojo/shi-gauge/).
+
+## How to read a row
+
+- **Level** is the class stage (100L–400L) or Vanguard for the top tier.
+- **Board** is the activity board the record was earned on.
+- **Signals** are the six component scores before weighting. A strong Hacking score with a low Consistency score is a different profile from the reverse, and the total does not hide that.
+- **Total** is the weighted sum, rounded to two decimals.
+
+## What this page does not do
+
+It does not rank people by attendance, and it does not publish anything that has not been verified. If your record is missing here, the likely cause is unverified evidence or a retention rule, not a low score.

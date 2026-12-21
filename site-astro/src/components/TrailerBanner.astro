@@ -1,0 +1,155 @@
+---
+import events from '../data/events.json';
+
+const trailer = events.trailer ?? {};
+const next = (events.upcoming ?? [])[0] ?? null;
+const hasVideo = Boolean(trailer.video_url);
+---
+
+<section class="trailer" aria-label="Event trailer">
+	<div class="trailer-copy">
+		<p class="kicker">Trailer · Season 01</p>
+		<h2>{trailer.title ?? 'NACSS Dojo'}</h2>
+		<p class="caption">{trailer.caption}</p>
+
+		{next && (
+			<p class="next">
+				<span class="next-label">Next up</span>
+				<span class="next-title">{next.title}</span>
+				<span class="next-date">{next.date}</span>
+			</p>
+		)}
+
+		<div class="actions">
+			{hasVideo ? (
+				<a class="play" href={trailer.video_url} rel="noopener">
+					<span aria-hidden="true">▶</span> Watch the trailer
+				</a>
+			) : (
+				<span class="play is-pending" aria-disabled="true">
+					<span aria-hidden="true">▶</span> Trailer pending
+				</span>
+			)}
+			<a class="more" href="/dojo-forum/legacy/events/">All events →</a>
+		</div>
+	</div>
+
+	<div class="trailer-frame" aria-hidden="true">
+		<div class="frame-inner">
+			<span class="frame-tag">NACSS DOJO</span>
+			<span class="frame-title">{trailer.status === 'pending' ? 'SEASON 01' : 'SEASON 01'}</span>
+		</div>
+	</div>
+</section>
+
+<style>
+	.trailer {
+		display: grid;
+		grid-template-columns: 1.1fr 0.9fr;
+		gap: 1.25rem;
+		align-items: center;
+		border: 1px solid var(--sl-color-border);
+		border-radius: 10px;
+		padding: 1.25rem 1.4rem;
+		margin: 1.25rem 0 2rem;
+		background: linear-gradient(135deg, rgba(94, 234, 212, 0.06), transparent 55%),
+			var(--sl-color-gray-6, rgba(128, 128, 128, 0.06));
+	}
+	.kicker {
+		margin: 0 0 0.3rem;
+		font-size: 0.72rem;
+		letter-spacing: 0.09em;
+		text-transform: uppercase;
+		color: var(--sl-color-accent);
+	}
+	.trailer-copy h2 {
+		margin: 0 0 0.4rem;
+		font-size: 1.25rem;
+	}
+	.caption {
+		margin: 0 0 0.75rem;
+		font-size: 0.92rem;
+		color: var(--sl-color-gray-3, #4b5563);
+	}
+	.next {
+		display: flex;
+		gap: 0.5rem;
+		flex-wrap: wrap;
+		align-items: baseline;
+		margin: 0 0 0.9rem;
+		font-size: 0.82rem;
+	}
+	.next-label {
+		color: var(--sl-color-accent);
+		text-transform: uppercase;
+		letter-spacing: 0.06em;
+		font-size: 0.68rem;
+	}
+	.next-title {
+		font-weight: 600;
+	}
+	.next-date {
+		color: var(--sl-color-gray-3, #4b5563);
+	}
+	.actions {
+		display: flex;
+		gap: 0.75rem;
+		flex-wrap: wrap;
+		align-items: center;
+	}
+	.play {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.45rem;
+		padding: 0.45rem 0.9rem;
+		border-radius: 999px;
+		background: var(--sl-color-accent);
+		color: var(--sl-color-text-invert, #04120f);
+		font-weight: 600;
+		font-size: 0.85rem;
+		text-decoration: none;
+	}
+	.play.is-pending {
+		opacity: 0.55;
+		cursor: default;
+	}
+	.more {
+		font-size: 0.85rem;
+		color: var(--sl-color-accent);
+		text-decoration: none;
+	}
+	.more:hover {
+		text-decoration: underline;
+	}
+	.trailer-frame {
+		border: 1px solid var(--sl-color-border);
+		border-radius: 8px;
+		aspect-ratio: 16 / 9;
+		display: grid;
+		place-items: center;
+		background: radial-gradient(circle at 30% 30%, rgba(94, 234, 212, 0.18), transparent 60%),
+			#0b0f14;
+	}
+	.frame-inner {
+		text-align: center;
+		color: #e6fffb;
+	}
+	.frame-tag {
+		display: block;
+		font-size: 0.65rem;
+		letter-spacing: 0.3em;
+		color: #6ee7d8;
+	}
+	.frame-title {
+		display: block;
+		font-family: var(--dojo-brutal, 'BlackHatDruk', sans-serif);
+		font-size: 1.6rem;
+		font-weight: 500;
+		letter-spacing: 0.12em;
+	}
+	@media (max-width: 700px) {
+		.trailer {
+			grid-template-columns: 1fr;
+		}
+	}
+</style>

@@ -1,0 +1,123 @@
+---
+const org = 'nacss-dojo-sdu';
+const limit = 9;
+---
+
+<div class="gh" data-gh data-org={org} data-limit={limit}>
+	<div class="gh-status" data-gh-status>Loading repositories…</div>
+	<div class="gh-grid" data-gh-grid></div>
+	<p class="gh-foot">
+		Public repositories of the <a href={`https://github.com/${org}`} rel="noopener">NACSS Dojo organisation</a>.
+	</p>
+</div>
+
+<script>
+	const root = document.querySelector('[data-gh]');
+	if (root) {
+		const grid = root.querySelector('[data-gh-grid]');
+		const status = root.querySelector('[data-gh-status]');
+		const org = root.dataset.org;
+		const limit = Number(root.dataset.limit) || 9;
+
+		fetch(`https://api.github.com/orgs/${org}/repos?sort=updated&per_page=${limit}`)
+			.then((response) => {
+				if (!response.ok) throw new Error(`HTTP ${response.status}`);
+				return response.json();
+			})
+			.then((repos) => {
+				if (!Array.isArray(repos) || repos.length === 0) throw new Error('empty');
+				if (status) status.textContent = `${repos.length} repositories, newest first.`;
+				if (!grid) return;
+				grid.textContent = '';
+
+				repos.forEach((repo) => {
+					const card = document.createElement('a');
+					card.className = 'gh-card';
+					card.href = repo.html_url;
+					card.rel = 'noopener';
+
+					const name = document.createElement('span');
+					name.className = 'gh-name';
+					name.textContent = repo.name;
+
+					const desc = document.createElement('span');
+					desc.className = 'gh-desc';
+					desc.textContent = repo.description || 'No description yet.';
+
+					const meta = document.createElement('span');
+					meta.className = 'gh-meta';
+					const parts = [
+						repo.language || 'text',
+						`★ ${repo.stargazers_count ?? 0}`,
+						`updated ${String(repo.updated_at ?? '').slice(0, 10)}`,
+					];
+					meta.textContent = parts.join(' · ');
+
+					card.append(name, desc, meta);
+					grid.append(card);
+				});
+			})
+			.catch(() => {
+				if (status) {
+					status.textContent = '';
+					const link = document.createElement('a');
+					link.href = `https://github.com/${org}`;
+					link.rel = 'noopener';
+					link.textContent = 'Open the organisation on GitHub →';
+					status.append('Live repository list unavailable. ', link);
+				}
+			});
+	}
+</script>
+
+<style>
+	.gh {
+		margin: 1.5rem 0 2rem;
+	}
+	.gh-status {
+		font-size: 0.85rem;
+		color: var(--sl-color-gray-3, #4b5563);
+		margin-bottom: 0.75rem;
+	}
+	.gh-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+		gap: 0.9rem;
+	}
+	.gh-grid:empty {
+		display: none;
+	}
+	.gh-card {
+		display: flex;
+		flex-direction: column;
+		gap: 0.3rem;
+		border: 1px solid var(--sl-color-border);
+		border-radius: 8px;
+		padding: 0.9rem 1rem;
+		text-decoration: none;
+		color: var(--sl-color-text);
+	}
+	.gh-card:hover {
+		border-color: var(--sl-color-accent);
+	}
+	.gh-name {
+		font-family: var(--sl-font-mono, ui-monospace, monospace);
+		font-size: 0.9rem;
+		color: var(--sl-color-accent);
+	}
+	.gh-desc {
+		font-size: 0.85rem;
+		color: var(--sl-color-gray-3, #4b5563);
+	}
+	.gh-meta {
+		margin-top: auto;
+		font-size: 0.74rem;
+		color: var(--sl-color-gray-3, #4b5563);
+		font-variant-numeric: tabular-nums;
+	}
+	.gh-foot {
+		margin: 1rem 0 0;
+		font-size: 0.82rem;
+		color: var(--sl-color-gray-3, #4b5563);
+	}
+</style>

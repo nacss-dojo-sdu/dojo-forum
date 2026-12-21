@@ -46,3 +46,16 @@ connect over CDP with Playwright.
 ## D-007 · Wiki lives in the repo
 
 The LLM wiki is at `~/dojo-forum/wiki/` and is committed, so context survives sessions.
+
+## D-008 · Writing stack installed
+
+Skills installed for the NACSS writing task: clearing plugin, tidy-up-your-thoughts,
+write-well, reader-first-prose, avoid-ai-writing (already present), adversarial-review,
+adversarial-peer-review, human-critical-thinking, council-review, six-pager,
+one-three-one-rule, simple-english, llm-wiki.
+
+## D-009 · REA connected to Hermes
+
+REA MCP server registered in the creative profile (`rea`, command `/usr/bin/node .../rea mcp`),
+skill `reverse-engineer-anything` installed, doctor healthy. No decompiler provider yet;
+Ghidra is the suggested add-on.

@@ -180,3 +180,29 @@ starlight-theme-select select {
 .badge-row figure { margin: 0; text-align: center; }
 .badge-row img { display: block; width: 140px; height: auto; }
 .badge-row figcaption { font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--sl-color-gray-3); margin-top: 0.35rem; }
+
+/* ---- Course catalogue (search + filter cards) ---- */
+.cat-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 0.8rem; margin: 0.8rem 0 0.4rem; }
+.cat-q {
+  flex: 1 1 260px; padding: 0.55rem 0.9rem; border-radius: 999px;
+  border: 1px solid var(--sl-color-hairline); background: var(--sl-color-bg-nav);
+  color: var(--sl-color-text); font-size: var(--sl-text-base);
+}
+.cat-filters { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.cat-pill {
+  border: 1px solid var(--sl-color-hairline); background: transparent; color: var(--sl-color-gray-3);
+  padding: 0.3rem 0.7rem; border-radius: 999px; font-size: 0.8rem; cursor: pointer;
+}
+.cat-pill:hover { color: var(--sl-color-white); border-color: var(--sl-color-accent); }
+.cat-pill.is-on { background: var(--sl-color-accent); color: #fff; border-color: var(--sl-color-accent); }
+.cat-count { font-size: 0.8rem; color: var(--sl-color-gray-3); margin: 0.4rem 0 1rem; }
+.cat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; margin-bottom: 1.5rem; }
+.cat-card {
+  border: 1px solid var(--sl-color-hairline); border-radius: 0.9rem; padding: 1rem 1.1rem;
+  background: var(--sl-color-bg-nav); display: flex; flex-direction: column;
+}
+.cat-card h3 { margin: 0.2rem 0 0.45rem; font-size: 1.12rem; }
+.cat-label { font-size: 0.68rem; letter-spacing: 0.12em; color: var(--sl-color-accent); margin: 0; }
+.cat-meta { font-size: 0.8rem; color: var(--sl-color-gray-3); margin-top: 0.5rem; }
+.cat-links { margin-top: auto; padding-top: 0.6rem; }
+.cat-links a { font-size: 0.85rem; font-weight: 600; text-decoration: none; color: var(--sl-color-accent); }

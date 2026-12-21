@@ -1,86 +1,90 @@
 ---
 title: Courses
-description: Every course in the standard — by level, by career, by topic. Each card tells you what it is, what it asks, and what evidence earns it.
+description: Every course in the standard — searchable and filterable by level, career path and topic.
 template: doc
 ---
 
-import { Card, CardGrid } from '@astrojs/starlight/components';
+<div class="cat-tools">
+  <input class="cat-q" id="catq" type="search" placeholder="Type to search a course…" aria-label="Search courses" />
+  <div class="cat-filters" id="catfilters">
+    <button class="cat-pill is-on" data-f="all">All</button>
+    <button class="cat-pill" data-f="100L">100L</button>
+    <button class="cat-pill" data-f="200L">200L</button>
+    <button class="cat-pill" data-f="300L">300L</button>
+    <button class="cat-pill" data-f="400L">400L</button>
+    <button class="cat-pill" data-f="all-levels">Every level</button>
+  </div>
+</div>
 
-**85+ courses is not our number. Ours is a small number, in the right order.** Every course here is a named thing you do, with a bar to hit and evidence that proves you hit it.
+<p class="cat-count" id="catcount"></p>
 
-## Foundations — 100L
+<div class="cat-grid" id="catgrid">
 
-<CardGrid>
-  <Card title="The Typing Gauntlet">
-    **100L · FOUNDATION**
-    
-    60 WPM at 95% accuracy on real code.
-    
-    Labs: typing practice daily · Evidence: a dated result screenshot
-    
-    [Course details →](/dojo-forum/courses/typing-gauntlet/)
-  </Card>
-  <Card title="The Cadet Mandate">
-    **100L · GATE**
-    
-    Mindset, account tiers, OS mandate, typing, foundation, Feynman, soft skills.
-    
-    Labs: the foundation set · Evidence: the gate artifacts
-    
-    [Course details →](/dojo-forum/roadmap/overview/#the-cadet-mandate--phase-0)
-  </Card>
-  <Card title="Math Wars">
-    **100L · MONTHLY**
-    
-    Maths for technology and maths for security — cryptography. No unnecessary maths.
-    
-    Labs: Project Euler and crypto challenges · Evidence: monthly solves
-    
-    [Course details →](/dojo-forum/courses/math-wars/)
-  </Card>
-  <Card title="The Feynman Rule">
-    **ALL LEVELS · WRITING**
-    
-    100 terms, each explained as if teaching a ten-year-old.
-    
-    Labs: a talk and a write-up · Evidence: a recording and a published note
-    
-    [Course details →](/dojo-forum/courses/feynman-rule/)
-  </Card>
-</CardGrid>
+  <article class="cat-card" data-level="100L">
+    <p class="cat-label">100L · FOUNDATION</p>
+    <h3>The Typing Gauntlet</h3>
+    <p>60 WPM at 95% accuracy on real code.</p>
+    <p class="cat-meta">Labs: daily code drills · Evidence: a dated result screenshot</p>
+    <p class="cat-links"><a href="/dojo-forum/courses/typing-gauntlet/">Course details →</a></p>
+  </article>
 
-## The path
+  <article class="cat-card" data-level="100L">
+    <p class="cat-label">100L · GATE</p>
+    <h3>The Cadet Mandate</h3>
+    <p>Mindset, account tiers, OS mandate, typing, foundation, Feynman, soft skills.</p>
+    <p class="cat-meta">Labs: the foundation set · Evidence: the gate artifacts</p>
+    <p class="cat-links"><a href="/dojo-forum/roadmap/overview/#the-cadet-mandate--phase-0">Course details →</a></p>
+  </article>
 
-<CardGrid>
-  <Card title="Pre-security">
-    **100L · FOUNDATION**
-    
-    Computing from first principles, operating systems, networks, Linux Luminarium, Bandit, picoCTF.
-    
-    [Course details →](/dojo-forum/roadmap/01-freshman-cadet/)
-  </Card>
-  <Card title="The web">
-    **200L · BUILDER**
-    
-    HTTP, browsers, the stack — then testing it.
-    
-    [Course details →](/dojo-forum/roadmap/02-sophomore-agent/)
-  </Card>
-  <Card title="Specialisms">
-    **300L · SPECIALIST**
-    
-    Binary, web, forensics, AI security, cryptography.
-    
-    [Course details →](/dojo-forum/roadmap/03-junior-sentinel/)
-  </Card>
-  <Card title="Research and the vault">
-    **400L · WARDEN**
-    
-    Research, a defended system, a member raised.
-    
-    [Course details →](/dojo-forum/roadmap/04-senior-warden/)
-  </Card>
-</CardGrid>
+  <article class="cat-card" data-level="100L">
+    <p class="cat-label">100L · MONTHLY</p>
+    <h3>Math Wars</h3>
+    <p>Maths for technology and maths for security — cryptography. No unnecessary maths.</p>
+    <p class="cat-meta">Labs: Project Euler and crypto challenges · Evidence: monthly solves</p>
+    <p class="cat-links"><a href="/dojo-forum/courses/math-wars/">Course details →</a></p>
+  </article>
+
+  <article class="cat-card" data-level="all-levels">
+    <p class="cat-label">EVERY LEVEL · WRITING</p>
+    <h3>The Feynman Rule</h3>
+    <p>100 terms, each explained as if teaching a ten-year-old.</p>
+    <p class="cat-meta">Labs: a talk and a write-up · Evidence: a recording and a note</p>
+    <p class="cat-links"><a href="/dojo-forum/courses/feynman-rule/">Course details →</a></p>
+  </article>
+
+  <article class="cat-card" data-level="100L">
+    <p class="cat-label">100L · FOUNDATION</p>
+    <h3>Pre-security</h3>
+    <p>Computing from first principles, operating systems, networks, Linux Luminarium, Bandit, picoCTF.</p>
+    <p class="cat-meta">Labs: Luminarium Dojos 1–2, Bandit 0–15 · Evidence: completion records</p>
+    <p class="cat-links"><a href="/dojo-forum/roadmap/01-freshman-cadet/">Course details →</a></p>
+  </article>
+
+  <article class="cat-card" data-level="200L">
+    <p class="cat-label">200L · BUILDER</p>
+    <h3>The web</h3>
+    <p>HTTP, browsers, the stack — then testing it.</p>
+    <p class="cat-meta">Labs: web labs and the first reviewed build · Evidence: a shipped repo</p>
+    <p class="cat-links"><a href="/dojo-forum/roadmap/02-sophomore-agent/">Course details →</a></p>
+  </article>
+
+  <article class="cat-card" data-level="300L">
+    <p class="cat-label">300L · SPECIALIST</p>
+    <h3>Specialisms</h3>
+    <p>Binary, web, forensics, AI security, cryptography.</p>
+    <p class="cat-meta">Labs: one specialism deep · Evidence: the specialist portfolio</p>
+    <p class="cat-links"><a href="/dojo-forum/roadmap/03-junior-sentinel/">Course details →</a></p>
+  </article>
+
+  <article class="cat-card" data-level="400L">
+    <p class="cat-label">400L · WARDEN</p>
+    <h3>Research and the vault</h3>
+    <p>Research, a defended system, and a member raised.</p>
+    <p class="cat-meta">Labs: research and vault defence · Evidence: research and mentorship</p>
+    <p class="cat-links"><a href="/dojo-forum/roadmap/04-senior-warden/">Course details →</a></p>
+  </article>
+
+</div>
 
 ## By career
 
@@ -94,9 +98,3 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
 ## By topic
 
 Coming as the catalogue grows: cryptography, web, binary, forensics, AI security, governance, networking, Linux.
-
-## How a course is built
-
-Every course page follows the same shape, the way a SANS course page does: **what it is · what you will be able to do · what it asks · how it is measured · where it sits in the roadmap · the evidence that earns it.**
-
-Have a course you want written up in detail? Say so in the ideas channel.

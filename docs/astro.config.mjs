@@ -54,10 +54,12 @@ export default defineConfig({
   var base = '/dojo-forum';
   var items = [
     ['Onboarding', '/onboarding/01-welcome/', '/onboarding/'],
-    ['Roadmap', '/roadmap/overview/', '/roadmap/'],
+    ['Training', '/courses/', '/courses/'],
+    ['Paths', '/roadmap/overview/', '/roadmap/'],
+    ['Resources', '/dojo/resources/', '/dojo/resources/'],
     ['Handbook', '/handbook/genesis-constitution/', '/handbook/'],
-    ['Roster', '/roster/leaderboard/', '/roster/'],
     ['Briefs', '/briefs/001-director-brief/', '/briefs/'],
+    ['Learners', '/dojo/for-pilot-learners/', '/dojo/for-pilot-learners/'],
     ['Dojo', '/dojo/about/', '/dojo/']
   ];
   var nav = document.createElement('nav');
@@ -90,6 +92,38 @@ export default defineConfig({
     '</div>' +
     '<a class="dojo-side-cta" href="/dojo-forum/onboarding/02-join-gate/">Start the join gate →</a>';
   sc.appendChild(foot);
+});`,
+        },
+        {
+          tag: 'script',
+          content: `document.addEventListener('DOMContentLoaded', function () {
+  var q = document.getElementById('catq');
+  var grid = document.getElementById('catgrid');
+  if (!q || !grid) return;
+  var count = document.getElementById('catcount');
+  var pills = [].slice.call(document.querySelectorAll('.cat-pill'));
+  var filter = 'all';
+  function apply() {
+    var term = (q.value || '').toLowerCase();
+    var n = 0;
+    for (var i = 0; i < grid.children.length; i++) {
+      var c = grid.children[i];
+      var show = (filter === 'all' || c.dataset.level === filter) && (!term || c.innerText.toLowerCase().indexOf(term) !== -1);
+      c.style.display = show ? '' : 'none';
+      if (show) n++;
+    }
+    if (count) count.textContent = 'Showing ' + n + ' of ' + grid.children.length + ' courses';
+  }
+  q.addEventListener('input', apply);
+  pills.forEach(function (p) {
+    p.addEventListener('click', function () {
+      pills.forEach(function (x) { x.classList.remove('is-on'); });
+      p.classList.add('is-on');
+      filter = p.dataset.f;
+      apply();
+    });
+  });
+  apply();
 });`,
         },
       ],

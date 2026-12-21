@@ -25,6 +25,7 @@
 - [[protocol-instance-001]] — open protocol, SDU is Instance #001.
 - [[governance-policy-track]] — the non-coder track.
 - [[resource-matrix]] — the 3×3 resource curation matrix (Resolute Raccoon notes).
+- [[platform-architecture]] — what lives on the site, GitHub, Discord, newsletter, Tally, WhatsApp.
 - [[website]] — the Astro Starlight site: sections, components, build rules, CI.
 
 ## Decisions & gaps

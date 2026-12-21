@@ -53,3 +53,9 @@
 - Resolute Raccoon voice notes give the matrix: 3 qualities (hold-my-hand / technical / great
   pedagogy) × 3 eras (classic / modern / hybrid) = 9 resources per subject.
 - Page: `wiki/concepts/resource-matrix.md`; open-gaps updated.
+
+## [2026-12-21] update | Platform architecture researched
+
+- Source: OWASP chapter policy, SIGPwny FAQ, Penn State MRM360, CTF-team guide.
+- Page: wiki/concepts/platform-architecture.md (layers + 8 ideas to steal).
+- Delegation provider (NVIDIA NIM) was down all session; research done directly.

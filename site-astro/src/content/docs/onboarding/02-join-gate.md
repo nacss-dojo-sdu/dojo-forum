@@ -5,9 +5,11 @@ description: GitHub, Hacker News, and the intake form — the three steps before
 
 The join gate is three accounts and one form. It exists for one reason: the standard needs one account per matric number before it can score anything. There is no partial credit for a missing account.
 
+Read this page end to end once, then do it in order. Everything you do later — labs, belts, write-ups, the leaderboard — hangs on these three accounts and this one form. It takes about twenty minutes. Do it slowly: a wrong username or a wrong matric number takes more time to fix than to get right.
+
 > **Critical.** Do not send your matric list, roster, or any class data through WhatsApp, DMs, or a personal spreadsheet. Verification happens through the intake form and the department list, not through a message.
 
-## Step 1 — GitHub
+## Step 1 — GitHub: where the work lives
 
 GitHub is the mandatory subscription for every member. It is where repositories, pull requests, and peer review live.
 

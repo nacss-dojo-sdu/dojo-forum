@@ -3,7 +3,9 @@ title: Roadmap Overview
 description: The compressed four-year path from Freshman to Vanguard, and the rules that gate every stage.
 ---
 
-The roadmap is a controlled document, not a suggestion list. This page is the map; the stage pages are the terrain. v0.1.0 covers the standard as it stands on 20 December 2026.
+Four years of cybersecurity training, compressed into one route: four class levels, four paths, and a gate at every stage. The roadmap is a controlled document, not a suggestion list — this page is the map, and the stage pages are the terrain. v0.1.0 is the standard as it stands on 20 December 2026.
+
+You do not have to guess what to learn next. Everyone starts at Pre-security, then follows their level. A stage ends when its artifacts exist and its gate is passed: no rank is given for attendance.
 
 ## The eight stages
 

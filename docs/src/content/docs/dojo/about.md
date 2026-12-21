@@ -1,17 +1,13 @@
 ---
 title: About
-description: The problem we saw, the solution we have, and what we are doing next.
+description: The problem we saw, the standard we built, the values behind it, and the director who wrote it.
 ---
 
 Cybersecurity pays for proof. A degree certifies that you sat down; the field asks whether you can do the job. NACSS SDU Dojo exists because we watched graduates arrive at interviews unable to trace a packet — and decided to build the missing layer ourselves.
-## The standard in four numbers
 
-- **4** compressed years — freshman to Vanguard.
-- **6** weighted signals — the SHI scoreboard: Hacking, Writing, Building, Reading, Contribution, Consistency.
-- **4** paths — red, blue, purple, governance.
-- **20** pristine hackers — the tenure target.
+**Jump to:** [Mission](#mission) · [Vision](#vision) · [Values](#values) · [Our Director](#our-director)
 
-## The problem we saw
+## Mission
 
 Every year, a new set of cybersecurity students graduates from Nigerian universities. Many of them cannot do the job.
 
@@ -26,29 +22,39 @@ This is not a failure of intelligence. It is a failure of system. Four things ar
 
 So students either give up, or they learn alone, in the dark, with scattered free resources and nobody to tell them whether they are getting better.
 
-We think that is a waste. And we think it can be fixed.
+We think that is a waste. And we think it can be fixed. So we built a dojo — not a club, not a lecture series, a standard: four years of cybersecurity training, compressed into a route anyone can walk, with evidence at every step.
 
-## The solution we have
+## Vision
 
-We built a dojo.
+A cybersecurity education that is open to anyone with a laptop and a willingness to work — where the proof is a portfolio, not a privilege, and where a self-taught learner with no teacher and no money can reach the same bar as anyone else.
 
-Not a club. Not a lecture series. A standard: four years of cybersecurity training, compressed into a route anyone can walk, with evidence at every step.
+That is the Mitnick Security Engineer: the self-taught hacker with no teacher and no money.
 
-Here is what it looks like.
+**The standard in four numbers:**
 
-**One path, in the right order.** Pre-security first, for everyone. Then computing fundamentals, operating systems, networks, the web. You do not touch a live vulnerability until you understand the operating system underneath it. The order is the point.
+| 4 | 6 | 4 | 20 |
+|---|---|---|---|
+| compressed years — freshman to Vanguard | weighted signals — the SHI scoreboard | paths — red, blue, purple, governance | pristine hackers — the tenure target |
 
-**Evidence, not attendance.** Every claim of skill needs an artifact: a lab result, a belt, a write-up, a repository, a recording. If there is no artifact, it did not happen.
+## Values
 
-**A score you can argue with.** The SDU Hacker Index scores six things: hacking 40%, writing 20%, building 15%, reading 10%, contribution 10%, consistency 5%. The weights are public. So are the rules against gaming them.
+We make our vision a reality by:
 
-**Review that does not need a manager.** Work goes through pull requests. Someone other than the author has to look at it. The workflow enforces it, not a moderator's mood.
+- **One path, in the right order.** Pre-security first, for everyone. Then computing fundamentals, operating systems, networks, the web. You do not touch a live vulnerability until you understand the operating system underneath it. The order is the point.
+- **Evidence, not attendance.** Every claim of skill needs an artifact: a lab result, a belt, a write-up, a repository, a recording. If there is no artifact, it did not happen.
+- **A score you can argue with.** The SDU Hacker Index scores six things: hacking 40%, writing 20%, building 15%, reading 10%, contribution 10%, consistency 5%. The weights are public. So are the rules against gaming them.
+- **Review that does not need a manager.** Work goes through pull requests. Someone other than the author has to look at it. The workflow enforces it, not a moderator's mood.
+- **Free tools, chosen carefully.** pwn.college, TryHackMe, Hack The Box, PortSwigger, Cisco NetAcad, Harvard CS50, MIT OpenCourseWare, Nand2Tetris, OWASP, the IETF. The best free material in the world, put in order.
+- **A shared fund.** When a member earns from a bug bounty, they can give 10% to a transparent treasury that pays for electricity, data and events. You drink the coffee. The guild buys the machine.
+- **A live site.** This website is the rulebook. Everything that governs the dojo lives here and in the repository, not in a WhatsApp thread that disappears.
 
-**Free tools, chosen carefully.** pwn.college, TryHackMe, Hack The Box, PortSwigger, Cisco NetAcad, Harvard CS50, MIT OpenCourseWare, Nand2Tetris, OWASP, the IETF. The best free material in the world, put in order.
+## Our Director
 
-**A shared fund.** When a member earns from a bug bounty, they can give 10% to a transparent treasury that pays for electricity, data and events. You drink the coffee. The guild buys the machine.
+**Miracle Omokaro** — Director of Research and Innovation, NACSS Southern Delta University Chapter.
 
-**A live site.** This website is the rulebook. Everything that governs the dojo lives here and in the repository, not in a WhatsApp thread that disappears.
+He wrote the standard, runs the directorate, and answers for it: the roadmap, the handbook, the SHI, and the gates are public so that any member can hold the office to its own rulebook.
+
+The dojo is a standing directorate, not a club for the semester: it is owned by the department, survives elections and graduations, and is built to outlast the person who started it.
 
 ## What we are not
 

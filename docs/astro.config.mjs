@@ -6,8 +6,9 @@ export default defineConfig({
   base: '/dojo-forum',
   integrations: [
     starlight({
-      title: 'NACSS Dojo — SDU Cyber Command',
+      title: 'NACSS SDU Dojo',
       description: 'Cybersecurity Roadmap, Handbook & Proof-of-Work Ledger',
+      logo: { src: './src/assets/shugyo-logo.svg', alt: '修行 · Shugyō' },
       customCss: ['./src/styles/custom.css'],
       lastUpdated: true,
       editLink: {
@@ -21,6 +22,25 @@ export default defineConfig({
         {
           tag: 'link',
           attrs: { rel: 'preload', href: '/dojo-forum/fonts/Obviously.woff2', as: 'font', type: 'font/woff2', crossorigin: 'anonymous' },
+        },
+        {
+          tag: 'script',
+          content: `document.addEventListener('DOMContentLoaded', function () {
+  var w = document.querySelector('header .title-wrapper');
+  if (!w || w.querySelector('.dojo-collapse')) return;
+  var b = document.createElement('button');
+  b.type = 'button';
+  b.className = 'dojo-collapse';
+  b.setAttribute('aria-label', 'Collapse sidebar');
+  b.setAttribute('title', 'Collapse sidebar');
+  b.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16"/></svg>';
+  b.addEventListener('click', function () {
+    var c = document.documentElement.classList.toggle('dojo-collapsed');
+    b.setAttribute('aria-label', c ? 'Expand sidebar' : 'Collapse sidebar');
+    b.setAttribute('title', c ? 'Expand sidebar' : 'Collapse sidebar');
+  });
+  w.appendChild(b);
+});`,
         },
       ],
       social: [

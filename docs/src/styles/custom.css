@@ -50,3 +50,58 @@ h1,
 h2 {
 	font-family: var(--dojo-display);
 }
+
+/* ---- Brand palette (Astro-docs blue-violet) ---- */
+:root {
+	--sl-color-accent-low: #e6e9ff;
+	--sl-color-accent: #4b5cff;
+	--sl-color-accent-high: #1b2593;
+}
+:root[data-theme='dark'] {
+	--sl-color-accent-low: #1e2457;
+	--sl-color-accent: #7c88ff;
+	--sl-color-accent-high: #dfe3ff;
+}
+
+/* ---- Header ---- */
+header.header {
+	backdrop-filter: blur(10px);
+	border-bottom: 1px solid var(--sl-color-hairline);
+}
+.site-title {
+	font-family: var(--dojo-display);
+	font-size: var(--sl-text-lg);
+	font-weight: 600;
+	letter-spacing: -0.01em;
+}
+.header .title-wrapper { gap: .35rem; }
+
+/* ---- Collapse sidebar button ---- */
+.dojo-collapse {
+	display: inline-flex; align-items: center; justify-content: center;
+	width: 1.9rem; height: 1.9rem; margin-inline-start: .35rem;
+	border: 1px solid var(--sl-color-hairline); border-radius: .5rem;
+	background: transparent; color: var(--sl-color-gray-3); cursor: pointer;
+}
+.dojo-collapse:hover { color: var(--sl-color-text); border-color: var(--sl-color-accent); }
+@media (max-width: 50em) { .dojo-collapse { display: none; } }
+html.dojo-collapsed { --sl-sidebar-width: 0rem !important; }
+html.dojo-collapsed .sidebar { display: none; }
+
+/* ---- Social icons ---- */
+.social-icons a {
+	color: var(--sl-color-accent);
+	font-size: 1.3rem;
+	opacity: .9;
+}
+.social-icons a:hover { color: var(--sl-color-text-accent); }
+
+/* ---- Theme select ---- */
+starlight-theme-select select {
+	border: 1px solid var(--sl-color-hairline);
+	border-radius: 999px;
+	padding: .15rem .5rem;
+	background: transparent;
+	color: var(--sl-color-gray-2);
+	font-size: var(--sl-text-2xs);
+}

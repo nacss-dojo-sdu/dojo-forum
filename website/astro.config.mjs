@@ -30,6 +30,18 @@ export default defineConfig({
           items: [{ autogenerate: { directory: 'roster' } }],
         },
         {
+          label: 'The Dojo',
+          items: [{ autogenerate: { directory: 'dojo' } }],
+        },
+        {
+          label: 'Legacy',
+          items: [{ autogenerate: { directory: 'legacy' } }],
+        },
+        {
+          label: 'Signal',
+          items: [{ autogenerate: { directory: 'signal' } }],
+        },
+        {
           label: "The Director's Brief",
           items: [{ autogenerate: { directory: 'briefs' } }],
         },

@@ -17,8 +17,11 @@ hero:
 
 import { Card, CardGrid, LinkCard, Aside } from '@astrojs/starlight/components';
 import CoffeeFund from '../../components/CoffeeFund.astro';
+import TrailerBanner from '../../components/TrailerBanner.astro';
 
 This is the public face of a department standard: a four-year, compressed cybersecurity roadmap for 600 students at Southern Delta University, a scoreboard that can be audited, and a rulebook that survives the director who wrote it.
+
+<TrailerBanner />
 
 ## What the dojo actually is
 
@@ -83,7 +86,20 @@ The 10% Coffee scheme turns bug-bounty payouts into shared infrastructure: contr
 	<Card title="Roster & Compliance" icon="shield">
 		The SHI leaderboard, verified student work, and how the unmanaged review model is enforced.
 	</Card>
+	<Card title="About the Dojo" icon="information">
+		The problem we saw, the solution we have, the eight-month tenure, and the plan to finality.
+	</Card>
+	<Card title="Legacy" icon="star">
+		The Hall of Fame, the executive chronicles, and the event calendar.
+	</Card>
 </CardGrid>
+
+## Four connections
+
+- **Podcast** — [The Dojo Podcast](/dojo-forum/signal/podcast/) — one story per episode.
+- **Hacker News** — [live front page](/dojo-forum/signal/hacker-news/) — the reading channel.
+- **GitHub** — [the organisation, live](/dojo-forum/signal/github/) — repos, review, badges.
+- **Discord** — [the chat](https://discord.com/) — the room where it happens.
 
 ## The non-negotiables
 

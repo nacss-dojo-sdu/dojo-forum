@@ -1,3 +1,14 @@
+<p align="center">
+  <img src="assets/banner.png" alt="NACSS Dojo — 修行 · Shugyō" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://nacss-dojo-sdu.github.io/dojo-forum/"><img alt="Site" src="https://img.shields.io/badge/site-nacss--dojo--sdu.github.io%2Fdojo--forum-4b5cff?style=for-the-badge" /></a>
+  <img alt="Roadmap v0.1.0" src="https://img.shields.io/badge/roadmap-v0.1.0-black?style=for-the-badge" />
+  <img alt="License MIT" src="https://img.shields.io/badge/license-MIT-blue?style=for-the-badge" />
+  <a href="https://github.com/nacss-dojo-sdu"><img alt="GitHub org" src="https://img.shields.io/badge/github-nacss--dojo--sdu-181717?style=for-the-badge&logo=github" /></a>
+</p>
+
 # Welcome to the NACSS Dojo
 
 Welcome to the **NACSS Dojo**, the training wing of the National Association of Cybersecurity Students, Southern Delta University Chapter — a training ground for deshi of this association to build real, hands-on skill in the concrete areas of the field.
@@ -105,3 +116,21 @@ We use a lot of different resources and platforms. Here they are:
 
 ---
 
+---
+
+## Contributors
+
+<table>
+  <tr>
+    <td><img src="assets/avatar-account.png" width="56" alt="Miracle Omokaro" /></td>
+    <td><strong>Miracle Omokaro</strong> — <a href="https://github.com/McOmokaro">@McOmokaro</a></td>
+    <td>Director of Research and Innovation</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/nousresearch.png" width="56" alt="Nous Research" /></td>
+    <td><strong>Hermes Agent</strong> — Nous Research</td>
+    <td>The agent that built the site</td>
+  </tr>
+</table>
+
+<sub>Built with <a href="https://github.com/NousResearch/hermes-agent">Hermes Agent</a>.</sub>

@@ -3,6 +3,7 @@ title: Senior // Warden
 description: Year four — research, defending the vault, and raising the tiers below you.
 ---
 
+Year four is measured by what survives you: the research you produced, the vault you defended, and the people you raised.
 Stage 4 of the compressed roadmap. The Warden stage is command: research that outlives you, a vault you are accountable for, and the people below you who should be better because you were there.
 
 ## What this stage is for

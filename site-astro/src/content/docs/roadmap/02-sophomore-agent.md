@@ -3,6 +3,7 @@ title: Sophomore // Agent
 description: Year two — networking first, Linux in parallel, one scripting language, then a lab.
 ---
 
+Year two turns study into practice. You move from reading about the web to testing it, from watching a terminal to running one — and you start producing work a reviewer can check.
 Stage 2 of the compressed roadmap. The Agent stage moves from foundations to practice: the goal is to understand the machine the tools act on, and to start working in a lab rather than only reading about one.
 
 ## What this stage is for

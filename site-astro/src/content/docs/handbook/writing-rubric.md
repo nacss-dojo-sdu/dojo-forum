@@ -3,6 +3,7 @@ title: Writing Rubric
 description: The rubric for explanations and write-ups, the pass standard, and how appeals work.
 ---
 
+If nobody can read your work, you have not finished it. This rubric scores two artifacts — the spoken Feynman check and the written report — on the same 0–5 scale.
 Two different artifacts get scored here: a spoken explanation (the Feynman check) and a written piece (a lab report, CTF write-up, or research note). They share a standard and a scale. They do not share a rubric.
 
 ## The scale

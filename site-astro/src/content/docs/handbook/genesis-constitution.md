@@ -3,6 +3,7 @@ title: Genesis Constitution
 description: The living rules of NACSS Dojo — membership, roles, the twelve restraints, and how they are enforced.
 ---
 
+Rules decide whether a rank means anything. This is the rulebook the dojo runs on: membership, roles, the twelve restraints, and how each one is enforced.
 The constitution is the rulebook the standard runs on. It is owned by the department, co-authored with the faculty sponsor and student representatives, and ratified by vote. It survives elections, graduations, and the founder.
 
 This page states the rules in plain language. The platform implementation is in [Compliance](/dojo-forum/roster/compliance/).

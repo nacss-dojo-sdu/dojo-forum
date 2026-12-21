@@ -3,6 +3,7 @@ title: The Plan — Onboarding to Finality
 description: The end-to-end path, from the join gate to the close, kept as a living document.
 ---
 
+From the first form to the final handover, this is the whole pipeline in one place. It is a living document: versioned, dated, and updated whenever the plan changes.
 This is the whole pipeline in one place. It is a living document: it is versioned, and every change lands with a date. Version 0.1.0, 21 December 2026.
 
 ## The pipeline at a glance

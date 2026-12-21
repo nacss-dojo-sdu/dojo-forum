@@ -1,0 +1,16 @@
+{
+  "version": "0.1.0",
+  "updated": "2026-12-21",
+  "period": "First report due at the close of Semester 1, 2027",
+  "note": "Published once per semester. Every figure is drawn from the verified ledger, not self-report.",
+  "metrics": [
+    { "key": "cadet_to_agent", "label": "Cadets → Agents", "value": null, "unit": "members" },
+    { "key": "merged_prs", "label": "Merged pull requests", "value": null, "unit": "PRs" },
+    { "key": "internships_bounties", "label": "Internships and bounties secured", "value": null, "unit": "members" },
+    { "key": "belts", "label": "Verified belts", "value": null, "unit": "belts" },
+    { "key": "pristine_hackers", "label": "Pristine hackers", "value": null, "unit": "members" },
+    { "key": "shis", "label": "Median SHI", "value": null, "unit": "index" }
+  ],
+  "acknowledgments": [],
+  "note_on_distribution": "SHI distribution is published as the full anonymous spread, never as individual scores."
+}

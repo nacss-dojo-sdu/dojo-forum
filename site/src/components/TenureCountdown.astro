@@ -1,0 +1,144 @@
+---
+import tenure from '../data/tenure.json';
+
+const { start, reveal, end, months, target_pristine_hackers, current_pristine_hackers, milestones } =
+	tenure;
+---
+
+<div
+	class="tenure"
+	data-start={start}
+	data-end={end}
+	data-current={current_pristine_hackers}
+	data-target={target_pristine_hackers}
+>
+	<div class="tenure-head">
+		<p class="kicker">Tenure · {months} months</p>
+		<h2>From the first reveal to twenty pristine hackers</h2>
+		<p class="range">{start} → {end} · public reveal {reveal}</p>
+	</div>
+
+	<div class="stats">
+		<div class="stat">
+			<span class="num" data-tenure-days>—</span>
+			<span class="lbl">days left</span>
+		</div>
+		<div class="stat">
+			<span class="num" data-tenure-pct>—</span>
+			<span class="lbl">of tenure elapsed</span>
+		</div>
+		<div class="stat">
+			<span class="num" data-tenure-count>{current_pristine_hackers} / {target_pristine_hackers}</span>
+			<span class="lbl">pristine hackers</span>
+		</div>
+	</div>
+
+	<div class="bar" aria-hidden="true"><span data-tenure-bar></span></div>
+
+	{milestones && milestones.length > 0 && (
+		<ul class="milestones">
+			{milestones.map((milestone) => (
+				<li>
+					<span class="date">{milestone.date}</span>
+					<span class="label">{milestone.label}</span>
+				</li>
+			))}
+		</ul>
+	)}
+</div>
+
+<script>
+	const root = document.querySelector('.tenure');
+	if (root) {
+		const start = Date.parse(`${root.dataset.start}T00:00:00Z`);
+		const end = Date.parse(`${root.dataset.end}T23:59:59Z`);
+		const now = Date.now();
+		const daysLeft = Math.max(0, Math.ceil((end - now) / 86_400_000));
+		const elapsed = Math.min(100, Math.max(0, ((now - start) / (end - start)) * 100));
+
+		const daysEl = root.querySelector('[data-tenure-days]');
+		const pctEl = root.querySelector('[data-tenure-pct]');
+		const barEl = root.querySelector('[data-tenure-bar]');
+
+		if (daysEl) daysEl.textContent = String(daysLeft);
+		if (pctEl) pctEl.textContent = `${elapsed.toFixed(0)}%`;
+		if (barEl) barEl.style.width = `${elapsed}%`;
+	}
+</script>
+
+<style>
+	.tenure {
+		border: 1px solid var(--sl-color-border);
+		border-radius: 8px;
+		padding: 1.25rem 1.4rem;
+		margin: 1.5rem 0 2rem;
+		background: var(--sl-color-gray-6, rgba(128, 128, 128, 0.08));
+	}
+	.kicker {
+		margin: 0 0 0.25rem;
+		font-size: 0.72rem;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		color: var(--sl-color-accent);
+	}
+	.tenure-head h2 {
+		margin: 0;
+		font-size: 1.15rem;
+	}
+	.range {
+		margin: 0.3rem 0 1rem;
+		font-size: 0.82rem;
+		color: var(--sl-color-gray-3, #4b5563);
+	}
+	.stats {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+		gap: 0.75rem;
+		margin-bottom: 0.9rem;
+	}
+	.stat {
+		display: flex;
+		flex-direction: column;
+		gap: 0.1rem;
+	}
+	.stat .num {
+		font-size: 1.35rem;
+		font-weight: 650;
+		font-variant-numeric: tabular-nums;
+	}
+	.stat .lbl {
+		font-size: 0.75rem;
+		color: var(--sl-color-gray-3, #4b5563);
+	}
+	.bar {
+		height: 10px;
+		border-radius: 999px;
+		background: var(--sl-color-gray-6, rgba(128, 128, 128, 0.2));
+		overflow: hidden;
+	}
+	.bar span {
+		display: block;
+		height: 100%;
+		width: 0;
+		border-radius: 999px;
+		background: var(--sl-color-accent);
+	}
+	.milestones {
+		list-style: none;
+		margin: 1rem 0 0;
+		padding: 0;
+		font-size: 0.85rem;
+	}
+	.milestones li {
+		display: flex;
+		gap: 0.75rem;
+		padding: 0.3rem 0;
+		border-top: 1px dashed var(--sl-color-border);
+	}
+	.milestones .date {
+		flex: none;
+		width: 6.5rem;
+		color: var(--sl-color-gray-3, #4b5563);
+		font-variant-numeric: tabular-nums;
+	}
+</style>

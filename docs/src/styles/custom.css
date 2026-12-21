@@ -1,0 +1,52 @@
+/* Fonts — carried over from ~/Income-Streams/"More than grand"/ */
+
+@font-face {
+	font-family: 'Obviously';
+	src: url('/dojo-forum/fonts/Obviously.woff2') format('woff2');
+	font-weight: 100 900;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Inter';
+	src: url('/dojo-forum/fonts/Inter.woff2') format('woff2');
+	font-weight: 100 900;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'MDIO';
+	src: url('/dojo-forum/fonts/MDIO.woff2') format('woff2');
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'BlackHatDruk';
+	src: url('/dojo-forum/fonts/BlackHatDruk-Medium-Web.woff2') format('woff2');
+	font-weight: 500;
+	font-style: normal;
+	font-display: swap;
+}
+
+:root {
+	--sl-font: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+	--sl-font-mono: 'MDIO', ui-monospace, SFMono-Regular, Menlo, monospace;
+	--dojo-display: 'Obviously', 'Inter', sans-serif;
+	--dojo-brutal: 'BlackHatDruk', 'Obviously', sans-serif;
+}
+
+/* Page name: the Astro display face */
+h1,
+.hero h1,
+.site-title {
+	font-family: var(--dojo-display);
+	letter-spacing: -0.01em;
+}
+
+h2 {
+	font-family: var(--dojo-display);
+}

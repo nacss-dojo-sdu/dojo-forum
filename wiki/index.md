@@ -24,6 +24,7 @@
 - [[tenure-2026-2027]] — 8 months, reveal 1 Jan 2027, 20 pristine hackers, MVP scope.
 - [[protocol-instance-001]] — open protocol, SDU is Instance #001.
 - [[governance-policy-track]] — the non-coder track.
+- [[resource-matrix]] — the 3×3 resource curation matrix (Resolute Raccoon notes).
 - [[website]] — the Astro Starlight site: sections, components, build rules, CI.
 
 ## Decisions & gaps

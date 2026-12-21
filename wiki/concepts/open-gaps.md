@@ -14,7 +14,7 @@ Things the project references but has not specified. Do **not** invent these in 
 
 | Gap | Status | What is needed |
 |---|---|---|
-| 3×3 resource curation matrix | OPEN | Row axes, column axes, nine cells |
+| 3×3 resource curation matrix | RESOLVED 2026-12-21 | Found in Resolute Raccoon notes → [[resource-matrix]]; page not yet shipped |
 | SHI formula conflict | OPEN | Confirm six-signal weights or the 30/20/15/15/10/10 formula |
 | Medal names + circular artwork | OPEN | Director sign-off |
 | Coffee Fund figures | OPEN | Raised + target amounts |

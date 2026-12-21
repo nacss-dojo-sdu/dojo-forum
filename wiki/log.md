@@ -35,3 +35,21 @@
 - `dojo/about.md` rewritten in plain, direct English (problem → solution → what next).
 - Web reads go through the Fortress stealth browser (CDP on 127.0.0.1:9222).
 - Anatomy already installed and used for the SHI gauge (verified by screenshot).
+
+## [2026-12-21] update | Repo layout: docs/ is the site
+
+- Moved `website/` → `docs/`; old prototype `docs/index.html` → `prototype/index.html`.
+- Updated deploy workflow path, validate-data path, AGENTS.md, wiki refs.
+- Build in `docs/` green (32 pages).
+
+## [2026-12-21] update | Fonts wired
+
+- Copied `More than grand` fonts to `docs/public/fonts/`.
+- `docs/src/styles/custom.css`: Obviously (page titles / h2), Inter (body), MDIO (mono),
+  BlackHatDruk (trailer card title in `TrailerBanner`).
+
+## [2026-12-21] update | 3×3 matrix found
+
+- Resolute Raccoon voice notes give the matrix: 3 qualities (hold-my-hand / technical / great
+  pedagogy) × 3 eras (classic / modern / hybrid) = 9 resources per subject.
+- Page: `wiki/concepts/resource-matrix.md`; open-gaps updated.

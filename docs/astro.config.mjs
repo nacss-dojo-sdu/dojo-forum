@@ -8,6 +8,7 @@ export default defineConfig({
     starlight({
       title: 'NACSS Dojo — SDU Cyber Command',
       description: 'Cybersecurity Roadmap, Handbook & Proof-of-Work Ledger',
+      customCss: ['./src/styles/custom.css'],
       social: [
         { icon: 'github', label: 'GitHub', href: 'https://github.com/nacss-dojo-sdu' },
         { icon: 'discord', label: 'Discord', href: '#' },

@@ -9,6 +9,20 @@ export default defineConfig({
       title: 'NACSS Dojo — SDU Cyber Command',
       description: 'Cybersecurity Roadmap, Handbook & Proof-of-Work Ledger',
       customCss: ['./src/styles/custom.css'],
+      lastUpdated: true,
+      editLink: {
+        baseUrl: 'https://github.com/nacss-dojo-sdu/dojo-forum/edit/main/docs/',
+      },
+      head: [
+        {
+          tag: 'link',
+          attrs: { rel: 'preload', href: '/dojo-forum/fonts/Inter.woff2', as: 'font', type: 'font/woff2', crossorigin: 'anonymous' },
+        },
+        {
+          tag: 'link',
+          attrs: { rel: 'preload', href: '/dojo-forum/fonts/Obviously.woff2', as: 'font', type: 'font/woff2', crossorigin: 'anonymous' },
+        },
+      ],
       social: [
         { icon: 'github', label: 'GitHub', href: 'https://github.com/nacss-dojo-sdu' },
         { icon: 'discord', label: 'Discord', href: '#' },

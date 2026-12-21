@@ -1,0 +1,120 @@
+---
+const base = '/dojo-forum';
+const cols = [
+  {
+    h: 'Start here',
+    links: [
+      ['Welcome', `${base}/onboarding/01-welcome/`],
+      ['The join gate', `${base}/onboarding/02-join-gate/`],
+      ['Ubuntu setup', `${base}/onboarding/03-ubuntu-setup/`],
+      ['Level badges', `${base}/handbook/badges/`],
+    ],
+  },
+  {
+    h: 'Learn',
+    links: [
+      ['Roadmap', `${base}/roadmap/overview/`],
+      ['Handbook', `${base}/handbook/genesis-constitution/`],
+      ['Resources', `${base}/dojo/resources/`],
+      ['Standards', `${base}/dojo/standards/`],
+      ['Activities', `${base}/dojo/activities/`],
+    ],
+  },
+  {
+    h: 'The dojo',
+    links: [
+      ['About', `${base}/dojo/about/`],
+      ['The plan', `${base}/dojo/plan/`],
+      ['The law book', `${base}/dojo/law-book/`],
+      ['Platforms', `${base}/dojo/platforms/`],
+      ['The protocol', `${base}/dojo/protocol/`],
+    ],
+  },
+  {
+    h: 'Get involved',
+    links: [
+      ['Connections', `${base}/dojo/connections/`],
+      ["Director's Brief", `${base}/briefs/001-director-brief/`],
+      ['Compliance', `${base}/roster/compliance/`],
+      ['SHI leaderboard', `${base}/roster/leaderboard/`],
+      ['Showcase', `${base}/roster/showcase/`],
+    ],
+  },
+];
+const socials = [
+  ['GitHub', 'https://github.com/nacss-dojo-sdu'],
+  ['Hacker News', 'https://news.ycombinator.com/'],
+  ['Discord', 'https://discord.com/'],
+];
+---
+
+<footer class="dojo-footer">
+  <div class="dojo-footer-inner">
+    <p class="dojo-footer-kicker">修行 · Shugyō — for the pilot learner</p>
+    <p class="dojo-footer-title">From the silicon, to the web.</p>
+
+    <div class="dojo-footer-cols">
+      {cols.map((c) => (
+        <div class="dojo-footer-col">
+          <p class="dojo-footer-h">{c.h}</p>
+          <ul>
+            {c.links.map(([label, href]) => (
+              <li><a href={href}>{label}</a></li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+
+    <div class="dojo-footer-bottom">
+      <span>© 2026 NACSS SDU Dojo — SDU Cyber Command. MIT licensed.</span>
+      <span class="dojo-footer-social">
+        {socials.map(([label, href]) => (
+          <a href={href} rel="noopener">{label}</a>
+        ))}
+      </span>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .dojo-footer {
+    border-top: 1px solid var(--sl-color-hairline);
+    background: var(--sl-color-bg);
+    padding: 2.4rem 1.5rem 2rem;
+    font-size: var(--sl-text-sm);
+  }
+  .dojo-footer-inner { max-width: 72rem; margin: 0 auto; }
+  .dojo-footer-kicker {
+    font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--sl-color-gray-3); margin: 0 0 0.35rem;
+  }
+  .dojo-footer-title {
+    font-family: var(--dojo-display, 'Obviously', sans-serif);
+    font-size: 1.5rem; margin: 0 0 1.6rem; color: var(--sl-color-white);
+  }
+  .dojo-footer-cols {
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.6rem 2rem; padding: 1.2rem 0 1.6rem;
+    border-top: 1px solid var(--sl-color-hairline);
+    border-bottom: 1px solid var(--sl-color-hairline);
+  }
+  .dojo-footer-h {
+    font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--sl-color-gray-3); margin: 0 0 0.6rem;
+  }
+  .dojo-footer-col ul { list-style: none; margin: 0; padding: 0; }
+  .dojo-footer-col li { margin: 0.32rem 0; }
+  .dojo-footer-col a { color: var(--sl-color-gray-2); text-decoration: none; }
+  .dojo-footer-col a:hover { color: var(--sl-color-accent-high, var(--sl-color-white)); text-decoration: underline; }
+  .dojo-footer-bottom {
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.8rem;
+    padding-top: 1.1rem; color: var(--sl-color-gray-3);
+  }
+  .dojo-footer-social { display: flex; gap: 1rem; }
+  .dojo-footer-social a { color: var(--sl-color-gray-2); text-decoration: none; }
+  .dojo-footer-social a:hover { color: var(--sl-color-white); }
+  @media (max-width: 50em) {
+    .dojo-footer-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+</style>

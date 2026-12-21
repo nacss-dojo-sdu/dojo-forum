@@ -1,5 +1,5 @@
 ---
-title: Tsunagari (繋がり) — Connections
+title: Tsunagari — Connections
 description: Where the dojo lives online — forum, YouTube, Twitch, Discord, GitHub, email — and how sponsors appear.
 ---
 

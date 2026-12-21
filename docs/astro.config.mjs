@@ -12,6 +12,9 @@ export default defineConfig({
       customCss: ['./src/styles/custom.css'],
       lastUpdated: true,
       pagination: false,
+      components: {
+        Footer: './src/components/Footer.astro',
+      },
       editLink: {
         baseUrl: 'https://github.com/nacss-dojo-sdu/dojo-forum/edit/main/docs/',
       },

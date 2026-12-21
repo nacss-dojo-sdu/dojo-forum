@@ -1,0 +1,29 @@
+[
+  {
+    "title": "The Public Reveal\n01 Jan 2027",
+    "subtitle": "The standard goes public. Join the dojo.",
+    "more": "Join the dojo →",
+    "url": "/dojo-forum/onboarding/02-join-gate/",
+    "background": null,
+    "theme": "violet",
+    "active": true
+  },
+  {
+    "title": "Movie Night\nComing soon",
+    "subtitle": "Mr. Robot · Snowden · Zero Days · Hackers. A trailer will be posted when the night is set.",
+    "more": "See activities →",
+    "url": "/dojo-forum/dojo/activities/",
+    "background": null,
+    "theme": "blue",
+    "active": false
+  },
+  {
+    "title": "The Standard\nv0.1.0",
+    "subtitle": "Four compressed years, six signals, one rulebook.",
+    "more": "Read the roadmap →",
+    "url": "/dojo-forum/roadmap/overview/",
+    "background": null,
+    "theme": "slate",
+    "active": false
+  }
+]

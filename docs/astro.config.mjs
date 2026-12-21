@@ -126,6 +126,27 @@ export default defineConfig({
   apply();
 });`,
         },
+        {
+          tag: 'script',
+          content: `document.addEventListener('DOMContentLoaded', function () {
+  var root = document.querySelector('[data-bh-carousel]');
+  if (!root) return;
+  var items = [].slice.call(root.querySelectorAll('.carousel-item'));
+  var dots = [].slice.call(root.querySelectorAll('.carousel-indicators li'));
+  var current = items.findIndex(function (x) { return x.classList.contains('active'); });
+  if (current < 0) current = 0;
+  function go(i) {
+    current = (i + items.length) % items.length;
+    items.forEach(function (it, idx) { it.classList.toggle('active', idx === current); });
+    dots.forEach(function (d, idx) { d.classList.toggle('active', idx === current); });
+  }
+  var prev = root.querySelector('.carousel-control-prev');
+  var next = root.querySelector('.carousel-control-next');
+  if (prev) prev.addEventListener('click', function (e) { e.preventDefault(); go(current - 1); });
+  if (next) next.addEventListener('click', function (e) { e.preventDefault(); go(current + 1); });
+  dots.forEach(function (d, i) { d.addEventListener('click', function () { go(i); }); });
+});`,
+        },
       ],
       social: [
         { icon: 'github', label: 'GitHub', href: 'https://github.com/nacss-dojo-sdu' },

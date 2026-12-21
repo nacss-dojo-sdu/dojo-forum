@@ -1,0 +1,97 @@
+---
+import events from '../data/hero-slides.json';
+
+const slides = events.map((s, i) => ({ ...s, i }));
+const activeIndex = Math.max(0, slides.findIndex((s) => s.active));
+const themes: Record<string, string> = {
+  violet: 'linear-gradient(135deg, #0b1020 0%, #1e2a78 55%, #4b5cff 100%)',
+  blue: 'linear-gradient(135deg, #08131f 0%, #10355f 55%, #2563a8 100%)',
+  slate: 'linear-gradient(135deg, #101418 0%, #27333f 60%, #3c4d5f 100%)',
+};
+---
+<div class="bh-carousel" data-bh-carousel>
+  <ol class="carousel-indicators">
+    {slides.map((s) => (
+      <li class={s.i === activeIndex ? 'active' : ''} data-slide-to={s.i}></li>
+    ))}
+  </ol>
+  <div class="carousel-inner">
+    {slides.map((s) => (
+      <a
+        class={`carousel-item ${s.i === activeIndex ? 'active' : ''}`}
+        data-slide={s.i}
+        href={s.url}
+        style={`background-image: ${s.background ? `url(${s.background})` : themes[s.theme] ?? themes.violet}`}
+      >
+        <span class="carousel-caption">
+          <span class="carousel-title" set:html={s.title.split('\n').join('<br />')} />
+          {s.subtitle && <span class="carousel-sub">{s.subtitle}</span>}
+          {s.more && <span class="more">{s.more}</span>}
+        </span>
+      </a>
+    ))}
+  </div>
+  <button class="carousel-control-prev" type="button" aria-label="Previous slide">‹</button>
+  <button class="carousel-control-next" type="button" aria-label="Next slide">›</button>
+</div>
+
+<style>
+  .bh-carousel {
+    position: relative;
+    margin: 0 0 2rem;
+    border-radius: 1.1rem;
+    overflow: hidden;
+    border: 1px solid var(--sl-color-hairline);
+    background: #0b1020;
+  }
+  .carousel-inner { position: relative; }
+  .carousel-item {
+    display: none;
+    position: relative;
+    min-height: 290px;
+    background-size: cover;
+    background-position: center right;
+    text-decoration: none;
+  }
+  .carousel-item.active { display: block; }
+  .carousel-item::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: linear-gradient(90deg, rgba(5, 8, 18, 0.82) 0%, rgba(5, 8, 18, 0.45) 45%, rgba(5, 8, 18, 0.05) 100%);
+  }
+  .carousel-caption {
+    position: relative;
+    display: flex; flex-direction: column; gap: 0.7rem;
+    max-width: 640px; padding: 2.4rem 2.2rem 2.4rem;
+    color: #fff;
+  }
+  .carousel-title {
+    font-family: var(--dojo-display, 'Obviously', sans-serif);
+    font-size: clamp(1.6rem, 4.4vw, 2.5rem);
+    line-height: 1.08;
+    font-weight: 700;
+  }
+  .carousel-sub { font-size: 0.95rem; color: rgba(255, 255, 255, 0.82); max-width: 52ch; }
+  .more {
+    display: inline-block; width: fit-content;
+    margin-top: 0.4rem; padding: 0.5rem 1.1rem;
+    border-radius: 999px; background: var(--sl-color-accent, #4b5cff);
+    color: #fff; font-size: 0.85rem; font-weight: 600;
+  }
+  .carousel-indicators {
+    position: absolute; bottom: 14px; left: 24px;
+    display: flex; gap: 6px; list-style: none; margin: 0; padding: 0; z-index: 2;
+  }
+  .carousel-indicators li { width: 9px; height: 9px; border-radius: 50%; background: rgba(255, 255, 255, 0.4); cursor: pointer; }
+  .carousel-indicators li.active { background: #fff; }
+  .carousel-control-prev,
+  .carousel-control-next {
+    position: absolute; top: 0; bottom: 0; width: 44px;
+    display: flex; align-items: center; justify-content: center;
+    background: transparent; border: 0; color: #fff; font-size: 2rem; cursor: pointer; z-index: 2;
+  }
+  .carousel-control-prev { left: 0; }
+  .carousel-control-next { right: 0; }
+  .carousel-control-prev:hover,
+  .carousel-control-next:hover { background: rgba(255, 255, 255, 0.06); }
+</style>

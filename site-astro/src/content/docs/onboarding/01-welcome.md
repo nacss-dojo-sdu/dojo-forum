@@ -3,19 +3,23 @@ title: Welcome to NACSS Dojo
 description: What the dojo is, who it serves, and what your first hour looks like.
 ---
 
-This is the front door. Read it once, then start the [join gate](./02-join-gate/).
+You are in the right place — if you want to learn cybersecurity by doing the work, not by watching someone talk about it.
+
+This page is the front door. Read it once, then start the [join gate](./02-join-gate/).
 
 ## What you are joining
 
-NACSS Dojo — SDU Cyber Command is the research and innovation directorate of the NACSS chapter at Southern Delta University, Ozoro. It is a standing directorate, not a club for the semester: it is owned by the department, survives elections and graduations, and is meant to outlast the person who started it.
+NACSS Dojo — SDU Cyber Command is the research and innovation directorate of the NACSS chapter at Southern Delta University, Ozoro. It is a standing directorate, not a club for the semester: it is owned by the department, survives elections and graduations, and is built to outlast the person who started it.
 
-The dojo serves two groups. Present students get the standard, the belts, the labs, the scoreboard, and the magazine. Alumni keep the forum, the alumni channel, the mentor role, and the archived leaderboard, and they can come back for labs and CTFs.
+The work is simple to describe and hard to finish. You will complete labs and builds, earn belts, write up what broke, get reviewed by someone other than yourself, and watch your name move on a public scoreboard — or not move, if the evidence is missing.
+
+The dojo serves two groups. Present students get the standard, the belts, the labs, the scoreboard, and the magazine. Alumni keep the forum, the alumni channel, the mentor role, and the archived leaderboard — and can come back for labs and CTFs.
 
 ## What the dojo is not
 
-- **Not a lecture series.** The standard is built for self-directed work between meetings, with a weekly rhythm rather than a weekly hour.
+- **Not a lecture series.** The standard is built for self-directed work between meetings: a weekly rhythm, not a weekly hour.
 - **Not a badge factory.** A rank is a claim backed by evidence. If the evidence is missing, the rank is missing.
-- **Not a place to store personal data.** Member records live in approved systems, never in a spreadsheet or a chat group.
+- **Not a place to store personal data.** Member records live in approved systems — never in a spreadsheet or a chat group.
 
 ## What you get
 

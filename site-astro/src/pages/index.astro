@@ -6,10 +6,10 @@ import CoffeeFund from '../components/CoffeeFund.astro';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
 const ranks = [
-	{ year: 'Year 1', name: 'Freshman // Cadet', href: '/roadmap/01-freshman-cadet/', body: 'Pre-security, computing fundamentals, operating systems, networks. Math Wars, mental models, the learning journal.' },
-	{ year: 'Year 2', name: 'Sophomore // Agent', href: '/roadmap/02-sophomore-agent/', body: 'From fundamentals to practice: the web, scripting, the first live tooling.' },
-	{ year: 'Year 3', name: 'Junior // Sentinel', href: '/roadmap/03-junior-sentinel/', body: 'One specialism, deep: binary, web, forensics, AI security.' },
-	{ year: 'Year 4', name: 'Senior // Warden', href: '/roadmap/04-senior-warden/', body: 'Research, defending the vault, mentoring down.' },
+	{ year: 'Year 1', name: 'Freshman // Cadet', href: '/roadmap/01-freshman-cadet/', body: 'Pre-security, computing from first principles, operating systems, networks. Plus Math Wars, mental models and the learning journal.' },
+	{ year: 'Year 2', name: 'Sophomore // Agent', href: '/roadmap/02-sophomore-agent/', body: 'The web, scripting, and the first live tooling. You stop using tools and start understanding what they act on.' },
+	{ year: 'Year 3', name: 'Junior // Sentinel', href: '/roadmap/03-junior-sentinel/', body: 'One specialism, deep enough to be useful: binary, web, forensics, AI security.' },
+	{ year: 'Year 4', name: 'Senior // Warden', href: '/roadmap/04-senior-warden/', body: 'Research, defending the vault, and raising the people below you.' },
 	{ year: 'Top 1%', name: 'Vanguard', href: '/roadmap/overview/', body: 'Merge rights, system ownership, guardianship of the standard.' },
 ];
 
@@ -21,6 +21,19 @@ const signals = [
 	['Contribution', '10%'],
 	['Consistency', '5%'],
 ];
+
+const problems = [
+	{ tag: 'No practice', title: 'A degree teaches what security is. It does not make you able to do it.', body: 'You can name a firewall and still never have traced a packet. Here every step is a lab, a build, or a write-up.' },
+	{ tag: 'No teacher, no money', title: 'Nobody to ask at 11pm. Nothing budgeted for certificates.', body: 'So the world\'s best free material is sorted once, in order, and an officer or a peer reviews the work after.' },
+	{ tag: 'No record', title: 'Four years later there is a transcript, and little else.', body: 'Every claim here carries an artifact: a belt, a lab result, a write-up, a repository, a recording.' },
+];
+
+const how = [
+	{ tag: 'One standard', title: 'Versioned like software', body: 'The roadmap is a controlled document — v0.1.0 now, a changelog on every release. It is a requirement, not a suggestion.' },
+	{ tag: 'Review', title: 'Enforced by pull request', body: 'Work goes through a pull request and someone other than the author reviews it. The workflow enforces the rule, not a moderator\'s mood.' },
+	{ tag: 'Score', title: 'A scoreboard you can argue with', body: 'Six weighted signals, published weights, evidence-only records, self-verification blocked, and the top 10 audited every month.' },
+	{ tag: 'Access', title: 'Earned and bounded', body: 'No server, no Kali instance, no dataset without a role, a signed policy, and an audit trail.' },
+];
 ---
 
 <Layout title="Home" description="NACSS SDU Dojo — SDU Cyber Command. From the silicon, to the web: sending capacity over sitting capacity.">
@@ -29,14 +42,16 @@ const signals = [
 			<p class="kicker">修行 · Shugyō — the training path</p>
 			<h1>From the silicon, to the web.</h1>
 			<p class="lead">
-				NACSS SDU Dojo is the research and innovation directorate of the NACSS chapter at Southern Delta
-				University, Ozoro. One standard, versioned like software: a four-year compressed roadmap, a
-				scoreboard that can be audited, and a rulebook that survives the director who wrote it.
+				Cybersecurity is learned by doing the work — and most students graduate without ever doing it: no
+				lab, no write-up, no reviewer. NACSS SDU Dojo is the system that fixes that at Southern Delta
+				University. One standard, four compressed years, a public scoreboard anyone can audit, and a rulebook
+				that outlives the director who wrote it. If you came for skill instead of attendance, you are in the
+				right place.
 			</p>
 			<div class="actions">
 				<a class="btn btn-primary" href={`${base}/onboarding/01-welcome/`}>Start Onboarding →</a>
 				<a class="btn btn-ghost" href={`${base}/roadmap/overview/`}>Explore Roadmap v0.1.0</a>
-				<a class="btn btn-ghost" href={`${base}/dojo/protocol/`}>The Protocol</a>
+				<a class="btn btn-ghost" href={`${base}/dojo/about/`}>Why we exist</a>
 			</div>
 			<div class="statrow">
 				<div class="stat"><div class="n">600</div><div class="l">students in the chapter</div></div>
@@ -50,30 +65,33 @@ const signals = [
 
 		<section>
 			<div class="secthead">
-				<h2>What the dojo actually is</h2>
-				<a href={`${base}/dojo/about/`}>About →</a>
+				<h2>Why this exists</h2>
+				<a href={`${base}/dojo/about/`}>The full case →</a>
+			</div>
+			<div class="grid cols-3">
+				{problems.map((p) => (
+					<div class="card">
+						<p class="tag">{p.tag}</p>
+						<h3>{p.title}</h3>
+						<p>{p.body}</p>
+					</div>
+				))}
+			</div>
+		</section>
+
+		<section>
+			<div class="secthead">
+				<h2>How it works</h2>
+				<a href={`${base}/handbook/genesis-constitution/`}>The constitution →</a>
 			</div>
 			<div class="grid cols-2">
-				<div class="card">
-					<p class="tag">One standard</p>
-					<h3>Versioned like software</h3>
-					<p>The roadmap is a controlled document: v0.1.0 now, a changelog on every release. It is a requirement, not a suggestion.</p>
-				</div>
-				<div class="card">
-					<p class="tag">Evidence</p>
-					<h3>Evidence over assertion</h3>
-					<p>A claim of skill needs an artifact: a belt, a lab completion, a write-up, a certificate, a repository, or a recording.</p>
-				</div>
-				<div class="card">
-					<p class="tag">Access</p>
-					<h3>Earned and bounded</h3>
-					<p>No server, Kali instance, or dataset without a role, a signed policy, and an audit trail.</p>
-				</div>
-				<div class="card">
-					<p class="tag">Nigeria-first</p>
-					<h3>Power, bandwidth, cash are design inputs</h3>
-					<p>The plan assumes under five personal hours a week at the start, a phone or shared laptop, and unreliable power.</p>
-				</div>
+				{how.map((h) => (
+					<div class="card">
+						<p class="tag">{h.tag}</p>
+						<h3>{h.title}</h3>
+						<p>{h.body}</p>
+					</div>
+				))}
 			</div>
 		</section>
 
@@ -100,8 +118,8 @@ const signals = [
 			</div>
 			<p class="sub">
 				Activity is scored, not narrated. The SHI is a 0–100 index from six weighted signals. The weights are
-				public so the scoreboard can be argued with. Records are evidence-only, self-verification is blocked,
-				and the top 10 are manually audited every month.
+				public so the scoreboard can be argued with; records are evidence-only, self-verification is blocked,
+				and the top 10 are audited by hand every month.
 			</p>
 			<div class="grid cols-3">
 				{signals.map(([name, w]) => (
@@ -119,8 +137,8 @@ const signals = [
 				<a href={`${base}/dojo/plan/`}>The plan →</a>
 			</div>
 			<p class="sub">
-				The 10% Coffee scheme turns bug-bounty payouts into shared infrastructure. You drink the coffee, but
-				the guild buys the machine.
+				When a member earns from the skills this house taught them, 10% returns to a transparent treasury
+				that pays for electricity, data and events. You drink the coffee, but the guild buys the machine.
 			</p>
 		</section>
 		<CoffeeFund />
@@ -160,6 +178,14 @@ const signals = [
 				<li>No publication of individual grades.</li>
 				<li>No partner access without a signed agreement and an expiry date.</li>
 			</ul>
+		</section>
+
+		<section>
+			<div class="card" style="text-align:center;padding:34px 22px">
+				<h2 style="margin:0 0 8px">The gate opens with three accounts and one form.</h2>
+				<p style="margin:0 auto 18px;max-width:60ch">Read the welcome page, then start onboarding. Nothing here asks for money.</p>
+				<a class="btn btn-primary" href={`${base}/onboarding/02-join-gate/`}>Start the join gate →</a>
+			</div>
 		</section>
 	</div>
 </Layout>

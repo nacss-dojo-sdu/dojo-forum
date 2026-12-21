@@ -10,7 +10,7 @@ confidence: high
 
 # The Website
 
-Astro Starlight docs site in `~/dojo-forum/website`, base path `/dojo-forum`, deployed to GitHub
+Astro Starlight docs site in `~/dojo-forum/docs`, base path `/dojo-forum`, deployed to GitHub
 Pages by `.github/workflows/deploy.yml`. Repo: `nacss-dojo-sdu/dojo-forum`.
 
 ## Sections (sidebar)

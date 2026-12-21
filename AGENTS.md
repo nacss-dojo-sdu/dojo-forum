@@ -6,6 +6,6 @@ The wiki is the project memory (Karpathy-style LLM wiki). Update it when you cha
 add site sections, or discover a gap. Record decisions in `wiki/decisions.md`, gaps in
 `wiki/concepts/open-gaps.md`, actions in `wiki/log.md`.
 
-Doctrine lives in `~/Income-Streams/` (read-only). Site lives in `website/` (Astro Starlight,
-base `/dojo-forum`). Build with `npm run build` in `website/` before every commit.
+Doctrine lives in `~/Income-Streams/` (read-only). Site lives in `docs/` (Astro Starlight,
+base `/dojo-forum`). Build with `npm run build` in `docs/` before every commit.
 Never publish an empty field as a real value; use the documented pending state.

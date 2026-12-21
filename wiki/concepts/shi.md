@@ -38,7 +38,7 @@ as [[open-gaps]] item.
 
 ## Where it is implemented
 
-`website/src/data/shi-leaderboard.json` (weights + records, currently empty) and
+`docs/src/data/shi-leaderboard.json` (weights + records, currently empty) and
 `src/components/ShiLeaderboard.astro` (weighted total, level/board filters).
 
 Rendered as a machine in [[website]]: `dojo/shi-gauge.mdx` + `public/anatomy/shi-gauge.html`.

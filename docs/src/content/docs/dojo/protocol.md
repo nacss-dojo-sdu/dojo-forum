@@ -21,7 +21,7 @@ NACSS Dojo is not a club at one university. It is an open protocol for cybersecu
 | SHI weights and leaderboard schema | `src/data/shi-leaderboard.json` |
 | Join gate and onboarding | `src/content/docs/onboarding/` |
 | PR templates and CODEOWNERS | `.github/` |
-| This site | `website/` |
+| This site | `docs/` |
 
 ## Starting an instance
 

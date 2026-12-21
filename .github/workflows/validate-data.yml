@@ -17,4 +17,4 @@ jobs:
         with:
           node-version: 22
       - name: Validate JSON data files
-        run: node website/scripts/validate-data.mjs
+        run: node docs/scripts/validate-data.mjs

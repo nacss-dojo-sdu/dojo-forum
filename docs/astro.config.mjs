@@ -7,7 +7,7 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'NACSS SDU Dojo',
-      description: 'The NACSS SDU Dojo — a four-year, compressed cybersecurity standard from pre-security to Vanguard: belts, labs, a public Hacker Index, and proof-of-work reviewed by pull request. Instance #001: Southern Delta University.',
+      description: '修行 · Shugyō — a four-year, compressed cybersecurity standard for the pilot learner: belts, labs, a public Hacker Index, and proof-of-work reviewed by pull request. For the Mitnick Security Engineer — the self-taught hacker with no teacher and no money.',
       logo: { src: './src/assets/shugyo-logo.svg', alt: '修行 · Shugyō' },
       customCss: ['./src/styles/custom.css'],
       lastUpdated: true,
@@ -40,6 +40,35 @@ export default defineConfig({
     b.setAttribute('title', c ? 'Expand sidebar' : 'Collapse sidebar');
   });
   w.appendChild(b);
+});`,
+        },
+        {
+          tag: 'script',
+          content: `document.addEventListener('DOMContentLoaded', function () {
+  var header = document.querySelector('header.header .header');
+  if (!header || header.querySelector('nav.dojo-nav')) return;
+  var base = '/dojo-forum';
+  var items = [
+    ['Onboarding', '/onboarding/01-welcome/', '/onboarding/'],
+    ['Roadmap', '/roadmap/overview/', '/roadmap/'],
+    ['Handbook', '/handbook/genesis-constitution/', '/handbook/'],
+    ['Roster', '/roster/leaderboard/', '/roster/'],
+    ['Briefs', '/briefs/001-director-brief/', '/briefs/'],
+    ['Dojo', '/dojo/about/', '/dojo/']
+  ];
+  var nav = document.createElement('nav');
+  nav.className = 'dojo-nav';
+  nav.setAttribute('aria-label', 'Main');
+  items.forEach(function (it) {
+    var a = document.createElement('a');
+    a.href = base + it[1];
+    a.textContent = it[0];
+    if (location.pathname.indexOf(base + it[2]) === 0) a.className = 'is-active';
+    nav.appendChild(a);
+  });
+  var search = header.querySelector('site-search');
+  var host = search ? search.parentElement : null;
+  if (host) header.insertBefore(nav, host); else header.appendChild(nav);
 });`,
         },
       ],

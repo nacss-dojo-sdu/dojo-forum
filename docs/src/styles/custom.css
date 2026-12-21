@@ -105,3 +105,33 @@ starlight-theme-select select {
 	color: var(--sl-color-gray-2);
 	font-size: var(--sl-text-2xs);
 }
+
+/* ---- Top navbar links (injected by head script) ---- */
+.dojo-nav {
+	display: flex;
+	align-items: center;
+	gap: 2px;
+	margin-inline-start: 0.75rem;
+	padding: 3px;
+	border-radius: 999px;
+	border: 1px solid var(--sl-color-hairline);
+	background: color-mix(in srgb, var(--sl-color-gray-6) 55%, transparent);
+	white-space: nowrap;
+}
+.dojo-nav a {
+	color: var(--sl-color-gray-3);
+	text-decoration: none;
+	font-size: 0.8rem;
+	font-weight: 500;
+	padding: 0.3rem 0.65rem;
+	border-radius: 999px;
+	transition: color 0.15s ease, background 0.15s ease;
+}
+.dojo-nav a:hover { color: var(--sl-color-white); background: var(--sl-color-gray-5); }
+.dojo-nav a.is-active { color: var(--sl-color-white); background: var(--sl-color-gray-5); }
+@media (max-width: 1240px) { .dojo-nav { display: none; } }
+
+/* give the header a fourth column for the nav pill */
+.header .header:has(> nav.dojo-nav) {
+	grid-template-columns: auto auto 1fr auto;
+}

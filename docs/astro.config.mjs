@@ -76,7 +76,8 @@ export default defineConfig({
     { label: 'Insights', href: '/blog/', base: '/blog/', links: [
       ['Blog', '/blog/'], ['Director briefs', '/briefs/001-director-brief/'], ['Chronicles', '/legacy/chronicles/']
     ]},
-    { label: 'Sessions', href: '/dojo/activities/', base: '/dojo/activities/', links: [
+    { label: 'Sessions', href: '/sessions/', base: '/sessions/', links: [
+      ['Calendar', '/sessions/'],
       ['Activities', '/dojo/activities/'], ['Events', '/legacy/events/'], ['Podcast', '/signal/podcast/']
     ]},
     { label: 'Roster', href: '/roster/leaderboard/', base: '/roster/', links: [

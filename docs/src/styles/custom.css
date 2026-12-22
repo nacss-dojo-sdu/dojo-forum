@@ -288,3 +288,12 @@ starlight-theme-select select {
 .btn-solid, .btn-line { display: block; text-align: center; padding: .38rem .7rem; border-radius: 999px; font-size: .78rem; font-weight: 600; text-decoration: none; }
 .btn-solid { background: var(--sl-color-accent); color: #fff !important; }
 .btn-line { border: 1px solid var(--sl-color-hairline); color: var(--sl-color-text) !important; }
+/* ---- Sessions ---- */
+.sess-grid { display: grid; gap: 1rem; margin: 1.2rem 0 2rem; }
+.sess-card { border: 1px solid var(--sl-color-hairline); border-radius: .9rem; padding: 1rem 1.1rem; background: var(--sl-color-bg-nav); }
+.sess-eye { font-family: var(--sl-font-mono, monospace); font-size: .68rem; letter-spacing: .12em; color: var(--sl-color-accent); margin: 0 0 .35rem; }
+.sess-card h3 { margin: 0 0 .5rem; font-size: 1.15rem; }
+.sess-meta { margin: 0 0 .15rem; font-size: .82rem; color: var(--sl-color-gray-2); }
+.sess-pre { margin: .5rem 0 .8rem; font-size: .82rem; color: var(--sl-color-gray-3); }
+.sess-btn { display: block; text-align: center; }
+.sess-empty { color: var(--sl-color-gray-3); font-size: .9rem; }

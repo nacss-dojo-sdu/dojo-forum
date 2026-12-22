@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Samurai with raised katana">
+  <g fill="#c7cdff">
+    <!-- katana: blade, guard, handle -->
+    <path d="M232 262 L346 46 L352 50 L242 272 Z" fill="#eef1ff"/>
+    <path d="M232 262 L242 272 L236 280 Z"/>
+    <rect x="222" y="268" width="26" height="7" rx="2" transform="rotate(-62 235 271)"/>
+    <path d="M214 282 L236 300 L228 310 L206 292 Z" fill="#9aa4c8"/>
+    <path d="M214 282 L236 300 L233 304 L211 286 Z" fill="#6f7ba3"/>
+    <!-- right arm raised to the hilt -->
+    <path d="M120 172 C150 160 190 170 214 250 L226 300 L196 310 L176 250 C160 220 140 200 118 196 Z"/>
+    <!-- sode (shoulder guard) right -->
+    <path d="M196 176 L244 190 L238 248 L190 236 Z" fill="#c7cdff"/>
+    <path d="M198 198 L240 210 M196 218 L236 230" stroke="#8f9cf5" stroke-width="2" fill="none"/>
+    <!-- torso: do (cuirass) with lamellar lines -->
+    <path d="M118 176 L214 190 L206 286 L112 272 Z"/>
+    <path d="M120 206 L208 218 M118 228 L204 240 M116 250 L200 262" stroke="#8f9cf5" stroke-width="2" fill="none"/>
+    <!-- left sode -->
+    <path d="M84 180 L118 172 L112 240 L78 250 Z" fill="#c7cdff"/>
+    <path d="M86 202 L114 196 M84 224 L112 218" stroke="#8f9cf5" stroke-width="2" fill="none"/>
+    <!-- head: kabuto, brim, crest, menpo -->
+    <path d="M96 128 C96 88 168 88 168 128 L176 142 L88 142 Z" fill="#eef1ff"/>
+    <path d="M136 74 C112 52 84 58 70 76 C92 68 112 74 132 88 Z"/>
+    <path d="M152 74 C176 52 204 58 220 76 C196 68 176 74 156 88 Z"/>
+    <path d="M104 142 L160 142 L152 182 L118 182 Z" fill="#c7cdff"/>
+    <path d="M118 158 L146 158 M120 168 L144 168" stroke="#6f7ba3" stroke-width="2" fill="none"/>
+    <!-- legs: hakama -->
+    <path d="M112 272 L206 286 L196 386 L150 386 L148 320 L138 386 L84 386 Z"/>
+  </g>
+  <!-- accent ring behind -->
+  <circle cx="200" cy="200" r="188" fill="none" stroke="#4b5cff" stroke-width="4" opacity="0.55"/>
+</svg>

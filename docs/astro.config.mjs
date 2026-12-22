@@ -210,6 +210,18 @@ export default defineConfig({
           items: [{ autogenerate: { directory: 'roadmap' } }],
         },
         {
+          label: 'Training',
+          items: [{ autogenerate: { directory: 'courses' } }],
+        },
+        {
+          label: 'Insights',
+          items: [{ autogenerate: { directory: 'blog' } }],
+        },
+        {
+          label: 'Sessions',
+          items: [{ autogenerate: { directory: 'sessions' } }],
+        },
+        {
           label: 'Living Handbook',
           items: [{ autogenerate: { directory: 'handbook' } }],
         },

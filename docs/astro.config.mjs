@@ -198,7 +198,7 @@ export default defineConfig({
       ],
       social: [
         { icon: 'github', label: 'GitHub', href: 'https://github.com/nacss-dojo-sdu' },
-        { icon: 'discord', label: 'Discord', href: '#' },
+        { icon: 'discord', label: 'Discord', href: '/dojo-forum/onboarding/02-join-gate/' },
       ],
       sidebar: [
         {

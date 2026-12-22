@@ -19,13 +19,15 @@ export default defineConfig({
         baseUrl: 'https://github.com/nacss-dojo-sdu/dojo-forum/edit/main/docs/',
       },
       head: [
+{ tag: 'style', content: '#dojo-splash{position:fixed;inset:0;z-index:9999;background:#070b16;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;transition:opacity .5s;font-family:monospace}#dojo-splash.done{opacity:0;pointer-events:none}#dojo-splash .m{width:120px;height:120px;border-radius:28px;background:#0b1020;border:1px solid #232c44;display:flex;align-items:center;justify-content:center;font-size:56px;color:#c7cdff}#dojo-splash .w{font-size:15px;letter-spacing:.2em;color:#8f9cf5}' },
+        { tag: 'script', content: "document.addEventListener('DOMContentLoaded',function(){var d=document.createElement('div');d.id='dojo-splash';d.innerHTML='<div class=\"m\">修</div><div class=\"w\">修行 · Shugyō</div>';document.body.appendChild(d);setTimeout(function(){d.classList.add('done');setTimeout(function(){d.remove()},700)},900)});" },
         {
           tag: 'meta',
-          attrs: { property: 'og:image', content: 'https://nacss-dojo-sdu.github.io/dojo-forum/repo-card.png' },
+          attrs: { property: 'og:image', content: 'https://nacss-dojo-sdu.github.io/dojo-forum/og.png' },
         },
         {
           tag: 'meta',
-          attrs: { name: 'twitter:image', content: 'https://nacss-dojo-sdu.github.io/dojo-forum/repo-card.png' },
+          attrs: { name: 'twitter:image', content: 'https://nacss-dojo-sdu.github.io/dojo-forum/og.png' },
         },
         {
           tag: 'link',

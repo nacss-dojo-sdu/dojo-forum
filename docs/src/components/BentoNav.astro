@@ -1,0 +1,20 @@
+---
+const tiles = [
+  { href: '/dojo/about/', label: 'About', desc: 'Origin, mission, promise', size: 'big' },
+  { href: '/onboarding/01-welcome/', label: 'Onboarding', desc: '3-step setup' },
+  { href: '/courses/', label: 'Modules', desc: 'DOJO-101 → 410' },
+  { href: '/handbook/achievements/', label: 'Achievements', desc: 'Role & achievement emblems' },
+  { href: '/blog/', label: 'Insights', desc: 'Reports, write-ups', size: 'wide' },
+  { href: '/sessions/', label: 'Sessions', desc: 'Clinics, talks' },
+  { href: '/roster/leaderboard/', label: 'Roster', desc: 'SHI leaderboard' },
+  { href: '/handbook/genesis-constitution/', label: 'Handbook', desc: 'Constitution, rubric' },
+];
+---
+<nav class="bento-nav" aria-label="Sections">
+  {tiles.map((t) => (
+    <a class={`bento-tile ${t.size ? 'bento-' + t.size : ''}`} href={t.href}>
+      <span class="bento-label">{t.label}</span>
+      <span class="bento-desc">{t.desc}</span>
+    </a>
+  ))}
+</nav>

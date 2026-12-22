@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "updated": "2026-12-21",
+  "note": "One entry per office. Vacant offices are an explicit empty state; never fill a blank with a guess.",
+  "current": [
+    {
+      "office": "Director of Research and Innovation",
+      "name": "Miracle Omokaro",
+      "duty": "Owns the standard — the roadmap, the handbook, the SHI, and the gates.",
+      "since": "2026",
+      "level": "Vanguard",
+      "href": null
+    }
+  ],
+  "emeriti": [],
+  "lineage": [
+    {
+      "name": "Miracle Omokaro",
+      "term": "2026–2027",
+      "office": "Director of Research and Innovation"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+---
+import data from '../data/command.json';
+
+const emeriti = data.emeriti ?? [];
+---
+
+{emeriti.length === 0 ? (
+  <div class="em-empty">
+    <p class="em-tag">EMERITI ARCHIVE · EMPTY</p>
+    <p class="em-empty-title">No emeriti yet.</p>
+    <p class="em-empty-body">The first assembly is still serving. This archive opens when the first handover is published in the <a href="/dojo-forum/legacy/chronicles/">Chronicles</a>.</p>
+  </div>
+) : (
+  <div class="em-list">
+    {emeriti.map((e) => (
+      <article class="em-card">
+        <p class="em-tag">EMERITUS · {e.term}</p>
+        <h3>{e.name}</h3>
+        <p class="em-office">{e.office}</p>
+        <p>{e.contribution}</p>
+      </article>
+    ))}
+  </div>
+)}
+
+<style>
+  .em-empty, .em-card {
+    border: 1px dashed var(--sl-color-hairline); border-radius: 0.85rem;
+    padding: 1.2rem 1.25rem; background: var(--sl-color-bg-nav);
+  }
+  .em-empty { border-style: dashed; }
+  .em-tag {
+    font-family: var(--sl-font-mono, ui-monospace, monospace);
+    font-size: 0.66rem; letter-spacing: 0.14em; color: var(--sl-color-gray-3); margin: 0 0 0.5rem;
+  }
+  .em-empty-title { font-size: 1.1rem; font-weight: 600; margin: 0 0 0.35rem; }
+  .em-empty-body { margin: 0; color: var(--sl-color-gray-2); font-size: 0.92rem; }
+  .em-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin: 1.2rem 0; }
+  .em-office { font-weight: 600; color: var(--sl-color-accent-high, var(--sl-color-accent)); font-size: 0.9rem; margin: 0 0 0.4rem; }
+</style>

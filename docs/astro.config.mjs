@@ -61,20 +61,29 @@ export default defineConfig({
   if (!header || header.querySelector('nav.dojo-nav')) return;
   var base = '/dojo-forum';
   var cats = [
-    { label: 'Training', href: '/courses/', base: '/courses/', links: [
-      ['Courses', '/courses/'], ['Roadmap', '/roadmap/overview/'], ['Badges', '/handbook/badges/'], ['Standards', '/dojo/standards/']
-    ]},
-    { label: 'Learning paths', href: '/roadmap/overview/', base: '/roadmap/', links: [
-      ['Overview', '/roadmap/overview/'], ['Freshman · Cadet', '/roadmap/01-freshman-cadet/'], ['Sophomore · Agent', '/roadmap/02-sophomore-agent/'], ['Junior · Sentinel', '/roadmap/03-junior-sentinel/'], ['Senior · Warden', '/roadmap/04-senior-warden/'], ['Governance & policy', '/roadmap/05-governance-policy/']
-    ]},
-    { label: 'Free resources', href: '/dojo/resources/', base: '/dojo/resources/', links: [
-      ['Resources', '/dojo/resources/'], ['Activities', '/dojo/activities/'], ['Blog', '/blog/'], ['Podcast', '/signal/podcast/'], ['Director briefs', '/briefs/001-director-brief/'], ['Hacker News', '/signal/hacker-news/']
-    ]},
-    { label: 'For pilot learners', href: '/onboarding/01-welcome/', base: '/onboarding/', links: [
-      ['Welcome', '/onboarding/01-welcome/'], ['Join gate', '/onboarding/02-join-gate/'], ['Ubuntu setup', '/onboarding/03-ubuntu-setup/']
-    ]},
     { label: 'About', href: '/dojo/about/', base: '/dojo/about/', links: [
       ['About the dojo', '/dojo/about/'], ['Leadership', '/legacy/command/'], ['Law book', '/dojo/law-book/'], ['Support us', '/dojo/support/']
+    ]},
+    { label: 'Onboarding', href: '/onboarding/01-welcome/', base: '/onboarding/', links: [
+      ['01 · Welcome', '/onboarding/01-welcome/'], ['02 · Join gate', '/onboarding/02-join-gate/'], ['03 · Ubuntu setup', '/onboarding/03-ubuntu-setup/']
+    ]},
+    { label: 'Modules', href: '/courses/', base: '/courses/', links: [
+      ['All modules', '/courses/'], ['Roadmap', '/roadmap/overview/'], ['Badges', '/handbook/badges/'], ['Standards', '/dojo/standards/']
+    ]},
+    { label: 'Achievements', href: '/handbook/achievements/', base: '/handbook/achievements/', links: [
+      ['Roles & medals', '/handbook/achievements/'], ['Badges', '/handbook/badges/'], ['Medal criteria', '/handbook/medal-criteria/']
+    ]},
+    { label: 'Insights', href: '/blog/', base: '/blog/', links: [
+      ['Blog', '/blog/'], ['Director briefs', '/briefs/001-director-brief/'], ['Chronicles', '/legacy/chronicles/']
+    ]},
+    { label: 'Sessions', href: '/dojo/activities/', base: '/dojo/activities/', links: [
+      ['Activities', '/dojo/activities/'], ['Events', '/legacy/events/'], ['Podcast', '/signal/podcast/']
+    ]},
+    { label: 'Roster', href: '/roster/leaderboard/', base: '/roster/', links: [
+      ['Leaderboard', '/roster/leaderboard/'], ['Showcase', '/roster/showcase/'], ['Impact', '/roster/impact/']
+    ]},
+    { label: 'Handbook', href: '/handbook/genesis-constitution/', base: '/handbook/', links: [
+      ['Genesis Constitution', '/handbook/genesis-constitution/'], ['Writing rubric', '/handbook/writing-rubric/'], ['Rules', '/dojo/law-book/']
     ]}
   ];
   var nav = document.createElement('nav');

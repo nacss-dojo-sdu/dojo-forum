@@ -20,6 +20,14 @@ export default defineConfig({
       },
       head: [
         {
+          tag: 'meta',
+          attrs: { property: 'og:image', content: 'https://nacss-dojo-sdu.github.io/dojo-forum/repo-card.png' },
+        },
+        {
+          tag: 'meta',
+          attrs: { name: 'twitter:image', content: 'https://nacss-dojo-sdu.github.io/dojo-forum/repo-card.png' },
+        },
+        {
           tag: 'link',
           attrs: { rel: 'preload', href: '/dojo-forum/fonts/Inter.woff2', as: 'font', type: 'font/woff2', crossorigin: 'anonymous' },
         },

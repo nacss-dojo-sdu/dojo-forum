@@ -2,19 +2,17 @@
 import sponsors from '../data/sponsors.json';
 ---
 <section class="sponsors">
-  <p class="sp-kicker">SPONSORS</p>
-  <h2 class="sp-title">The people who keep the machine running.</h2>
-  <div class="sp-grid">
+  <p class="sp-kicker">Sponsors</p>
+  <p class="sp-lede">
+    The NACSS Dojo is free, open-source and made possible by these wonderful sponsors.
+  </p>
+  <div class="sp-logos">
     {sponsors.map((s) => (
-      <a class="sp-card" href={s.url} rel="noopener" target="_blank">
-        <span class="sp-logo"><img src={s.logo} alt={s.name} loading="lazy" /></span>
-        <span class="sp-name">{s.name}</span>
+      <a class="sp-logo" href={s.url} rel="noopener" target="_blank" title={s.name}>
+        <img src={s.logo} alt={s.name} loading="lazy" />
       </a>
     ))}
-    <a class="sp-card sp-cta" href="/dojo-forum/dojo/support/">
-      <span class="sp-plus">+</span>
-      <span class="sp-name">Sponsor the dojo</span>
-    </a>
+    <a class="sp-cta" href="/dojo-forum/dojo/support/">Sponsor the dojo →</a>
   </div>
 </section>
 
@@ -22,28 +20,24 @@ import sponsors from '../data/sponsors.json';
   .sponsors { margin: 2.2rem 0 0.5rem; }
   .sp-kicker {
     font-family: var(--sl-font-mono, ui-monospace, monospace);
-    font-size: 0.68rem; letter-spacing: 0.16em; color: var(--sl-color-accent);
-    margin: 0 0 0.4rem;
+    font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--sl-color-accent); margin: 0 0 0.35rem;
   }
-  .sp-title { font-size: 1.35rem; margin: 0 0 1rem; }
-  .sp-grid {
-    display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 0.9rem;
+  .sp-lede { font-size: 1.05rem; color: var(--sl-color-gray-2); margin: 0 0 1.1rem; max-width: 62ch; }
+  .sp-logos {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2.2rem;
+    padding: 1.2rem 0 0.2rem; border-top: 1px solid var(--sl-color-hairline);
   }
-  .sp-card {
-    display: flex; flex-direction: column; align-items: center; justify-content: center;
-    gap: 0.55rem; padding: 1.1rem 0.9rem;
-    border: 1px solid var(--sl-color-hairline); border-radius: 0.9rem;
-    background: var(--sl-color-bg-nav); text-decoration: none; color: var(--sl-color-text);
-    transition: border-color 0.15s ease, transform 0.15s ease;
-  }
-  .sp-card:hover { border-color: var(--sl-color-accent); transform: translateY(-2px); }
   .sp-logo {
-    display: flex; align-items: center; justify-content: center;
-    width: 84px; height: 84px; border-radius: 0.7rem;
-    background: color-mix(in srgb, var(--sl-color-accent) 8%, transparent);
+    display: inline-flex; align-items: center; height: 44px;
+    opacity: 0.78; transition: opacity 0.15s ease;
   }
-  .sp-logo img { max-width: 64px; max-height: 64px; display: block; }
-  .sp-name { font-size: 0.82rem; color: var(--sl-color-gray-3); text-align: center; }
-  .sp-cta { border-style: dashed; }
-  .sp-plus { font-size: 1.9rem; line-height: 1; color: var(--sl-color-accent); }
+  .sp-logo:hover { opacity: 1; }
+  .sp-logo img { height: 36px; width: auto; display: block; }
+  .sp-cta {
+    display: inline-flex; align-items: center; height: 40px; padding: 0 1rem;
+    border: 1px solid var(--sl-color-hairline); border-radius: 999px;
+    font-size: 0.82rem; text-decoration: none; color: var(--sl-color-text);
+  }
+  .sp-cta:hover { border-color: var(--sl-color-accent); }
 </style>

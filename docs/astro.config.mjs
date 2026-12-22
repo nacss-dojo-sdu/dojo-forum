@@ -60,25 +60,53 @@ export default defineConfig({
   var header = document.querySelector('header.header .header');
   if (!header || header.querySelector('nav.dojo-nav')) return;
   var base = '/dojo-forum';
-  var items = [
-    ['Onboarding', '/onboarding/01-welcome/', '/onboarding/'],
-    ['Events', '/dojo/activities/', '/dojo/activities/'],
-    ['Training', '/courses/', '/courses/'],
-    ['Briefings', '/briefs/001-director-brief/', '/briefs/'],
-    ['Resources', '/dojo/resources/', '/dojo/resources/'],
-    ['Webinars', '/signal/podcast/', '/signal/podcast/'],
-    ['Sponsors', '/dojo/support/', '/dojo/support/'],
-    ['About', '/dojo/about/', '/dojo/about/']
+  var cats = [
+    { label: 'Training', href: '/courses/', base: '/courses/', links: [
+      ['Courses', '/courses/'], ['Roadmap', '/roadmap/overview/'], ['Badges', '/handbook/badges/'], ['Standards', '/dojo/standards/']
+    ]},
+    { label: 'Learning paths', href: '/roadmap/overview/', base: '/roadmap/', links: [
+      ['Overview', '/roadmap/overview/'], ['Freshman · Cadet', '/roadmap/01-freshman-cadet/'], ['Sophomore · Agent', '/roadmap/02-sophomore-agent/'], ['Junior · Sentinel', '/roadmap/03-junior-sentinel/'], ['Senior · Warden', '/roadmap/04-senior-warden/'], ['Governance & policy', '/roadmap/05-governance-policy/']
+    ]},
+    { label: 'Free resources', href: '/dojo/resources/', base: '/dojo/resources/', links: [
+      ['Resources', '/dojo/resources/'], ['Activities', '/dojo/activities/'], ['Podcast', '/signal/podcast/'], ['Director briefs', '/briefs/001-director-brief/'], ['Hacker News', '/signal/hacker-news/']
+    ]},
+    { label: 'For pilot learners', href: '/onboarding/01-welcome/', base: '/onboarding/', links: [
+      ['Welcome', '/onboarding/01-welcome/'], ['Join gate', '/onboarding/02-join-gate/'], ['Ubuntu setup', '/onboarding/03-ubuntu-setup/']
+    ]},
+    { label: 'About', href: '/dojo/about/', base: '/dojo/about/', links: [
+      ['About the dojo', '/dojo/about/'], ['Leadership', '/legacy/command/'], ['Law book', '/dojo/law-book/'], ['Support us', '/dojo/support/']
+    ]}
   ];
   var nav = document.createElement('nav');
   nav.className = 'dojo-nav';
   nav.setAttribute('aria-label', 'Main');
-  items.forEach(function (it) {
+  cats.forEach(function (c) {
+    var wrap = document.createElement('div');
+    wrap.className = 'dojo-nav-item';
     var a = document.createElement('a');
-    a.href = base + it[1];
-    a.textContent = it[0];
-    if (location.pathname.indexOf(base + it[2]) === 0) a.className = 'is-active';
-    nav.appendChild(a);
+    a.href = base + c.href;
+    a.textContent = c.label;
+    if (location.pathname.indexOf(base + c.base) === 0) a.className = 'is-active';
+    wrap.appendChild(a);
+    var panel = document.createElement('div');
+    panel.className = 'dojo-nav-panel';
+    c.links.forEach(function (l) {
+      var la = document.createElement('a');
+      la.href = base + l[1];
+      la.textContent = l[0];
+      panel.appendChild(la);
+    });
+    wrap.appendChild(panel);
+    wrap.querySelector('a').addEventListener('click', function (e) {
+      var href = a.getAttribute('href');
+      if (e.metaKey || e.ctrlKey) return;
+      e.preventDefault();
+      wrap.classList.toggle('open');
+    });
+    nav.appendChild(wrap);
+  });
+  document.addEventListener('click', function (e) {
+    if (!nav.contains(e.target)) [].forEach.call(nav.querySelectorAll('.dojo-nav-item.open'), function (el) { el.classList.remove('open'); });
   });
   var search = header.querySelector('site-search');
   var host = search ? search.parentElement : null;

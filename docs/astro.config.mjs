@@ -105,6 +105,11 @@ export default defineConfig({
     });
     nav.appendChild(wrap);
   });
+  var cta = document.createElement('a');
+  cta.className = 'dojo-nav-cta';
+  cta.href = base + '/handbook/genesis-constitution/';
+  cta.textContent = 'Read the docs';
+  nav.appendChild(cta);
   document.addEventListener('click', function (e) {
     if (!nav.contains(e.target)) [].forEach.call(nav.querySelectorAll('.dojo-nav-item.open'), function (el) { el.classList.remove('open'); });
   });

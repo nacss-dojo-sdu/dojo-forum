@@ -68,7 +68,7 @@ export default defineConfig({
       ['Overview', '/roadmap/overview/'], ['Freshman · Cadet', '/roadmap/01-freshman-cadet/'], ['Sophomore · Agent', '/roadmap/02-sophomore-agent/'], ['Junior · Sentinel', '/roadmap/03-junior-sentinel/'], ['Senior · Warden', '/roadmap/04-senior-warden/'], ['Governance & policy', '/roadmap/05-governance-policy/']
     ]},
     { label: 'Free resources', href: '/dojo/resources/', base: '/dojo/resources/', links: [
-      ['Resources', '/dojo/resources/'], ['Activities', '/dojo/activities/'], ['Podcast', '/signal/podcast/'], ['Director briefs', '/briefs/001-director-brief/'], ['Hacker News', '/signal/hacker-news/']
+      ['Resources', '/dojo/resources/'], ['Activities', '/dojo/activities/'], ['Blog', '/blog/'], ['Podcast', '/signal/podcast/'], ['Director briefs', '/briefs/001-director-brief/'], ['Hacker News', '/signal/hacker-news/']
     ]},
     { label: 'For pilot learners', href: '/onboarding/01-welcome/', base: '/onboarding/', links: [
       ['Welcome', '/onboarding/01-welcome/'], ['Join gate', '/onboarding/02-join-gate/'], ['Ubuntu setup', '/onboarding/03-ubuntu-setup/']

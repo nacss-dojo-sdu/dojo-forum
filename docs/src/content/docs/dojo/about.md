@@ -7,6 +7,31 @@ Cybersecurity pays for proof. A degree certifies that you sat down; the field as
 
 **Jump to:** [Mission](#mission) · [Vision](#vision) · [Values](#values) · [Our Director](#our-director)
 
+## Our mission
+
+**Prove the self-taught hacker.**
+
+A compressed, open, evidence-first cybersecurity standard. Built for the learner with no teacher and no money — and for anyone who refuses to wait for a classroom to teach them what can be learned today.
+
+| Founded | Compressed to | Signals in the SHI | Target |
+|---|---|---|---|
+| 2026 | 4 years | 6 | 20 pristine hackers |
+
+## What unites us
+
+- **Reason on first principles.** What is the job? What does proof of doing it look like? Start there, not from what a syllabus repeats.
+- **No target is too ambitious.** Twenty pristine hackers in eight months, from zero — then a franchise any campus can fork.
+- **Ship, then fix.** Onboarding, the typing gauntlet, the Linux Luminarium, one Feynman talk — the rest is documented, then enforced after it works.
+
+## Our path of progress
+
+| When | Milestone |
+|---|---|
+| 21 Dec 2026 | The tenure begins; the standard is written |
+| 1 Jan 2027 | Public reveal — the site and the gates go live |
+| 21 Aug 2027 | The first assembly ends: 20 pristine hackers |
+| After | The protocol travels as a non-profit franchise |
+
 ## Mission
 
 Every year, a new set of cybersecurity students graduates from Nigerian universities. Many of them cannot do the job.

@@ -3,9 +3,11 @@ title: About
 description: The problem we saw, the standard we built, the values behind it, and the director who wrote it.
 ---
 
+<p class="ab-eyebrow">ABOUT NACSS DOJO</p>
+
 Cybersecurity pays for proof. A degree certifies that you sat down; the field asks whether you can do the job. NACSS SDU Dojo exists because we watched graduates arrive at interviews unable to trace a packet — and decided to build the missing layer ourselves.
 
-**Jump to:** [Mission](#mission) · [Vision](#vision) · [Values](#values) · [Our Director](#our-director)
+**Jump to:** <a class="jump-pill" href="#mission">Mission</a> <a class="jump-pill" href="#vision">Vision</a> <a class="jump-pill" href="#values">Values</a> <a class="jump-pill" href="#architecture">Architecture</a>
 
 ## Our mission
 
@@ -47,7 +49,34 @@ This is not a failure of intelligence. It is a failure of system. Four things ar
 
 So students either give up, or they learn alone, in the dark, with scattered free resources and nobody to tell them whether they are getting better.
 
+
+> **The Dojo Promise.** Every member who clears a stage can point to the artifact that proves it: a lab result, a merged pull request, a recorded talk. You leave with a portfolio, not a transcript.
+
 We think that is a waste. And we think it can be fixed. So we built a dojo — not a club, not a lecture series, a standard: four years of cybersecurity training, compressed into a route anyone can walk, with evidence at every step.
+
+
+## We make our mission a reality by
+
+<div class="pillar-grid">
+  <div class="pillar">
+    <h3>One path, in order</h3>
+    <p>Pre-security first, for everyone. No live vulnerability until the operating system underneath it is understood.</p>
+  </div>
+  <div class="pillar">
+    <h3>Evidence, not attendance</h3>
+    <p>Every claim of skill ships with an artifact: a lab result, a belt, a write-up, a repository, a recording.</p>
+  </div>
+  <div class="pillar">
+    <h3>A score you can argue with</h3>
+    <p>Six weighted signals, public weights, public rules against gaming them.</p>
+  </div>
+  <div class="pillar">
+    <h3>Review without a manager</h3>
+    <p>Work goes through pull requests; someone other than the author looks at it.</p>
+  </div>
+</div>
+
+## Architecture
 
 ## Vision
 

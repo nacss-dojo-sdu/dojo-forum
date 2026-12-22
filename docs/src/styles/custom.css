@@ -269,3 +269,12 @@ starlight-theme-select select {
 .ach-ico svg { width: 78px; height: 78px; display: block; margin: 0.2rem auto 0.4rem; }
 .ach-hex { fill: color-mix(in srgb, var(--sl-color-accent) 18%, transparent); stroke: var(--sl-color-accent); stroke-width: 2; }
 .ach-glyph { fill: #fff; font-size: 22px; font-family: ui-monospace, monospace; }
+
+/* ---- About: eyebrow, jump pills, pillars ---- */
+.ab-eyebrow { font-family: var(--sl-font-mono, ui-monospace, monospace); font-size: .7rem; letter-spacing: .16em; color: var(--sl-color-accent); margin-bottom: .4rem; }
+.jump-pill { display: inline-block; padding: .28rem .8rem; border: 1px solid var(--sl-color-hairline); border-radius: 999px; font-size: .8rem; text-decoration: none; margin: 0 .2rem .35rem 0; }
+.jump-pill:hover { border-color: var(--sl-color-accent); }
+.pillar-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 1rem; margin: 1.2rem 0 1.6rem; }
+.pillar { border-top: 2px solid var(--sl-color-accent); padding-top: .7rem; }
+.pillar h3 { font-size: 1rem; margin: 0 0 .35rem; }
+.pillar p { font-size: .88rem; color: var(--sl-color-gray-2); margin: 0; }

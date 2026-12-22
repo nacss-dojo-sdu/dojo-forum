@@ -20,7 +20,7 @@ export default defineConfig({
       },
       head: [
 { tag: 'style', content: '#dojo-splash{position:fixed;inset:0;z-index:9999;background:#070b16;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;transition:opacity .5s;font-family:monospace}#dojo-splash.done{opacity:0;pointer-events:none}#dojo-splash .m{display:flex;align-items:center;justify-content:center}#dojo-splash .w{font-size:15px;letter-spacing:.2em;color:#8f9cf5}' },
-        { tag: 'script', content: "document.addEventListener('DOMContentLoaded',function(){var d=document.createElement('div');d.id='dojo-splash';d.innerHTML='<img src=\"/dojo-forum/samurai.svg\" width=\"156\" height=\"156\" alt=\"\">';document.body.appendChild(d);setTimeout(function(){d.classList.add('done');setTimeout(function(){d.remove()},700)},900)});" },
+        { tag: 'script', content: "document.addEventListener('DOMContentLoaded',function(){var d=document.createElement('div');d.id='dojo-splash';d.innerHTML='<img src=\"/dojo-forum/samurai.svg\" width=\"156\" height=\"156\" alt=\"\"><div class=\"w\">修行 · Shugyō</div>';document.body.appendChild(d);setTimeout(function(){d.classList.add('done');setTimeout(function(){d.remove()},700)},900)});" },
         {
           tag: 'meta',
           attrs: { property: 'og:image', content: 'https://nacss-dojo-sdu.github.io/dojo-forum/og.png' },
@@ -109,12 +109,7 @@ export default defineConfig({
       panel.appendChild(la);
     });
     wrap.appendChild(panel);
-    wrap.querySelector('a').addEventListener('click', function (e) {
-      var href = a.getAttribute('href');
-      if (e.metaKey || e.ctrlKey) return;
-      e.preventDefault();
-      wrap.classList.toggle('open');
-    });
+
     nav.appendChild(wrap);
   });
   var cta = document.createElement('a');

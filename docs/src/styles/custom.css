@@ -278,3 +278,13 @@ starlight-theme-select select {
 .pillar { border-top: 2px solid var(--sl-color-accent); padding-top: .7rem; }
 .pillar h3 { font-size: 1rem; margin: 0 0 .35rem; }
 .pillar p { font-size: .88rem; color: var(--sl-color-gray-2); margin: 0; }
+.cat-top { display: flex; justify-content: space-between; align-items: center; margin: 0 0 .4rem; font-size: .66rem; letter-spacing: .1em; font-family: var(--sl-font-mono, monospace); }
+.cat-tier { color: var(--sl-color-gray-3); }
+.cat-tag { color: var(--sl-color-accent); border: 1px solid var(--sl-color-accent); border-radius: 999px; padding: 1px 7px; }
+.cat-code { font-family: var(--sl-font-mono, monospace); font-size: .7rem; color: var(--sl-color-gray-3); margin: 0 0 .2rem; }
+.cat-meta-list { list-style: none; margin: .5rem 0; padding: 0; }
+.cat-meta-list li { font-size: .8rem; color: var(--sl-color-gray-2); line-height: 1.5; }
+.cat-links { display: grid; gap: .35rem; }
+.btn-solid, .btn-line { display: block; text-align: center; padding: .38rem .7rem; border-radius: 999px; font-size: .78rem; font-weight: 600; text-decoration: none; }
+.btn-solid { background: var(--sl-color-accent); color: #fff !important; }
+.btn-line { border: 1px solid var(--sl-color-hairline); color: var(--sl-color-text) !important; }

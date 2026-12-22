@@ -19,6 +19,13 @@ const limit = 9;
 		const org = root.dataset.org;
 		const limit = Number(root.dataset.limit) || 9;
 
+		const ISO =
+			'<svg class="gh-iso" viewBox="0 0 24 24" aria-hidden="true">' +
+			'<path class="t" d="M12 2 22 7.5 12 13 2 7.5Z"/>' +
+			'<path class="l" d="M2 7.5 12 13 12 23 2 17.5Z"/>' +
+			'<path class="r" d="M22 7.5 12 13 12 23 22 17.5Z"/>' +
+			'</svg>';
+
 		fetch(`https://api.github.com/orgs/${org}/repos?sort=updated&per_page=${limit}`)
 			.then((response) => {
 				if (!response.ok) throw new Error(`HTTP ${response.status}`);
@@ -53,6 +60,7 @@ const limit = 9;
 					];
 					meta.textContent = parts.join(' · ');
 
+					card.insertAdjacentHTML('afterbegin', ISO);
 					card.append(name, desc, meta);
 					grid.append(card);
 				});
@@ -120,4 +128,13 @@ const limit = 9;
 		font-size: 0.82rem;
 		color: var(--sl-color-gray-3, #4b5563);
 	}
+	.gh-card {
+		background: linear-gradient(180deg, color-mix(in srgb, var(--sl-color-accent) 6%, transparent), transparent 60%);
+		transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+	}
+	.gh-card:hover { transform: translateY(-2px); box-shadow: 0 10px 24px -18px var(--sl-color-accent); }
+	.gh-iso { width: 26px; height: 26px; display: block; margin-bottom: 0.45rem; }
+	.gh-iso .t { fill: var(--sl-color-accent); opacity: 0.4; }
+	.gh-iso .l { fill: var(--sl-color-accent); opacity: 0.65; }
+	.gh-iso .r { fill: var(--sl-color-accent); opacity: 0.95; }
 </style>

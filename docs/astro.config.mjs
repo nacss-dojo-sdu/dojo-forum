@@ -19,8 +19,8 @@ export default defineConfig({
         baseUrl: 'https://github.com/nacss-dojo-sdu/dojo-forum/edit/main/docs/',
       },
       head: [
-{ tag: 'style', content: '#dojo-splash{position:fixed;inset:0;z-index:9999;background:#070b16;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;transition:opacity .5s;font-family:monospace}#dojo-splash.done{opacity:0;pointer-events:none}#dojo-splash .m{display:flex;align-items:center;justify-content:center}#dojo-splash .w{font-size:15px;letter-spacing:.2em;color:#8f9cf5}' },
-        { tag: 'script', content: "document.addEventListener('DOMContentLoaded',function(){var d=document.createElement('div');d.id='dojo-splash';d.innerHTML='<img src=\"/dojo-forum/samurai.svg\" width=\"156\" height=\"156\" alt=\"\"><div class=\"w\">修行 · Shugyō</div>';document.body.appendChild(d);setTimeout(function(){d.classList.add('done');setTimeout(function(){d.remove()},700)},900)});" },
+{ tag: 'style', content: '#dojo-splash{position:fixed;inset:0;width:100%;height:100%;border:0;z-index:9999;background:#070b16;transition:opacity .5s}#dojo-splash.done{opacity:0;pointer-events:none}' },
+        { tag: 'script', content: "document.addEventListener('DOMContentLoaded',function(){var f=document.createElement('iframe');f.id='dojo-splash';f.src='/dojo-forum/splash.html';f.title='Shugyo';f.setAttribute('aria-hidden','true');f.setAttribute('tabindex','-1');document.body.appendChild(f);setTimeout(function(){f.classList.add('done');setTimeout(function(){f.remove()},650)},1300)});" },
         {
           tag: 'meta',
           attrs: { property: 'og:image', content: 'https://nacss-dojo-sdu.github.io/dojo-forum/og.png' },
@@ -102,12 +102,15 @@ export default defineConfig({
     wrap.appendChild(a);
     var panel = document.createElement('div');
     panel.className = 'dojo-nav-panel';
+    var inner = document.createElement('div');
+    inner.className = 'dojo-nav-panel-inner';
     c.links.forEach(function (l) {
       var la = document.createElement('a');
       la.href = base + l[1];
       la.textContent = l[0];
-      panel.appendChild(la);
+      inner.appendChild(la);
     });
+    panel.appendChild(inner);
     wrap.appendChild(panel);
 
     nav.appendChild(wrap);
@@ -117,9 +120,26 @@ export default defineConfig({
   cta.href = base + '/handbook/genesis-constitution/';
   cta.textContent = 'Read the docs';
   nav.appendChild(cta);
-  document.addEventListener('click', function (e) {
-    if (!nav.contains(e.target)) [].forEach.call(nav.querySelectorAll('.dojo-nav-item.open'), function (el) { el.classList.remove('open'); });
+  var items = [].slice.call(nav.querySelectorAll('.dojo-nav-item'));
+  function closeAll(except) { items.forEach(function (it) { if (it !== except) it.classList.remove('is-open'); }); }
+  items.forEach(function (it) {
+    it.addEventListener('mouseenter', function () { closeAll(it); it.classList.add('is-open'); });
+    it.addEventListener('focusin', function () { closeAll(it); it.classList.add('is-open'); });
+    it.querySelector('a').addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowDown') { var f = it.querySelector('.dojo-nav-panel a'); if (f) { e.preventDefault(); closeAll(it); it.classList.add('is-open'); f.focus(); } }
+    });
+    it.querySelector('.dojo-nav-panel-inner').addEventListener('keydown', function (e) {
+      var links = [].slice.call(it.querySelectorAll('.dojo-nav-panel a'));
+      var i = links.indexOf(document.activeElement);
+      if (e.key === 'ArrowDown') { e.preventDefault(); (links[i + 1] || links[0]).focus(); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); if (i <= 0) it.querySelector('a').focus(); else links[i - 1].focus(); }
+      else if (e.key === 'Home') { e.preventDefault(); links[0].focus(); }
+      else if (e.key === 'End') { e.preventDefault(); links[links.length - 1].focus(); }
+      else if (e.key === 'Escape') { closeAll(null); it.querySelector('a').focus(); }
+    });
   });
+  nav.addEventListener('mouseleave', function () { closeAll(null); });
+  nav.addEventListener('focusout', function (e) { if (!nav.contains(e.relatedTarget)) closeAll(null); });
   var search = header.querySelector('site-search');
   var host = search ? search.parentElement : null;
   if (host) header.insertBefore(nav, host); else header.appendChild(nav);

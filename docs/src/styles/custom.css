@@ -212,14 +212,15 @@ starlight-theme-select select {
 /* ---- SANS-style category mega-menu on the top nav ---- */
 .dojo-nav-item { position: relative; display: inline-flex; }
 .dojo-nav-panel {
-  display: none; position: absolute; top: calc(100% + 8px); left: 0; z-index: 60;
-  min-width: 220px; padding: 0.45rem; border-radius: 0.7rem;
+  position: absolute; top: calc(100% + 8px); left: 0; z-index: 60;
+  min-width: 220px; border-radius: 0.7rem; overflow: hidden;
   background: var(--sl-color-bg-nav); border: 1px solid var(--sl-color-hairline);
   box-shadow: 0 18px 40px -22px rgba(0,0,0,.6);
+  display: grid; grid-template-rows: 0fr; opacity: 0; visibility: hidden;
+  transition: grid-template-rows .24s ease, opacity .2s ease, visibility 0s linear .24s;
 }
-.dojo-nav-item:hover .dojo-nav-panel,
-.dojo-nav-item:focus-within .dojo-nav-panel,
-.dojo-nav-item.open .dojo-nav-panel { display: grid; gap: 2px; }
+.dojo-nav-panel-inner { overflow: hidden; display: grid; gap: 2px; padding: 0.45rem; min-height: 0; }
+.dojo-nav-item.is-open .dojo-nav-panel { grid-template-rows: 1fr; opacity: 1; visibility: visible; transition-delay: 0s; }
 .dojo-nav-panel a {
   display: block; padding: 0.4rem 0.6rem; border-radius: 0.4rem;
   font-size: 0.82rem; white-space: nowrap; text-decoration: none;

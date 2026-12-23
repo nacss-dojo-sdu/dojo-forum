@@ -311,3 +311,9 @@ starlight-theme-select select {
 @media (max-width: 1600px) { .dojo-nav-cta { display: none; } }
 @media (max-width: 1460px) { .dojo-nav a { padding: .28rem .5rem; font-size: .76rem; } }
 @media (max-width: 1380px) { .dojo-nav-item:nth-child(7), .dojo-nav-item:nth-child(8) { display: none; } }
+/* sidebar bento tiles */
+.sb-bento { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; margin: 0 0 1rem; }
+.sb-tile { display: flex; flex-direction: column; gap: 1px; padding: .48rem .55rem; border: 1px solid var(--sl-color-hairline); border-radius: .6rem; text-decoration: none; background: var(--sl-color-bg-nav); }
+.sb-tile b { font-size: .78rem; font-weight: 600; color: var(--sl-color-white); line-height: 1.15; }
+.sb-tile span { font-size: .63rem; color: var(--sl-color-gray-3); line-height: 1.2; }
+.sb-tile:hover { border-color: var(--sl-color-accent); }

@@ -139,6 +139,24 @@ export default defineConfig({
       '<a href="https://discord.com/">Discord</a>' +
     '</div>' +
     '<a class="dojo-side-cta" href="/dojo-forum/onboarding/02-join-gate/">Start the join gate →</a>';
+  if (!sc.querySelector('.sb-bento')) {
+    var bt = document.createElement('div');
+    bt.className = 'sb-bento';
+    var tiles = [
+      ['About', '/dojo-forum/dojo/about/', 'Mission, law book'],
+      ['Onboarding', '/dojo-forum/onboarding/01-welcome/', 'Three steps in'],
+      ['Modules', '/dojo-forum/courses/', 'DOJO-101 to 410'],
+      ['Achievements', '/dojo-forum/handbook/achievements/', 'Emblems and tiers'],
+      ['Insights', '/dojo-forum/blog/', 'Reports and notes'],
+      ['Sessions', '/dojo-forum/sessions/', 'Clinics and talks'],
+      ['Roster', '/dojo-forum/roster/leaderboard/', 'SHI leaderboard'],
+      ['Handbook', '/dojo-forum/handbook/genesis-constitution/', 'Constitution']
+    ];
+    bt.innerHTML = tiles.map(function (t) {
+      return '<a class="sb-tile" href="' + t[1] + '"><b>' + t[0] + '</b><span>' + t[2] + '</span></a>';
+    }).join('');
+    sc.insertBefore(bt, sc.firstChild);
+  }
   sc.appendChild(foot);
 });`,
         },

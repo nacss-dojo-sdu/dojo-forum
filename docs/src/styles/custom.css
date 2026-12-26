@@ -206,11 +206,13 @@ starlight-theme-select select {
 .cat-meta { font-size: 0.8rem; color: var(--sl-color-gray-3); margin-top: 0.5rem; }
 .cat-links { margin-top: auto; padding-top: 0.6rem; }
 .cat-links a { font-size: 0.85rem; font-weight: 600; text-decoration: none; color: var(--sl-color-accent); }
-.dojo-nav { overflow-x: auto; scrollbar-width: none; }
-.dojo-nav::-webkit-scrollbar { display: none; }
+/* No overflow clipping here: the panels hang below the pill, so `overflow` would cut them off */
 
 /* ---- SANS-style category mega-menu on the top nav ---- */
 .dojo-nav-item { position: relative; display: inline-flex; }
+/* Bridge the 8px gap under an open item so the pointer can reach its panel
+   without leaving the item (and the accordion closing behind it) */
+.dojo-nav-item.is-open::after { content: ''; position: absolute; left: 0; right: 0; top: 100%; height: 12px; }
 .dojo-nav-panel {
   position: absolute; top: calc(100% + 8px); left: 0; z-index: 60;
   min-width: 220px; border-radius: 0.7rem; overflow: hidden;

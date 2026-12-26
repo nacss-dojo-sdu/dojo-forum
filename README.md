@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="assets/banner.png" alt="NACSS Dojo — 修行 · Shugyō" width="100%" />
-</p>
+
 
 <p align="center">
   <a href="https://nacss-dojo-sdu.github.io/dojo-forum/"><img alt="Site" src="https://img.shields.io/badge/site-nacss--dojo--sdu.github.io%2Fdojo--forum-4b5cff?style=for-the-badge" /></a>

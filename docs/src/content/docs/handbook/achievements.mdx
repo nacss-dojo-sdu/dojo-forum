@@ -5,7 +5,10 @@ description: The role badges and the achievement badges — what each one means,
 
 import { Card } from '@astrojs/starlight/components';
 
-<img src="/dojo-forum/stageshow-achievements.png" alt="The achievements showcase in a product window" class="ach-stage" />
+<picture>
+  <source media="(max-width: 460px)" srcset="/dojo-forum/stageshow-achievements-mobile.png" />
+  <img src="/dojo-forum/stageshow-achievements.png" alt="The achievements list in a product window, with the Feynman badge card" class="ach-stage" />
+</picture>
 
 Two families of badges live here: **role badges** for what you are, and **achievement badges** for what you did.
 

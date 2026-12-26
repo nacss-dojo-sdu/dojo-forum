@@ -59,3 +59,19 @@
 - Source: OWASP chapter policy, SIGPwny FAQ, Penn State MRM360, CTF-team guide.
 - Page: wiki/concepts/platform-architecture.md (layers + 8 ideas to steal).
 - Delegation provider (NVIDIA NIM) was down all session; research done directly.
+
+## [2026-12-26] update | Roster + Handbook 4-layer, splash, mobile menu, achievements still
+
+- `/roster` and `/handbook` got index pages; every page in both sections now carries the
+  four layers (eyebrow + one-line command, metadata strip `.l2-strip`, numbered spec, ledger table
+  with PR path, reviewer team, 2 approvals, badge). Nav and sidebar tiles point at the section roots.
+- `dojo/support.md` became `support.mdx` and embeds `<CoffeeFund />`.
+- Splash iframe now has `pointer-events: none` — it was swallowing the first ~2s of taps, which
+  is why the mobile menu button looked dead. Starlight 0.43 mobile menu is a popover button
+  (`button.sl-menu-button`), not `dojo-collapse` (that one is desktop-only).
+- `splash.html`: heavier inked samurai (cloak mass, sode plates, shikoro, glowing eye slits, katana),
+  hatch pattern, `feDisplacementMap` ink wobble, animated `feTurbulence` film grain; emblem 172px.
+- `stageshow-achievements.png` re-filmed from `examples/dojo-achievements` (real dojo content:
+  Genesis / Feynman / First Merge, Feynman card 3.5 / 5, 2 approvals, 0 issued). Both film flags
+  fixed (no `data-target` on the Row; detail rows start at the name's edge via `.sc-detail-body`).
+  Compact variant at 340px: `stageshow-achievements-mobile.png` via `<picture>`.

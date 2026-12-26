@@ -19,7 +19,7 @@ export default defineConfig({
         baseUrl: 'https://github.com/nacss-dojo-sdu/dojo-forum/edit/main/docs/',
       },
       head: [
-{ tag: 'style', content: '#dojo-splash{position:fixed;inset:0;width:100%;height:100%;border:0;z-index:9999;background:#070b16;transition:opacity .5s}#dojo-splash.done{opacity:0;pointer-events:none}' },
+{ tag: 'style', content: '#dojo-splash{position:fixed;inset:0;width:100%;height:100%;border:0;z-index:9999;background:#070b16;transition:opacity .5s;pointer-events:none}#dojo-splash.done{opacity:0}' },
         { tag: 'script', content: "document.addEventListener('DOMContentLoaded',function(){var f=document.createElement('iframe');f.id='dojo-splash';f.src='/dojo-forum/splash.html';f.title='Shugyo';f.setAttribute('aria-hidden','true');f.setAttribute('tabindex','-1');document.body.appendChild(f);setTimeout(function(){f.classList.add('done');setTimeout(function(){f.remove()},650)},1300)});" },
         {
           tag: 'meta',
@@ -82,11 +82,11 @@ export default defineConfig({
       ['Calendar', '/sessions/'],
       ['Activities', '/dojo/activities/'], ['Events', '/legacy/events/'], ['Podcast', '/signal/podcast/']
     ]},
-    { label: 'Roster', href: '/roster/leaderboard/', base: '/roster/', links: [
-      ['Leaderboard', '/roster/leaderboard/'], ['Showcase', '/roster/showcase/'], ['Impact', '/roster/impact/']
+    { label: 'Roster', href: '/roster/', base: '/roster/', links: [
+      ['Roster overview', '/roster/'], ['Leaderboard', '/roster/leaderboard/'], ['Showcase', '/roster/showcase/'], ['Impact', '/roster/impact/'], ['Compliance', '/roster/compliance/']
     ]},
-    { label: 'Handbook', href: '/handbook/genesis-constitution/', base: '/handbook/', links: [
-      ['Genesis Constitution', '/handbook/genesis-constitution/'], ['Writing rubric', '/handbook/writing-rubric/'], ['Rules', '/dojo/law-book/']
+    { label: 'Handbook', href: '/handbook/', base: '/handbook/', links: [
+      ['Handbook overview', '/handbook/'], ['Genesis Constitution', '/handbook/genesis-constitution/'], ['Writing rubric', '/handbook/writing-rubric/'], ['Rules of engagement', '/dojo/law-book/'], ['Coffee Fund', '/dojo/support/']
     ]}
   ];
   var nav = document.createElement('nav');
@@ -169,8 +169,8 @@ export default defineConfig({
       ['Achievements', '/dojo-forum/handbook/achievements/', 'Emblems and tiers'],
       ['Insights', '/dojo-forum/blog/', 'Reports and notes'],
       ['Sessions', '/dojo-forum/sessions/', 'Clinics and talks'],
-      ['Roster', '/dojo-forum/roster/leaderboard/', 'SHI leaderboard'],
-      ['Handbook', '/dojo-forum/handbook/genesis-constitution/', 'Constitution']
+      ['Roster', '/dojo-forum/roster/', 'SHI leaderboard'],
+      ['Handbook', '/dojo-forum/handbook/', 'Constitution, rubric']
     ];
     bt.innerHTML = tiles.map(function (t) {
       return '<a class="sb-tile" href="' + t[1] + '"><b>' + t[0] + '</b><span>' + t[2] + '</span></a>';

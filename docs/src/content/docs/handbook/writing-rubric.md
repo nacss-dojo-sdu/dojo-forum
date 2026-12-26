@@ -3,8 +3,18 @@ title: Writing Rubric
 description: The rubric for explanations and write-ups, the pass standard, and how appeals work.
 ---
 
-If nobody can read your work, you have not finished it. This rubric scores two artifacts — the spoken Feynman check and the written report — on the same 0–5 scale.
-Two different artifacts get scored here: a spoken explanation (the Feynman check) and a written piece (a lab report, CTF write-up, or research note). They share a standard and a scale. They do not share a rubric.
+<p class="ab-eyebrow">HANDBOOK · WRITING RUBRIC</p>
+
+If nobody can read your work, you have not finished it.
+
+<div class="l2-strip">
+  <div class="l2-cell"><p class="l2-k">Scale</p><p class="l2-v">0–5 per criterion</p></div>
+  <div class="l2-cell"><p class="l2-k">Pass average</p><p class="l2-v">3.5</p></div>
+  <div class="l2-cell"><p class="l2-k">Reviewers</p><p class="l2-v">2, neither the author</p></div>
+  <div class="l2-cell"><p class="l2-k">Feynman tiers</p><p class="l2-v">100 / 200 / 300+ terms</p></div>
+</div>
+
+This rubric scores two artifacts — the spoken Feynman check and the written report — on the same 0–5 scale. They share a standard, not a rubric.
 
 ## The scale
 
@@ -56,3 +66,13 @@ A write-up that shows a working result without method or limits scores well on e
 ## What the rubric is not
 
 It is not a grading scheme for coursework, not a competition score, and not a substitute for a subject-matter review. It is a consistency tool: it exists so that two reviewers, on two different days, reach the same call on the same artifact.
+
+## The ledger
+
+| Ledger field | Value |
+|---|---|
+| Pull request file | `.github/PULL_REQUEST_TEMPLATE/rank_promotion.md` carries the scores; the rubric itself lives in `docs/src/content/docs/handbook/writing-rubric.md` |
+| Evidence | Recorded explanation or write-up, two independent score sheets, average |
+| Reviewer team | `@standards-vetters` |
+| Approvals | 2 |
+| Badge unlocked | Feynman emblem on [Achievements](/dojo-forum/handbook/achievements/) at 3.5 or above |

@@ -3,10 +3,18 @@ title: The Law Book — Offices and Duties
 description: What each office requires, what it does, and what a contender must bring.
 ---
 
-An office is a duty with a deadline, not a title. This book states what you must be to contend for each office, what the office owes the dojo, and what disqualifies you.
-The law book is the role book for the association. It states what you must be to contend for an office, what the office owes the dojo, and what disqualifies you.
+<p class="ab-eyebrow">HANDBOOK · RULES OF ENGAGEMENT</p>
 
-It is read with the [Genesis Constitution](/dojo-forum/handbook/genesis-constitution/), which holds the rules; this page holds the duties.
+An office is a duty with a deadline, not a title.
+
+<div class="l2-strip">
+  <div class="l2-cell"><p class="l2-k">Offices</p><p class="l2-v">7</p></div>
+  <div class="l2-cell"><p class="l2-k">Term</p><p class="l2-v">8 months</p></div>
+  <div class="l2-cell"><p class="l2-k">Feynman gate</p><p class="l2-v">100–300 terms</p></div>
+  <div class="l2-cell"><p class="l2-k">Eligibility</p><p class="l2-v">Verified member, clean record</p></div>
+</div>
+
+This book states what you must be to contend for each office, what the office owes the dojo, and what disqualifies you. It is read with the [Genesis Constitution](/dojo-forum/handbook/genesis-constitution/), which holds the rules; this page holds the duties.
 
 ## General eligibility
 
@@ -87,3 +95,14 @@ An officer is removed by the Director with the sponsor informed, or by the spons
 ## What happens after office
 
 Every officer leaves a handover: what they owned, what is unfinished, who takes it. The handover is the entry in the chronicle, and it is what makes an officer eligible for the [Hall of Fame](/dojo-forum/legacy/hall-of-fame/).
+
+## The ledger
+
+| Ledger field | Value |
+|---|---|
+| Pull request file | `docs/src/content/docs/dojo/law-book.md` |
+| Evidence | Duty list, term, eligibility, the Feynman tier the office requires |
+| Reviewer team | `@standards-vetters`, with the sponsor informed |
+| Approvals | 2 |
+| Recorded in | [Chronicles](/dojo-forum/legacy/chronicles/) on election and on handover |
+| Badge unlocked | Role badge on [Achievements](/dojo-forum/handbook/achievements/) |

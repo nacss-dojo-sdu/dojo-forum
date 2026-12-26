@@ -318,3 +318,10 @@ starlight-theme-select select {
 .sb-tile b { font-size: .78rem; font-weight: 600; color: var(--sl-color-white); line-height: 1.15; }
 .sb-tile span { font-size: .63rem; color: var(--sl-color-gray-3); line-height: 1.2; }
 .sb-tile:hover { border-color: var(--sl-color-accent); }
+
+/* ---- Four-layer stack: metadata strip + ledger note ---- */
+.l2-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .6rem; margin: 1.1rem 0 1.8rem; }
+.l2-cell { border: 1px solid var(--sl-color-hairline); border-radius: .7rem; padding: .55rem .8rem; background: var(--sl-color-bg-nav); }
+.l2-k { margin: 0; font-family: var(--sl-font-mono, ui-monospace, monospace); font-size: .62rem; letter-spacing: .13em; text-transform: uppercase; color: var(--sl-color-gray-3); }
+.l2-v { margin: .18rem 0 0; font-size: .92rem; font-weight: 600; color: var(--sl-color-white); line-height: 1.25; }
+.l2-note { font-size: .78rem; color: var(--sl-color-gray-3); margin: -.9rem 0 1.6rem; }

@@ -5,6 +5,17 @@ description: Verified repositories, papers, and artifacts produced by members of
 
 import ShowcaseGrid from '../../../components/ShowcaseGrid.astro';
 
+<p class="ab-eyebrow">ROSTER · SHOWCASE</p>
+
+Nothing appears here until two people confirm it: the owner and a reviewer.
+
+<div class="l2-strip">
+  <div class="l2-cell"><p class="l2-k">Items</p><p class="l2-v">0</p></div>
+  <div class="l2-cell"><p class="l2-k">Verified by</p><p class="l2-v">Owner + reviewer</p></div>
+  <div class="l2-cell"><p class="l2-k">Accepted types</p><p class="l2-v">Repo, paper, tool, dataset, write-up</p></div>
+  <div class="l2-cell"><p class="l2-k">Data updated</p><p class="l2-v">2026-12-20</p></div>
+</div>
+
 The showcase is the dojo's public portfolio: verified repositories, papers, and artifacts that members have produced and that a reviewer has inspected.
 
 Verification means two things. The owner confirms the artifact is theirs, and a second person confirms it works or reads it. A link alone is not verification.
@@ -25,3 +36,14 @@ Verification means two things. The owner confirms the artifact is theirs, and a 
 - Anything that has not been confirmed by someone other than the owner.
 
 To submit, use the showcase pull-request template. It asks for the artifact, the verification, and the level it belongs to.
+
+## The ledger
+
+| Ledger field | Value |
+|---|---|
+| Pull request file | `.github/PULL_REQUEST_TEMPLATE/showcase_submission.md` |
+| Evidence | Working link, README or abstract, reviewer's method and date |
+| Reviewer team | `@reverse-vanguard` for offensive and reverse-engineering work, `@standards-vetters` for everything else |
+| Approvals | 2, and the reviewer is never the owner |
+| Row written to | `docs/src/data/showcase.json` |
+| Badge unlocked | — |

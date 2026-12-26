@@ -3,8 +3,16 @@ title: Compliance
 description: Who can access what, the twelve policies, and how the dojo enforces them.
 ---
 
+<p class="ab-eyebrow">ROSTER · COMPLIANCE</p>
+
 The rules only work if the machine enforces them. Compliance is the permission model behind the standard: deny-by-default, enforced in the software, and logged so every privileged action can be reconstructed.
-Compliance is the permission model behind the standard. It is deny-by-default, it is enforced in the software rather than in a memo, and it is logged so that every privileged action can be reconstructed.
+
+<div class="l2-strip">
+  <div class="l2-cell"><p class="l2-k">Roles</p><p class="l2-v">10</p></div>
+  <div class="l2-cell"><p class="l2-k">Policies</p><p class="l2-v">12</p></div>
+  <div class="l2-cell"><p class="l2-k">Default</p><p class="l2-v">Deny</p></div>
+  <div class="l2-cell"><p class="l2-k">Audit log</p><p class="l2-v">Append-only</p></div>
+</div>
 
 This page is the plain-language summary. The authoritative rules are in the [Genesis Constitution](/dojo-forum/handbook/genesis-constitution/).
 
@@ -108,3 +116,14 @@ A suspected breach triggers access freeze within one hour, sponsor notification 
 - No evidence verified by its owner.
 - No publication of individual grades.
 - No partner access without an agreement and an expiry date.
+
+## 10. The ledger
+
+| Ledger field | Value |
+|---|---|
+| Pull request file | `docs/src/content/docs/roster/compliance.md` |
+| Evidence | Named system, mechanism, policy number |
+| Reviewer team | `@standards-vetters` |
+| Approvals | 2, and `OWNER` cannot audit their own actions |
+| Recorded in | Audit log row: actor, action, target, before, after, time, reason |
+| Badge unlocked | — |

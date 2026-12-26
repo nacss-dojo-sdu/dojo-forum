@@ -1,0 +1,51 @@
+---
+title: Roster
+description: The SHI leaderboard, the verified showcase, the executive directory, and the ledger rule that puts a name on this page.
+---
+
+<p class="ab-eyebrow">ROSTER · LIVE LEDGER</p>
+
+Every name on this page is backed by a merged pull request.
+
+<div class="l2-strip">
+  <div class="l2-cell"><p class="l2-k">Board</p><p class="l2-v">SDU Hacker Index</p></div>
+  <div class="l2-cell"><p class="l2-k">Records live</p><p class="l2-v">0</p></div>
+  <div class="l2-cell"><p class="l2-k">Published</p><p class="l2-v">Score, rank, level, board</p></div>
+  <div class="l2-cell"><p class="l2-k">Audit</p><p class="l2-v">Top 10, monthly</p></div>
+</div>
+
+<p class="l2-note">Counts read at v0.1.0, open since 2026-12-20. Grades, CGPA and matric numbers are never published.</p>
+
+## What lives here
+
+| Page | What it holds | Updated |
+|---|---|---|
+| [SHI leaderboard](/dojo-forum/roster/leaderboard/) | Rank, level, board, the six signals, weighted total | 2026-12-20 |
+| [Showcase](/dojo-forum/roster/showcase/) | Repositories, papers, tools and datasets that passed review | 2026-12-20 |
+| [Quarterly impact](/dojo-forum/roster/impact/) | Movements, merged pull requests, placements, SHI spread | Semester close |
+| [Compliance](/dojo-forum/roster/compliance/) | Roles, permission matrix, twelve policies, data protection | 2026-12-20 |
+
+## Executive directory
+
+| Office | Holder | Since | Level | Record |
+|---|---|---|---|---|
+| Director of Research and Innovation | Miracle Omokaro (`@McOmokaro`) | 2026 | Vanguard | [Current command](/dojo-forum/legacy/command/) |
+
+Vacant offices stay vacant. The [Law Book](/dojo-forum/dojo/law-book/) states what each office owes the dojo.
+
+## How a name gets on the roster
+
+1. Open one pull request, using `.github/PULL_REQUEST_TEMPLATE/rank_promotion.md` for a rank or `.github/PULL_REQUEST_TEMPLATE/showcase_submission.md` for a showcase item.
+2. Link every artifact the claim rests on. A claim without a link is not evidence.
+3. A reviewer who is not the owner reads the artifact and records the method and date.
+4. Two approvals merge the request. `@standards-vetters` reviews rank and SHI; `@reverse-vanguard` reviews exploit and reverse-engineering write-ups.
+5. The merged pull request writes the row. The SHI recomputes from verified signals only.
+6. The top 10 records go to the monthly audit, run by operations and not by the director.
+
+## The ledger
+
+| Record | Pull request file | Evidence required | Reviewer team | Approvals | Badge unlocked |
+|---|---|---|---|---|---|
+| Rank promotion | `.github/PULL_REQUEST_TEMPLATE/rank_promotion.md` | Linked lab, belt, write-up or recording | `@standards-vetters` | 2 | Role badge on [Achievements](/dojo-forum/handbook/achievements/) |
+| Showcase item | `.github/PULL_REQUEST_TEMPLATE/showcase_submission.md` | Working link, README, reviewer method | `@reverse-vanguard` for offensive work, else `@standards-vetters` | 2 | — |
+| SHI row | `docs/src/data/shi-leaderboard.json` | Six verified signals, no self-report | `@standards-vetters` | 2 | Rank on the [leaderboard](/dojo-forum/roster/leaderboard/) |

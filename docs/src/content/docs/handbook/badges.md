@@ -3,7 +3,17 @@ title: Level badges
 description: The five level badges — Cadet, Agent, Sentinel, Warden, Vanguard — each one earned at a gate.
 ---
 
-Every stage carries a badge, minted like an achievement: one disc, one glyph, one name. A badge marks a gate, not attendance — it appears when the gate is passed and the evidence is on the record, and it never appears for sitting through a session.
+<p class="ab-eyebrow">HANDBOOK · LEVEL BADGES</p>
+
+Every stage carries a badge, minted like an achievement: one disc, one glyph, one name.
+
+<div class="l2-strip">
+  <div class="l2-cell"><p class="l2-k">Badges</p><p class="l2-v">5</p></div>
+  <div class="l2-cell"><p class="l2-k">Earned at</p><p class="l2-v">The gate, not the year</p></div>
+  <div class="l2-cell"><p class="l2-k">Proof</p><p class="l2-v">Artifact, reviewer, date</p></div>
+</div>
+
+A badge marks a gate, not attendance — it appears when the gate is passed and the evidence is on the record, and it never appears for sitting through a session.
 
 <div class="badge-row">
   <figure><img src="/dojo-forum/badges/cadet.svg" alt="Cadet level badge" width="150" /></figure>

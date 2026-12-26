@@ -5,6 +5,17 @@ description: The SDU Hacker Index — a filtered, auditable view of verified rec
 
 import ShiLeaderboard from '../../../components/ShiLeaderboard.astro';
 
+<p class="ab-eyebrow">ROSTER · SHI LEADERBOARD</p>
+
+A rank appears here only after a reviewer who is not its owner verifies the record.
+
+<div class="l2-strip">
+  <div class="l2-cell"><p class="l2-k">Scale</p><p class="l2-v">0–100, weighted</p></div>
+  <div class="l2-cell"><p class="l2-k">Signals</p><p class="l2-v">6</p></div>
+  <div class="l2-cell"><p class="l2-k">Records live</p><p class="l2-v">0</p></div>
+  <div class="l2-cell"><p class="l2-k">Data updated</p><p class="l2-v">2026-12-20</p></div>
+</div>
+
 The SDU Hacker Index is a 0–100 score built from six weighted signals: **Hacking 40%, Writing 20%, Building 15%, Reading 10%, Contribution 10%, Consistency 5%**.
 
 Only verified records count. Self-verification is blocked, duplicate credit decays, and the top 10 are manually audited every month. The leaderboard shows scores and ranks — never grades, matric numbers, or personal data.
@@ -23,3 +34,14 @@ The index is also rendered as an [interactive isometric gauge](/dojo-forum/dojo/
 ## What this page does not do
 
 It does not rank people by attendance, and it does not publish anything that has not been verified. If your record is missing here, the likely cause is unverified evidence or a retention rule, not a low score.
+
+## The ledger
+
+| Ledger field | Value |
+|---|---|
+| Pull request file | `.github/PULL_REQUEST_TEMPLATE/rank_promotion.md` |
+| Evidence | One linked artifact per signal: lab, belt, write-up, recording |
+| Reviewer team | `@standards-vetters` |
+| Approvals | 2, and the verifier is never the owner |
+| Row written to | `docs/src/data/shi-leaderboard.json` |
+| Badge unlocked | Role badge on [Achievements](/dojo-forum/handbook/achievements/) |

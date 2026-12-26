@@ -3,8 +3,16 @@ title: Genesis Constitution
 description: The living rules of NACSS Dojo — membership, roles, the twelve restraints, and how they are enforced.
 ---
 
+<p class="ab-eyebrow">HANDBOOK · GENESIS CONSTITUTION</p>
+
 Rules decide whether a rank means anything. This is the rulebook the dojo runs on: membership, roles, the twelve restraints, and how each one is enforced.
-The constitution is the rulebook the standard runs on. It is owned by the department, co-authored with the faculty sponsor and student representatives, and ratified by vote. It survives elections, graduations, and the founder.
+
+<div class="l2-strip">
+  <div class="l2-cell"><p class="l2-k">Version</p><p class="l2-v">v0.1.0</p></div>
+  <div class="l2-cell"><p class="l2-k">Written</p><p class="l2-v">21 Dec 2026</p></div>
+  <div class="l2-cell"><p class="l2-k">Offices</p><p class="l2-v">4</p></div>
+  <div class="l2-cell"><p class="l2-k">Restraints</p><p class="l2-v">12</p></div>
+</div>
 
 This page states the rules in plain language. The platform implementation is in [Compliance](/dojo-forum/roster/compliance/).
 
@@ -83,3 +91,14 @@ The constitution is versioned. Amendments need the sponsor, the student represen
 ## 10. Open items
 
 The medal criteria are published as a separate handbook page. The 3×3 resource curation matrix is still being specified and will be published when its axes are confirmed.
+
+## 11. The ledger
+
+| Ledger field | Value |
+|---|---|
+| Pull request file | `docs/src/content/docs/handbook/genesis-constitution.md` |
+| Evidence | Rule text, the reason, and the vote record |
+| Reviewer team | `@standards-vetters`, the sponsor, the student representatives |
+| Approvals | 2, and the sponsor's veto is recorded, not silent |
+| Recorded in | Changelog entry with the version |
+| Badge unlocked | — |

@@ -5,6 +5,17 @@ description: The public record of what the dojo actually produced — published 
 
 import ImpactReport from '../../../components/ImpactReport.astro';
 
+<p class="ab-eyebrow">ROSTER · QUARTERLY IMPACT</p>
+
+Every figure here comes from the verified ledger, never from self-report.
+
+<div class="l2-strip">
+  <div class="l2-cell"><p class="l2-k">Cadence</p><p class="l2-v">Once per semester</p></div>
+  <div class="l2-cell"><p class="l2-k">First report</p><p class="l2-v">Semester 1, 2027</p></div>
+  <div class="l2-cell"><p class="l2-k">Source</p><p class="l2-v">Verified ledger</p></div>
+  <div class="l2-cell"><p class="l2-k">Metric set</p><p class="l2-v">6</p></div>
+</div>
+
 This is proof of "sending capacity over sitting capacity": the numbers that show whether the standard is working. It is published once per semester, and every figure is drawn from the verified ledger.
 
 <ImpactReport />
@@ -20,3 +31,13 @@ This is proof of "sending capacity over sitting capacity": the numbers that show
 ## Why it is public
 
 It is the best recruitment and sponsorship tool the dojo has: a sponsor can see what their money bought, and a first-year student can see what a semester of evidence looks like. It also keeps the directorate honest — a report with empty cells is a fact, not an embarrassment.
+
+## The ledger
+
+| Ledger field | Value |
+|---|---|
+| Pull request file | `.github/PULL_REQUEST_TEMPLATE/rank_promotion.md` opens the evidence; the report itself lands in `docs/src/data/impact-report.json` |
+| Evidence | Merged pull requests, verified belts, placements with consent |
+| Reviewer team | `@standards-vetters`, then the faculty sponsor |
+| Approvals | 2 |
+| Badge unlocked | — |
